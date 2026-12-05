@@ -1,0 +1,2857 @@
+{
+ "10xcrew.com": "2026-11-28",
+ "1nce.com": "2026-11-28",
+ "21semiconductors.com": "2026-12-04",
+ "2daysmood.com": "2026-11-28",
+ "2zero.earth": "2026-11-28",
+ "36feet.com": "2026-11-28",
+ "6ex-technologies.com": "2026-12-04",
+ "7education.com": "2026-12-04",
+ "7learnings.com": "2026-12-04",
+ "_deals": [
+  {
+   "amountEUR": 40000000,
+   "date": "2026-12-02",
+   "name": "reonic",
+   "title": "reonic sammelt 40 Mio ein",
+   "url": "https://www.deutsche-startups.de/2026/12/02/gruenderfonds-ruhr-robotik-deeptech-jolt-capital-reonic-climatetech/"
+  },
+  {
+   "amountEUR": 200000000,
+   "date": "2026-11-28",
+   "name": "Pliant",
+   "title": "Pliant sichert sich über 200 Millionen Euro Fremdkapital",
+   "url": "https://www.deutsche-startups.de/2026/11/28/cylib-pair-finance-pliant-commerzventures-n26-fly-ventures/"
+  },
+  {
+   "amountEUR": 12300000,
+   "date": "2026-11-27",
+   "name": "Wingcopter",
+   "title": "Wingcopter fährt 12,3 Mio Verlust ein",
+   "url": "https://www.deutsche-startups.de/2026/11/27/circula-zahlen-bitte-wingcopter-n26-ratzfatz-nextesy/"
+  },
+  {
+   "amountEUR": 10400000,
+   "date": "2026-11-27",
+   "name": "nextesy",
+   "title": "nextesy erhält 10,4 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/27/circula-zahlen-bitte-wingcopter-n26-ratzfatz-nextesy/"
+  },
+  {
+   "amountEUR": 27200000,
+   "date": "2026-11-21",
+   "name": "DcubeD",
+   "title": "DcubeD bekommt 27,2 Millionen Euro",
+   "url": "https://www.deutsche-startups.de/2026/11/21/wochenrueckblick-47-2026/"
+  },
+  {
+   "amountEUR": 228000000,
+   "date": "2026-11-14",
+   "name": "sennder",
+   "title": "sennder sichert sich 228 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/14/agile-robots-sennder-se3-labs-ratepay-redalpine-xentral/"
+  },
+  {
+   "amountEUR": 500000000,
+   "date": "2026-11-13",
+   "name": "Agile Robots",
+   "title": "Agile Robots erhält 500 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/13/cvc-anchor-energy-partners-visionaries-tomorrow-parloa-openai-agent-f/"
+  },
+  {
+   "amountEUR": 30000000,
+   "date": "2026-11-13",
+   "name": "SE3 Labs",
+   "title": "SE3 Labs erhält 30 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/13/cvc-anchor-energy-partners-visionaries-tomorrow-parloa-openai-agent-f/"
+  },
+  {
+   "amountEUR": 20000000,
+   "date": "2026-11-11",
+   "name": "Sparetech",
+   "title": "Sparetech sammelt 20 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/11/11/alstin-capital-recycling-redalpine-lea-ventures-sparetech/"
+  },
+  {
+   "amountEUR": 6000000,
+   "date": "2026-11-10",
+   "name": "SpaceTech Marble Imaging",
+   "title": "SpaceTech Marble Imaging erhält 6 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/10/startup-deutschland-relaxdays-bosch-business-innovations-lisa-gradow-pitchbuehel/"
+  },
+  {
+   "amountEUR": 124000000,
+   "date": "2026-11-06",
+   "name": "Vaeridion",
+   "title": "Vaeridion erhält 124 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/06/exit-illusion-gostudent-sequoia-capital-langdock-vaeridion-pliant/"
+  },
+  {
+   "amountEUR": 80000000,
+   "date": "2026-11-06",
+   "name": "Pliant",
+   "title": "Pliant sammelt 80 Millionen Dollar ein",
+   "url": "https://www.deutsche-startups.de/2026/11/06/exit-illusion-gostudent-sequoia-capital-langdock-vaeridion-pliant/"
+  },
+  {
+   "amountEUR": 11000000,
+   "date": "2026-11-05",
+   "name": "Atlas Bio",
+   "title": "Atlas Bio bekommt 11 Mio",
+   "url": "https://www.deutsche-startups.de/2026/11/05/gropyus-blocks-aretea-group-roll-up-atlas-bio-quint-computing/"
+  },
+  {
+   "amountEUR": 9100000,
+   "date": "2026-11-05",
+   "name": "Quint Computing",
+   "title": "Quint Computing sammelt 9,1 Mio ein",
+   "url": "https://www.deutsche-startups.de/2026/11/05/gropyus-blocks-aretea-group-roll-up-atlas-bio-quint-computing/"
+  },
+  {
+   "amountEUR": 100000000,
+   "date": "2026-11-04",
+   "name": "Hypersonica",
+   "title": "Hypersonica erhält 100 Mio.",
+   "url": "https://www.deutsche-startups.de/2026/11/04/summersaver-square8-milano-vice-finmid-upwork-workmotion-hypersonica/"
+  },
+  {
+   "amountEUR": 22000000,
+   "date": "2026-10-30",
+   "name": "StrollMe",
+   "title": "StrollMe erhält 22 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/30/halloween-lena-gercke-sumup-snap-fusion-bolzplatzkind-strollme/"
+  },
+  {
+   "amountEUR": 70000000,
+   "date": "2026-10-29",
+   "name": "MedTech Distalmotion",
+   "title": "MedTech Distalmotion erhält 70 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/29/holidu-companisto-science-fiction-knight-rider-crate-io-distalmotion/"
+  },
+  {
+   "amountEUR": 12000000,
+   "date": "2026-10-27",
+   "name": "ConTech Tendos",
+   "title": "ConTech Tendos erhält 12 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/27/reverse-pitches-mcmakler-refurbed-point-nine-louis-coppey-tendos/"
+  },
+  {
+   "amountEUR": 10000000,
+   "date": "2026-10-26",
+   "name": "hansetherm",
+   "title": "hansetherm erhält 10 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/26/food-drinks-klao-justwatch-sonnen-skylanx-hansetherm/"
+  },
+  {
+   "amountEUR": 30000000,
+   "date": "2026-10-22",
+   "name": "Enact",
+   "title": "Enact erhält 30 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/22/klaus-wegener-sennder-arveum-heartbeat-gruenderinnen-enact/"
+  },
+  {
+   "amountEUR": 50000000,
+   "date": "2026-10-16",
+   "name": "Rabot Energy",
+   "title": "Rabot Energy erhält 50 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/16/calibration-deeptech-byond-vc-elevateone-ai-15leafs-rabot-energy/"
+  },
+  {
+   "amountEUR": 14000000,
+   "date": "2026-10-15",
+   "name": "Ubitium",
+   "title": "Ubitium sammelt 14 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/10/15/choosy-hrtech-personio-factorial-microagi-tilman-au-emeram-ubitium/"
+  },
+  {
+   "amountEUR": 20000000,
+   "date": "2026-10-14",
+   "name": "Causa Prima",
+   "title": "Causa Prima erhält 20 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/14/kittl-interface-capital-doreen-huber-finches-venture-capital-scipio-causa-prima/"
+  },
+  {
+   "amountEUR": 20000000,
+   "date": "2026-10-12",
+   "name": "Turn2X",
+   "title": "Turn2X sammelt 20 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/10/12/meeting-area-whaaat-ai-gaius-twentyfour-industries-aignostics-turn2x/"
+  }
+ ],
+ "_names": {
+  "221bselect": {
+   "name": "221bSelect",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "abnoba": {
+   "name": "Abnoba",
+   "url": "https://www.deutsche-startups.de/2026/11/17/5-neue-startups-fideno-gobonki-abnoba-symbioflow-hoosh/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.abnoba.de/"
+  },
+  "adjuvanto": {
+   "name": "Adjuvanto",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": "https://www.adjuvanto.com/"
+  },
+  "adlessly": {
+   "name": "adlessly",
+   "url": "https://www.deutsche-startups.de/2026/11/10/5-neue-startups-adlessly-ankerkern-cloudginny-wunderli-flocta/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "adnio": {
+   "name": "ad.nio",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": "https://www.adnio.de/"
+  },
+  "aedil": {
+   "name": "AEDIL",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": "https://aedil.ai"
+  },
+  "aeduco": {
+   "name": "aeduco",
+   "url": "https://www.deutsche-startups.de/2026/10/20/aeduco-youspan-nyma-truckfolio-volt-mover/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "aeos": {
+   "name": "AEOS",
+   "url": "https://www.deutsche-startups.de/2026/11/09/5-neue-startups-anita-legal-solistiq-leadflow-aionic-labs-aeos/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "aerlin": {
+   "name": "AERLIN",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": "https://www.aerlin.com/"
+  },
+  "aesthos": {
+   "name": "AesthOS",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://aesthos.de"
+  },
+  "aeya": {
+   "name": "Aeya",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "ailizatransformation": {
+   "name": "AILIZA Transformation",
+   "url": "https://www.deutsche-startups.de/2026/10/19/5-neue-startups-mathion-unscripted-signteq-arcos-ailiza-transformation/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "aimpera": {
+   "name": "aimpera",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": "https://aimpera.de"
+  },
+  "aioniclabs": {
+   "name": "Aionic Labs",
+   "url": "https://www.deutsche-startups.de/2026/11/09/5-neue-startups-anita-legal-solistiq-leadflow-aionic-labs-aeos/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "aiploya": {
+   "name": "Aiploya",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "aistralys": {
+   "name": "Aistralys",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": "https://aistralys.com"
+  },
+  "aithonrobotics": {
+   "name": "Aithon Robotics",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "alignhealth": {
+   "name": "Align Health",
+   "url": "https://www.deutsche-startups.de/2026/11/25/5-neue-startups-hirebotiq-vivorio-foodfor-align-health-lexbau/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://alignhealth.io"
+  },
+  "amara": {
+   "name": "Amara",
+   "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "ambumetric": {
+   "name": "AmbuMetric",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "anitalegal": {
+   "name": "Anita Legal",
+   "url": "https://www.deutsche-startups.de/2026/11/09/5-neue-startups-anita-legal-solistiq-leadflow-aionic-labs-aeos/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.anita.legal/"
+  },
+  "ankerkern": {
+   "name": "Ankerkern",
+   "url": "https://www.deutsche-startups.de/2026/11/10/5-neue-startups-adlessly-ankerkern-cloudginny-wunderli-flocta/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://ankerkern.de"
+  },
+  "anora": {
+   "name": "ANORA",
+   "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "anoritech": {
+   "name": "Anori Tech",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": "https://anoritech.com"
+  },
+  "arbinomos": {
+   "name": "Arbinomos",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": "https://www.arbinomos.com/"
+  },
+  "arcos": {
+   "name": "Arcos",
+   "url": "https://www.deutsche-startups.de/2026/10/19/5-neue-startups-mathion-unscripted-signteq-arcos-ailiza-transformation/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "arflo": {
+   "name": "arflo",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": "https://arflo.io"
+  },
+  "arveum": {
+   "name": "Arveum",
+   "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.arveum.ai/de"
+  },
+  "assetpatrol": {
+   "name": "AssetPatrol",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "aurelle": {
+   "name": "aurelle",
+   "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "aveela": {
+   "name": "Aveela",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "batteriepasswerk": {
+   "name": "Batteriepasswerk",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "baubyte": {
+   "name": "BauByte",
+   "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.baubyte.de/"
+  },
+  "baudisai": {
+   "name": "Baudis AI",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "beepeople": {
+   "name": "Bee People",
+   "url": "https://www.deutsche-startups.de/2026/10/26/5-neue-startups-f13-bee-people-pflegana-selbstverwalten-nauticassure/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "betterbites": {
+   "name": "better bites",
+   "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.better-bites.de/"
+  },
+  "beyondyou": {
+   "name": "Beyond You",
+   "url": "https://startupradar.substack.com/p/startup-radar-348",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "bezlad": {
+   "name": "BezLad",
+   "url": "https://www.deutsche-startups.de/2026/10/13/5-neue-startups-kuro-technology-kibundo-sapientec-bezlad-zopaai/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://bezlad.de"
+  },
+  "biwak": {
+   "name": "Biwak",
+   "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.biwak.com/"
+  },
+  "blackdocs": {
+   "name": "BlackDocs",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "caery": {
+   "name": "caery",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "calliora": {
+   "name": "calliora",
+   "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "cantime": {
+   "name": "Cantime",
+   "url": "https://startupradar.substack.com/p/startup-radar-341",
+   "via": "Startup-Radar",
+   "website": "https://www.cantime.de/de"
+  },
+  "careconnect": {
+   "name": "CareConnect",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "celsio": {
+   "name": "Celsio",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "citelm": {
+   "name": "CiteLM",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "clara": {
+   "name": "Clara",
+   "url": "https://www.deutsche-startups.de/2026/11/02/5-neue-startups-meisterpfad-tradeanymachine-clara-kopplung-systems-stauraumheld/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "clarai": {
+   "name": "CLAR AI",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "cloudginny": {
+   "name": "Cloudginny",
+   "url": "https://www.deutsche-startups.de/2026/11/10/5-neue-startups-adlessly-ankerkern-cloudginny-wunderli-flocta/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://cloudginny.com"
+  },
+  "collatio": {
+   "name": "collatio",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "compi": {
+   "name": "Compi",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "complianty": {
+   "name": "Complianty",
+   "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "coswap": {
+   "name": "CoSwap",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "covelant": {
+   "name": "Covelant",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "crewos": {
+   "name": "Crew-OS",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "curifox": {
+   "name": "CuriFox",
+   "url": "https://startupradar.substack.com/p/startup-radar-347",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "customsmasters": {
+   "name": "CustomsMasters",
+   "url": "https://www.deutsche-startups.de/2026/11/18/5-neue-startups-finches-underheard-lawyeah-swarmz-customsmasters/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "cygrid": {
+   "name": "Cygrid",
+   "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.cygrid.io/"
+  },
+  "datasphereanalytics": {
+   "name": "Datasphere Analytics",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": "https://www.datasphere-analytics.com/"
+  },
+  "dearbelly": {
+   "name": "DearBelly",
+   "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "dearnoah": {
+   "name": "Dear Noah",
+   "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "deepentix": {
+   "name": "Deepentix",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "delvo": {
+   "name": "Delvo",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://www.delvo.ai/"
+  },
+  "demtrik": {
+   "name": "demtrik",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": "https://demtrik.com/"
+  },
+  "deutschemietkaution": {
+   "name": "Deutsche Mietkaution",
+   "url": "https://www.deutsche-startups.de/2026/11/03/5-neue-startups-pitchapply-deutsche-mietkaution-onescreen-limetax-heymagda/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "donnadesk": {
+   "name": "DonnaDesk",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": "https://www.donnadesk.de/"
+  },
+  "echory": {
+   "name": "Echory",
+   "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "elevateoneai": {
+   "name": "ElevateOne.ai",
+   "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "elsterbot": {
+   "name": "Elsterbot",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "elterncrew": {
+   "name": "ElternCrew",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "entroxsystems": {
+   "name": "Entrox Systems",
+   "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "enyra": {
+   "name": "Enyra",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "erledigt": {
+   "name": "Erledigt",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "evoene": {
+   "name": "EvoEne",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "exclaimrobotics": {
+   "name": "Exclaim Robotics",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "exosphere": {
+   "name": "ExoSphere",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "f13": {
+   "name": "F13",
+   "url": "https://www.deutsche-startups.de/2026/10/26/5-neue-startups-f13-bee-people-pflegana-selbstverwalten-nauticassure/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "faceledger": {
+   "name": "FaceLedger",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": "https://faceledger.ai"
+  },
+  "farmvizion": {
+   "name": "Farmvizion",
+   "url": "https://www.deutsche-startups.de/2026/10/21/5-neue-startups-kontext-klarvus-farmvizion-kalkulai-zetteln/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "feeds": {
+   "name": "Feeds",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "fideno": {
+   "name": "Fideno",
+   "url": "https://www.deutsche-startups.de/2026/11/17/5-neue-startups-fideno-gobonki-abnoba-symbioflow-hoosh/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.fideno.io/"
+  },
+  "finches": {
+   "name": "Finches",
+   "url": "https://www.deutsche-startups.de/2026/11/18/5-neue-startups-finches-underheard-lawyeah-swarmz-customsmasters/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.finches.ai/"
+  },
+  "findar": {
+   "name": "findar",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "finls": {
+   "name": "FinLS",
+   "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.finls.de/"
+  },
+  "fintavo": {
+   "name": "fintavo",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "flocta": {
+   "name": "Flocta",
+   "url": "https://www.deutsche-startups.de/2026/11/10/5-neue-startups-adlessly-ankerkern-cloudginny-wunderli-flocta/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://flocta.com/"
+  },
+  "flottenfuchs": {
+   "name": "Flottenfuchs",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "foldcast": {
+   "name": "Foldcast",
+   "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "foodfor": {
+   "name": "FoodFor",
+   "url": "https://www.deutsche-startups.de/2026/11/25/5-neue-startups-hirebotiq-vivorio-foodfor-align-health-lexbau/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "fryte": {
+   "name": "FRYTE",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://fryte.com"
+  },
+  "fusionality": {
+   "name": "Fusionality",
+   "url": "https://www.deutsche-startups.de/2026/10/12/5-neue-startups-skylance-talkbeforedate-vanea-defence-fusionality-sonntag-energy/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "gastroflex": {
+   "name": "Gastroflex",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "getteddy": {
+   "name": "GetTeddy",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "gobonki": {
+   "name": "gobonki",
+   "url": "https://www.deutsche-startups.de/2026/11/17/5-neue-startups-fideno-gobonki-abnoba-symbioflow-hoosh/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "goneon": {
+   "name": "goNEON",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "grantflow": {
+   "name": "GrantFlow",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "grounda": {
+   "name": "Ground A",
+   "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://grounda.de"
+  },
+  "grubel": {
+   "name": "Grubel",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": "https://grubel.ai"
+  },
+  "happyhours": {
+   "name": "happy hours",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "healura": {
+   "name": "Healura",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "helliontech": {
+   "name": "Hellion Tech",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "helmit": {
+   "name": "Helmit",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": "https://www.helmit.org/de"
+  },
+  "hewosystems": {
+   "name": "HeWo Systems",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "heymagda": {
+   "name": "HeyMagda",
+   "url": "https://www.deutsche-startups.de/2026/11/03/5-neue-startups-pitchapply-deutsche-mietkaution-onescreen-limetax-heymagda/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "hirebotiq": {
+   "name": "HireBotIQ",
+   "url": "https://www.deutsche-startups.de/2026/11/25/5-neue-startups-hirebotiq-vivorio-foodfor-align-health-lexbau/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://hirebotiq.com"
+  },
+  "honiggames": {
+   "name": "Honig Games",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://honig.games/"
+  },
+  "hoosh": {
+   "name": "Hoosh",
+   "url": "https://www.deutsche-startups.de/2026/11/17/5-neue-startups-fideno-gobonki-abnoba-symbioflow-hoosh/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "immerruf": {
+   "name": "ImmerRuf",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "immofynn": {
+   "name": "ImmoFynn",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "immorivo": {
+   "name": "immorivo",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": "https://www.immorivo.de/"
+  },
+  "inseeq": {
+   "name": "inseeq",
+   "url": "https://startupradar.substack.com/p/startup-radar-347",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "instadesk": {
+   "name": "InstaDesk",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "insytes": {
+   "name": "Insytes",
+   "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.insytes.ai/"
+  },
+  "invecorum": {
+   "name": "Invecorum",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": "https://invecorum.com/"
+  },
+  "kalkulai": {
+   "name": "KalkulAI",
+   "url": "https://www.deutsche-startups.de/2026/10/21/5-neue-startups-kontext-klarvus-farmvizion-kalkulai-zetteln/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://kalkulai.de"
+  },
+  "kibundo": {
+   "name": "Kibundo",
+   "url": "https://www.deutsche-startups.de/2026/10/13/5-neue-startups-kuro-technology-kibundo-sapientec-bezlad-zopaai/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.kibundo.de/"
+  },
+  "kint": {
+   "name": "kint",
+   "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "kivenio": {
+   "name": "kivenio",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "klarbeats": {
+   "name": "KlarBeats",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": "https://www.klarbeats.com/"
+  },
+  "klarvus": {
+   "name": "Klarvus",
+   "url": "https://www.deutsche-startups.de/2026/10/21/5-neue-startups-kontext-klarvus-farmvizion-kalkulai-zetteln/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "kontext": {
+   "name": "Kontext",
+   "url": "https://www.deutsche-startups.de/2026/10/21/5-neue-startups-kontext-klarvus-farmvizion-kalkulai-zetteln/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.kontext.com/"
+  },
+  "kontier": {
+   "name": "Kontier",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "kopplungsystems": {
+   "name": "Kopplung Systems",
+   "url": "https://www.deutsche-startups.de/2026/11/02/5-neue-startups-meisterpfad-tradeanymachine-clara-kopplung-systems-stauraumheld/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "kurotechnology": {
+   "name": "Kuro Technology",
+   "url": "https://www.deutsche-startups.de/2026/10/13/5-neue-startups-kuro-technology-kibundo-sapientec-bezlad-zopaai/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "labthunder": {
+   "name": "LabThunder",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "lamarecycling": {
+   "name": "LaMa Recycling",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": "https://lamarecycling.com/"
+  },
+  "lavaloft": {
+   "name": "LavaLoft",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": "https://lavaloft.de"
+  },
+  "lawyeah": {
+   "name": "LawYeah",
+   "url": "https://www.deutsche-startups.de/2026/11/18/5-neue-startups-finches-underheard-lawyeah-swarmz-customsmasters/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.lawyeah.de/"
+  },
+  "leadflow": {
+   "name": "LeadFlow",
+   "url": "https://www.deutsche-startups.de/2026/11/09/5-neue-startups-anita-legal-solistiq-leadflow-aionic-labs-aeos/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "lebensstimmen": {
+   "name": "Lebensstimmen",
+   "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "lexbau": {
+   "name": "Lexbau",
+   "url": "https://www.deutsche-startups.de/2026/11/25/5-neue-startups-hirebotiq-vivorio-foodfor-align-health-lexbau/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://lexbau.ai"
+  },
+  "lexdial": {
+   "name": "LexDial",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": "https://lexdial.de"
+  },
+  "lily": {
+   "name": "Lily",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "limetax": {
+   "name": "Limetax",
+   "url": "https://www.deutsche-startups.de/2026/11/03/5-neue-startups-pitchapply-deutsche-mietkaution-onescreen-limetax-heymagda/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.limetax.de/"
+  },
+  "machinespace": {
+   "name": "Machinespace",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": "https://machinespace.ai"
+  },
+  "maiq": {
+   "name": "MAIQ",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": "https://maiq.ai/de"
+  },
+  "makemywork": {
+   "name": "MakeMyWork",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "matchestate": {
+   "name": "MatchEstate",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "matchimize": {
+   "name": "Matchimize",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": "https://www.matchimize.de/"
+  },
+  "matchplan": {
+   "name": "Matchplan",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": "https://www.matchplan.de/"
+  },
+  "mathion": {
+   "name": "Mathion",
+   "url": "https://www.deutsche-startups.de/2026/10/19/5-neue-startups-mathion-unscripted-signteq-arcos-ailiza-transformation/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "matihon": {
+   "name": "Matihon",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "mediclaim": {
+   "name": "MediClaim",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "meisterpfad": {
+   "name": "MeisterPfad",
+   "url": "https://www.deutsche-startups.de/2026/11/02/5-neue-startups-meisterpfad-tradeanymachine-clara-kopplung-systems-stauraumheld/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "melodic": {
+   "name": "Melodic",
+   "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "merlin": {
+   "name": "Merlin",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "minervacarbon": {
+   "name": "Minerva Carbon",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "movein24": {
+   "name": "movein24",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "musidoo": {
+   "name": "musidoo",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "naiontech": {
+   "name": "naion.tech",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": "https://naion.tech"
+  },
+  "nanolope": {
+   "name": "Nanolope",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "naturnista": {
+   "name": "naturnista",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nauticassure": {
+   "name": "NauticAssure",
+   "url": "https://www.deutsche-startups.de/2026/10/26/5-neue-startups-f13-bee-people-pflegana-selbstverwalten-nauticassure/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.nauticassure.com/"
+  },
+  "navia": {
+   "name": "Navia",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nebify": {
+   "name": "nebify",
+   "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "nemox": {
+   "name": "nemox",
+   "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://nemox.ai"
+  },
+  "neospaces": {
+   "name": "neospaces",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nestermind": {
+   "name": "nestermind",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "neuroblends": {
+   "name": "Neuroblends",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "neybor": {
+   "name": "Neybor",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nnexoro": {
+   "name": "nnexoro",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nomad24": {
+   "name": "Nomad24",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nordnungai": {
+   "name": "nordnung.ai",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "noxblanc": {
+   "name": "NoxBlanc",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "nunq": {
+   "name": "nunq",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": "https://nunq.de/de"
+  },
+  "nyma": {
+   "name": "nyma",
+   "url": "https://www.deutsche-startups.de/2026/10/20/aeduco-youspan-nyma-truckfolio-volt-mover/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "ohoya": {
+   "name": "ohoya",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "onescreen": {
+   "name": "onescreen",
+   "url": "https://www.deutsche-startups.de/2026/11/03/5-neue-startups-pitchapply-deutsche-mietkaution-onescreen-limetax-heymagda/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "orgazee": {
+   "name": "ORGAZEE",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "overfly": {
+   "name": "Overfly",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": "https://www.overfly.ai/"
+  },
+  "pakera": {
+   "name": "Pakera",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": "https://www.pakera.com/"
+  },
+  "palary": {
+   "name": "Palary",
+   "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://palary.io"
+  },
+  "palma": {
+   "name": "Palma",
+   "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "pareo": {
+   "name": "Pareo",
+   "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://pareo.ai"
+  },
+  "petplanner": {
+   "name": "PetPlanner",
+   "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://petplanner.de"
+  },
+  "pflegana": {
+   "name": "Pflegana",
+   "url": "https://www.deutsche-startups.de/2026/10/26/5-neue-startups-f13-bee-people-pflegana-selbstverwalten-nauticassure/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "pid1": {
+   "name": "PID1",
+   "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "pitchapply": {
+   "name": "PitchApply",
+   "url": "https://www.deutsche-startups.de/2026/11/03/5-neue-startups-pitchapply-deutsche-mietkaution-onescreen-limetax-heymagda/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "plurago": {
+   "name": "PLURAGO",
+   "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://plurago.ai"
+  },
+  "polygonone": {
+   "name": "Polygon One",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://polygon-one.com/"
+  },
+  "polytender": {
+   "name": "Polytender",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "privatjetone": {
+   "name": "PrivatJet.one",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "purelyte": {
+   "name": "pure.lyte",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "quintcomputing": {
+   "name": "Quint Computing",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": "https://quint-computing.com"
+  },
+  "raffleboxx": {
+   "name": "raffleboxx",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": "https://raffleboxx.de"
+  },
+  "reguly": {
+   "name": "Reguly",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "requaire": {
+   "name": "requAIre",
+   "url": "https://startupradar.substack.com/p/startup-radar-347",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "rescora": {
+   "name": "Rescora",
+   "url": "https://startupradar.substack.com/p/startup-radar-334",
+   "via": "Startup-Radar",
+   "website": "https://rescora.de"
+  },
+  "retourenampel": {
+   "name": "RetourenAmpel",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": "https://www.retourenampel.de/"
+  },
+  "rhymeq": {
+   "name": "RhymeQ",
+   "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.rhymeq.com/"
+  },
+  "rizzqo": {
+   "name": "Rizzqo",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": "https://rizzqo.com/de"
+  },
+  "rmimpact": {
+   "name": "RM Impact",
+   "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://rm-impact.ai"
+  },
+  "salesxmachina": {
+   "name": "SalesXMachina",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "sapientec": {
+   "name": "SAPIENTEC",
+   "url": "https://www.deutsche-startups.de/2026/10/13/5-neue-startups-kuro-technology-kibundo-sapientec-bezlad-zopaai/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "sci2sci": {
+   "name": "sci2sci",
+   "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "selbstverwalten": {
+   "name": "selbstverwalten.",
+   "url": "https://www.deutsche-startups.de/2026/10/26/5-neue-startups-f13-bee-people-pflegana-selbstverwalten-nauticassure/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "semanticworks": {
+   "name": "SemanticWorks",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": "https://semanticworks.de"
+  },
+  "senani": {
+   "name": "Senani",
+   "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "serwas": {
+   "name": "Serwas",
+   "url": "https://startupradar.substack.com/p/startup-radar-336",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "sheap": {
+   "name": "Sheap",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "sheforms": {
+   "name": "Sheforms",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": "https://www.sheforms.de/"
+  },
+  "signteq": {
+   "name": "signteq",
+   "url": "https://www.deutsche-startups.de/2026/10/19/5-neue-startups-mathion-unscripted-signteq-arcos-ailiza-transformation/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "sikia": {
+   "name": "Sikia",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "simheart": {
+   "name": "simHEART",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": "https://www.simheart.de/"
+  },
+  "skabe": {
+   "name": "Skabe",
+   "url": "https://startupradar.substack.com/p/startup-radar-347",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "sklavartechnologies": {
+   "name": "Sklavar Technologies",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "skylance": {
+   "name": "Skylance",
+   "url": "https://www.deutsche-startups.de/2026/10/12/5-neue-startups-skylance-talkbeforedate-vanea-defence-fusionality-sonntag-energy/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "skyxwash": {
+   "name": "skyXwash",
+   "url": "https://startupradar.substack.com/p/startup-radar-337",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "snapfusion": {
+   "name": "Snap Fusion",
+   "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://snap-fusion.com"
+  },
+  "sobbatical": {
+   "name": "Sobbatical",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "solidlabs": {
+   "name": "Solid Labs",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": "https://www.solidlabs.com/"
+  },
+  "solistiq": {
+   "name": "SOLISTIQ",
+   "url": "https://www.deutsche-startups.de/2026/11/09/5-neue-startups-anita-legal-solistiq-leadflow-aionic-labs-aeos/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://solistiq.com"
+  },
+  "sonntagenergy": {
+   "name": "Sonntag Energy",
+   "url": "https://www.deutsche-startups.de/2026/10/12/5-neue-startups-skylance-talkbeforedate-vanea-defence-fusionality-sonntag-energy/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://sonntagenergy.com"
+  },
+  "sorala": {
+   "name": "Sorala",
+   "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.sorala.de/"
+  },
+  "square8": {
+   "name": "Square8",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "starforge": {
+   "name": "Starforge",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "stauraumheld": {
+   "name": "StauraumHeld",
+   "url": "https://www.deutsche-startups.de/2026/11/02/5-neue-startups-meisterpfad-tradeanymachine-clara-kopplung-systems-stauraumheld/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "sup": {
+   "name": "S'Up",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "surgalfa": {
+   "name": "SURGALFA",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "svntn": {
+   "name": "SVNTN",
+   "url": "https://startupradar.substack.com/p/startup-radar-350",
+   "via": "Startup-Radar",
+   "website": "https://www.svntn.ai/"
+  },
+  "swarmz": {
+   "name": "Swarmz",
+   "url": "https://www.deutsche-startups.de/2026/11/18/5-neue-startups-finches-underheard-lawyeah-swarmz-customsmasters/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "symbioflow": {
+   "name": "SymbioFlow",
+   "url": "https://www.deutsche-startups.de/2026/11/17/5-neue-startups-fideno-gobonki-abnoba-symbioflow-hoosh/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://symbioflow.ai"
+  },
+  "süßakquise": {
+   "name": "Süßakquise",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "tactilia": {
+   "name": "TACTILIA",
+   "url": "https://startupradar.substack.com/p/startup-radar-353",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "talkbeforedate": {
+   "name": "TalkBeforeDate",
+   "url": "https://www.deutsche-startups.de/2026/10/12/5-neue-startups-skylance-talkbeforedate-vanea-defence-fusionality-sonntag-energy/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "tenpal": {
+   "name": "Tenpal",
+   "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "tilde": {
+   "name": "tilde",
+   "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "tillytechnology": {
+   "name": "TILLY Technology",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": "https://tilly-technology.com/de"
+  },
+  "toxhelp": {
+   "name": "Tox-help",
+   "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.tox-help.de/"
+  },
+  "tradeanymachine": {
+   "name": "TradeAnyMachine",
+   "url": "https://www.deutsche-startups.de/2026/11/02/5-neue-startups-meisterpfad-tradeanymachine-clara-kopplung-systems-stauraumheld/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.tradeanymachine.com/"
+  },
+  "truckfolio": {
+   "name": "Truckfolio",
+   "url": "https://www.deutsche-startups.de/2026/10/20/aeduco-youspan-nyma-truckfolio-volt-mover/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "uhrwerkai": {
+   "name": "Uhrwerk.AI",
+   "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "underheard": {
+   "name": "Underheard",
+   "url": "https://www.deutsche-startups.de/2026/11/18/5-neue-startups-finches-underheard-lawyeah-swarmz-customsmasters/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "unscripted": {
+   "name": "Unscripted",
+   "url": "https://www.deutsche-startups.de/2026/10/19/5-neue-startups-mathion-unscripted-signteq-arcos-ailiza-transformation/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "vaneadefence": {
+   "name": "VANEA Defence",
+   "url": "https://www.deutsche-startups.de/2026/10/12/5-neue-startups-skylance-talkbeforedate-vanea-defence-fusionality-sonntag-energy/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "velto": {
+   "name": "Velto",
+   "url": "https://startupradar.substack.com/p/startup-radar-338",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "vinishu": {
+   "name": "Vinishu",
+   "url": "https://www.deutsche-startups.de/2026/12/01/5-neue-startups-entrox-systems-echory-vinishu-nebify-tox-help/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "viridion": {
+   "name": "VIRIDION",
+   "url": "https://www.deutsche-startups.de/2026/11/30/5-neue-startups-snap-fusion-rhymeq-viridion-palary-kint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.viridion.de/de"
+  },
+  "vivorio": {
+   "name": "Vivorio",
+   "url": "https://www.deutsche-startups.de/2026/11/25/5-neue-startups-hirebotiq-vivorio-foodfor-align-health-lexbau/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "voicebooker": {
+   "name": "VoiceBooker",
+   "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "voicehookai": {
+   "name": "voicehook.ai",
+   "url": "https://startupradar.substack.com/p/startup-radar-352",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "voltmover": {
+   "name": "Volt Mover",
+   "url": "https://www.deutsche-startups.de/2026/10/20/aeduco-youspan-nyma-truckfolio-volt-mover/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "willidrop": {
+   "name": "Willidrop",
+   "url": "https://startupradar.substack.com/p/startup-radar-335",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "worklayer": {
+   "name": "Worklayer",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "wunderli": {
+   "name": "Wunderli",
+   "url": "https://www.deutsche-startups.de/2026/11/10/5-neue-startups-adlessly-ankerkern-cloudginny-wunderli-flocta/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "xheron": {
+   "name": "xHeron",
+   "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.xheron.com/"
+  },
+  "ylab": {
+   "name": "YLAB",
+   "url": "https://startupradar.substack.com/p/startup-radar-344",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "yourline": {
+   "name": "Yourline",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "youspan": {
+   "name": "YOUspan",
+   "url": "https://www.deutsche-startups.de/2026/10/20/aeduco-youspan-nyma-truckfolio-volt-mover/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://youspan.de"
+  },
+  "yummyworld": {
+   "name": "yummy.world",
+   "url": "https://startupradar.substack.com/p/startup-radar-340",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "zeitai": {
+   "name": "Zeit AI",
+   "url": "https://startupradar.substack.com/p/startup-radar-342",
+   "via": "Startup-Radar",
+   "website": "https://www.zeit-ai.com/"
+  },
+  "zetteln": {
+   "name": "Zetteln",
+   "url": "https://www.deutsche-startups.de/2026/10/21/5-neue-startups-kontext-klarvus-farmvizion-kalkulai-zetteln/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "zopaai": {
+   "name": "ZopaAI",
+   "url": "https://www.deutsche-startups.de/2026/10/13/5-neue-startups-kuro-technology-kibundo-sapientec-bezlad-zopaai/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://zopaai.com"
+  },
+  "zurahealth": {
+   "name": "Zura Health",
+   "url": "https://startupradar.substack.com/p/startup-radar-349",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "zvgmelder": {
+   "name": "ZVG Melder",
+   "url": "https://startupradar.substack.com/p/startup-radar-339",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "zymbiox": {
+   "name": "Zymbiox",
+   "url": "https://startupradar.substack.com/p/startup-radar-351",
+   "via": "Startup-Radar",
+   "website": ""
+  },
+  "änny": {
+   "name": "änny",
+   "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  }
+ },
+ "_startupradar": {
+  "looked_up": []
+ },
+ "a4vr.com": "2026-11-28",
+ "abnoba.de": "2026-12-04",
+ "accure.net": "2026-11-28",
+ "ackerpause.de": "2026-11-28",
+ "actitrexx.de": "2026-12-04",
+ "adbaker.de": "2026-11-28",
+ "adiutabyte.de": "2026-11-28",
+ "adivo.vet": "2026-12-04",
+ "adjucor.com": "2026-12-04",
+ "adjuvanto.com": "2026-12-04",
+ "adlatus-robotics.com": "2026-12-04",
+ "adnio.de": "2026-12-04",
+ "advanova.de": "2026-12-04",
+ "aedifion.com": "2026-11-28",
+ "aedil.ai": "2026-12-04",
+ "aerlin.com": "2026-12-04",
+ "aeroc.earth": "2026-11-28",
+ "aesthos.de": "2026-12-04",
+ "agenticsystems.de": "2026-11-28",
+ "agriportance.com": "2026-12-04",
+ "ai-predict.de": "2026-12-04",
+ "aidonic.io": "2026-11-28",
+ "aignostics.com": "2026-12-04",
+ "aimpera.de": "2026-12-04",
+ "airgateway.com": "2026-12-04",
+ "airgreets.com": "2026-11-28",
+ "airia.de": "2026-11-28",
+ "aisler.net": "2026-11-28",
+ "aistralys.com": "2026-12-04",
+ "akirolabs.com": "2026-12-04",
+ "akribion-therapeutics.com": "2026-12-04",
+ "alignhealth.io": "2026-12-04",
+ "alpineeagle.com": "2026-12-04",
+ "alsterscience.com": "2026-12-04",
+ "altavo.eu": "2026-12-04",
+ "alteva.tech": "2026-12-04",
+ "ama-mind.com": "2026-11-28",
+ "amalitech.com": "2026-11-28",
+ "amber.de": "2026-11-28",
+ "amedrix.de": "2026-12-04",
+ "angiolutions.com": "2026-12-04",
+ "animalchat.net": "2026-11-28",
+ "anita.legal": "2026-12-04",
+ "ankerkern.de": "2026-12-04",
+ "annea.ai": "2026-11-28",
+ "anny.co": "2026-11-28",
+ "anoritech.com": "2026-12-04",
+ "anybill.de": "2026-12-04",
+ "anzeiger24.de": "2026-11-28",
+ "apadua.com": "2026-11-28",
+ "aparkado.de": "2026-11-28",
+ "apartments-b2b.com": "2026-11-28",
+ "apira.eu": "2026-11-28",
+ "app.unlock-ai.io": "2026-11-28",
+ "appizy.com": "2026-11-28",
+ "applanga.com": "2026-12-04",
+ "apronex.de": "2026-11-28",
+ "arbinomos.com": "2026-12-04",
+ "arcos.eu": "2026-12-04",
+ "arflo.io": "2026-12-04",
+ "artaios.ai": "2026-11-28",
+ "arvatis.com": "2026-11-28",
+ "arveum.ai": "2026-12-04",
+ "asa-enzyme.de": "2026-12-04",
+ "asanarebel.com": "2026-12-04",
+ "asgoodaspros.com": "2026-11-28",
+ "attenio.de": "2026-12-04",
+ "audavis.ai": "2026-12-04",
+ "audiocure.com": "2026-12-04",
+ "auditone.io": "2026-12-04",
+ "audoora.de": "2026-11-28",
+ "aurora-nutrio.com": "2026-11-28",
+ "autarkize.com": "2026-12-04",
+ "autoaid.de": "2026-12-04",
+ "auxilius.ai": "2026-12-04",
+ "avelios.com": "2026-12-04",
+ "awaris.de": "2026-11-28",
+ "balanced-technology.de": "2026-11-28",
+ "baltoo.net": "2026-11-28",
+ "banxware.com": "2026-12-04",
+ "baoo.app": "2026-11-28",
+ "barricadix.de": "2026-11-28",
+ "basuha.com": "2026-11-28",
+ "baubyte.de": "2026-12-04",
+ "bauerntuete.de": "2026-11-28",
+ "bayti-hier.de": "2026-11-28",
+ "bcnp-consultants.com": "2026-12-04",
+ "beel.com": "2026-12-04",
+ "beeoled.com": "2026-12-04",
+ "beesharing.eu": "2026-11-28",
+ "behome.info": "2026-11-28",
+ "belyntic.com": "2026-12-04",
+ "better-bites.de": "2026-12-04",
+ "betterfront.io": "2026-12-04",
+ "betterplace.org": "2026-11-28",
+ "beyond-you.net": "2026-11-28",
+ "bezlad.de": "2026-12-04",
+ "bezma.net": "2026-11-28",
+ "biberservice.gmbh": "2026-11-28",
+ "billyard.de": "2026-11-28",
+ "bion-analytics.com": "2026-11-28",
+ "biovegan.de": "2026-11-28",
+ "biovox.systems": "2026-12-04",
+ "biwak.com": "2026-12-04",
+ "biztory.com": "2026-11-28",
+ "black-sense.de": "2026-11-28",
+ "blackbox.rocks": "2026-11-28",
+ "blackcapture.de": "2026-11-28",
+ "blockchainakademie.de": "2026-11-28",
+ "blutdruck-optimal.de": "2026-11-28",
+ "bnear.io": "2026-11-28",
+ "bookastreetartist.com": "2026-11-28",
+ "box-id.com": "2026-12-04",
+ "brainjo.de": "2026-12-04",
+ "brandingbrothers.de": "2026-11-28",
+ "brickspaces.de": "2026-11-28",
+ "buddybash.de": "2026-11-28",
+ "bugbrothers.de": "2026-11-28",
+ "bvcp.de": "2026-11-28",
+ "c-lecta.com": "2026-12-04",
+ "caeli-wind.de": "2026-12-04",
+ "cakerella.de": "2026-11-28",
+ "callanerd.help": "2026-11-28",
+ "cancilico.com": "2026-12-04",
+ "cankado.com": "2026-11-28",
+ "cannamedical.com": "2026-11-28",
+ "cantime.de": "2026-12-04",
+ "capical.de": "2026-12-04",
+ "capitalpioneers.de": "2026-11-28",
+ "carboninstead.de": "2026-11-28",
+ "carmasec.com": "2026-11-28",
+ "casavi.de": "2026-12-04",
+ "casavitri.com": "2026-11-28",
+ "cathago.de": "2026-11-28",
+ "ceregate.com": "2026-12-04",
+ "certivity.io": "2026-12-04",
+ "cevotec.com": "2026-12-04",
+ "cfgo.de": "2026-11-28",
+ "chargeunity.de": "2026-11-28",
+ "chargex.de": "2026-11-28",
+ "ci-hub.com": "2026-12-04",
+ "circonomit.com": "2026-11-28",
+ "circuly.io": "2026-11-28",
+ "circunomics.com": "2026-11-28",
+ "clevernow.com": "2026-11-28",
+ "clickworker.de": "2026-12-04",
+ "climatefarmers.org": "2026-11-28",
+ "cloudginny.com": "2026-12-04",
+ "cloudsquid.io": "2026-12-04",
+ "co-pha.com": "2026-11-28",
+ "co-reactive.com": "2026-12-04",
+ "co-writer.ai": "2026-11-28",
+ "coartifact.com": "2026-11-28",
+ "cobago.de": "2026-11-28",
+ "cocomore.de": "2026-11-28",
+ "codiviti.de": "2026-11-28",
+ "cognigy.com": "2026-11-28",
+ "colipi.com ": "2026-12-04",
+ "collimatehealth.com": "2026-12-04",
+ "collinor.de": "2026-12-04",
+ "colonia-aktiv.de": "2026-11-28",
+ "colonia.tech": "2026-11-28",
+ "comdocks.com": "2026-11-28",
+ "commercetools.com": "2026-11-28",
+ "comnovo.de": "2026-12-04",
+ "companycore.ai": "2026-11-28",
+ "companyon.de": "2026-11-28",
+ "compelling.ai": "2026-11-28",
+ "complero.de": "2026-11-28",
+ "compounder.eu": "2026-11-28",
+ "computomics.com": "2026-12-04",
+ "comydo.com": "2026-11-28",
+ "confovis.com": "2026-12-04",
+ "consultimator.com": "2026-11-28",
+ "conweaver.com": "2026-12-04",
+ "coredinate.de": "2026-12-04",
+ "cortec-neuro.com": "2026-12-04",
+ "crealytics.com": "2026-12-04",
+ "creative.nrw.de": "2026-11-28",
+ "crocuslabs.com": "2026-12-04",
+ "crossvertise.com": "2026-12-04",
+ "crowdfox.pro": "2026-11-28",
+ "ctrl-s.io": "2026-12-04",
+ "cuciniale.com": "2026-12-04",
+ "curassist.de": "2026-11-28",
+ "customcells.de": "2026-12-04",
+ "customer-alliance.com": "2026-12-04",
+ "cutnut.net": "2026-11-28",
+ "cybercon.de": "2026-11-28",
+ "cyclelasers.com": "2026-12-04",
+ "cyclize.de": "2026-12-04",
+ "cyclomedica.com": "2026-11-28",
+ "cygrid.io": "2026-12-04",
+ "dailyvents.de": "2026-11-28",
+ "datads.io": "2026-11-28",
+ "datasolut.com": "2026-11-28",
+ "datasphere-analytics.com": "2026-12-04",
+ "datendo.de": "2026-11-28",
+ "dcimmo.de": "2026-11-28",
+ "dcubed.space": "2026-12-04",
+ "ddmconsulting.eu": "2026-11-28",
+ "de.bodyresonance.org": "2026-11-28",
+ "de.ecentime.com": "2026-11-28",
+ "de.lawlift.com": "2026-11-28",
+ "de.welect.de": "2026-11-28",
+ "dearemployee.de": "2026-12-04",
+ "deck9.co": "2026-11-28",
+ "deepl.com": "2026-11-28",
+ "deepscenario.com": "2026-12-04",
+ "deepset.ai": "2026-11-28",
+ "deepskill.com": "2026-12-04",
+ "deinepflege.de": "2026-11-28",
+ "delvo.ai": "2026-12-04",
+ "demtrik.com": "2026-12-04",
+ "depotcharge.com": "2026-12-04",
+ "depotcity.de": "2026-11-28",
+ "dermanostic.com": "2026-11-28",
+ "designzumgenuss.de": "2026-11-28",
+ "desk-now.com": "2026-11-28",
+ "desk.ly": "2026-12-04",
+ "detox-identity.de": "2026-11-28",
+ "deutsche-technikberatung.de": "2026-11-28",
+ "deutschedigitalassets.com": "2026-12-04",
+ "devicetrust.de": "2026-12-04",
+ "dheluxe.com": "2026-11-28",
+ "dia-software.de": "2026-11-28",
+ "die-linkagentur.de": "2026-11-28",
+ "dieringe.com": "2026-11-28",
+ "digital-health-systems.com": "2026-11-28",
+ "digitando.de": "2026-11-28",
+ "dimate.de": "2026-12-04",
+ "dishr.app": "2026-11-28",
+ "distro-beat.com": "2026-11-28",
+ "divizend.com": "2026-11-28",
+ "dmed-healthcare.com": "2026-11-28",
+ "dntox.de": "2026-12-04",
+ "doctorflix.de": "2026-12-04",
+ "doinstruct.com": "2026-12-04",
+ "doli-bottles.com": "2026-11-28",
+ "donnadesk.de": "2026-12-04",
+ "doqtor.de": "2026-11-28",
+ "dotega.de": "2026-12-04",
+ "drinkforfood.de": "2026-11-28",
+ "dropfriends.com": "2026-11-28",
+ "drsam.de": "2026-11-28",
+ "durst.shop": "2026-11-28",
+ "dx-i.com": "2026-12-04",
+ "dynamaze.de": "2026-11-28",
+ "easly.de": "2026-11-28",
+ "easyfulfillment.de": "2026-11-28",
+ "eavysystems.com": "2026-11-28",
+ "ebenbuild.com": "2026-12-04",
+ "ecentime.com": "2026-11-28",
+ "echometerapp.com": "2026-11-28",
+ "echtpost.de": "2026-11-28",
+ "ecodynamics.io": "2026-11-28",
+ "ecopals.de": "2026-12-04",
+ "eddyson.de": "2026-12-04",
+ "eeden.world": "2026-12-04",
+ "egym.de": "2026-12-04",
+ "eichhorn-grundmann.de": "2026-11-28",
+ "einfacheauto.de": "2026-11-28",
+ "eit-culture-creativity.eu": "2026-11-28",
+ "emerge-tech.io": "2026-12-04",
+ "emma-matratze.de": "2026-12-04",
+ "emproof.com ": "2026-12-04",
+ "emteria.com": "2026-11-28",
+ "enercast.de": "2026-12-04",
+ "energenious.eu": "2026-11-28",
+ "eneriq.com": "2026-11-28",
+ "enerthing.com": "2026-11-28",
+ "enida.de": "2026-11-28",
+ "envelio.com": "2026-12-04",
+ "epap.app": "2026-11-28",
+ "epix-sports.com": "2026-12-04",
+ "esg-score.org": "2026-12-04",
+ "estem.de": "2026-11-28",
+ "esy-labs.de ": "2026-12-04",
+ "etvas.com": "2026-12-04",
+ "euraconsult.de": "2026-12-04",
+ "eurice.eu": "2026-12-04",
+ "eut-eilenburg.de": "2026-12-04",
+ "eventrucksack.de": "2026-11-28",
+ "everreal.co": "2026-12-04",
+ "everyone-energy.de": "2026-12-04",
+ "evlabio.com": "2026-12-04",
+ "evolute.app": "2026-11-28",
+ "evopark.de": "2026-11-28",
+ "evy-solutions.de": "2026-11-28",
+ "faccts.de": "2026-11-28",
+ "faceledger.ai": "2026-12-04",
+ "facellitate.com": "2026-12-04",
+ "fainin.com": "2026-11-28",
+ "fairdesire.com": "2026-11-28",
+ "fairfleet360.com": "2026-12-04",
+ "fairlanguage.com": "2026-11-28",
+ "fairup.events": "2026-11-28",
+ "falconwatches.de": "2026-11-28",
+ "famplus.de": "2026-12-04",
+ "fanq-app.com": "2026-11-28",
+ "fastersolutions.de": "2026-11-28",
+ "fazua.com": "2026-12-04",
+ "feelware.eu": "2026-11-28",
+ "feinwerk.koeln": "2026-11-28",
+ "felix-bauer.de": "2026-11-28",
+ "femaleinnovationhub.com": "2026-11-28",
+ "ferolabs.com": "2026-11-28",
+ "ferroelectric-memory.com": "2026-12-04",
+ "ferrosens.de": "2026-11-28",
+ "fgveurope.de": "2026-11-28",
+ "fiagon.com": "2026-12-04",
+ "fideno.io": "2026-12-04",
+ "fidlock.com": "2026-12-04",
+ "fimohealth.com": "2026-11-28",
+ "finative.com": "2026-11-28",
+ "finches.ai": "2026-12-04",
+ "findiq.de": "2026-12-04",
+ "fine.so ": "2026-12-04",
+ "finls.de": "2026-12-04",
+ "finmarie.com": "2026-12-04",
+ "fion-energy.com": "2026-12-04",
+ "flaca.ai": "2026-11-28",
+ "flightcomp.de": "2026-11-28",
+ "flirtuniversity.de": "2026-11-28",
+ "flocta.com": "2026-12-04",
+ "flowconai.com": "2026-11-28",
+ "flowdrei.de": "2026-11-28",
+ "flowtify.de": "2026-12-04",
+ "flyingshapes.com": "2026-11-28",
+ "flynex.de": "2026-12-04",
+ "foodforecast.com": "2026-11-28",
+ "forscherfrosch.de": "2026-11-28",
+ "foxbase.de": "2026-11-28",
+ "foxio.com": "2026-11-28",
+ "fraba.com": "2026-11-28",
+ "frauimmer-herrewig.de": "2026-11-28",
+ "frienton.com": "2026-11-28",
+ "fryte.com": "2026-12-04",
+ "ftapi.com": "2026-12-04",
+ "fundamentalpharma.com": "2026-12-04",
+ "furryfit.de": "2026-11-28",
+ "futalis.de": "2026-12-04",
+ "fynn.eu": "2026-11-28",
+ "gapcharge.de": "2026-11-28",
+ "gatc-biotech.com": "2026-12-04",
+ "genow.ai": "2026-12-04",
+ "gestigon.com": "2026-12-04",
+ "get-in-it.de": "2026-11-28",
+ "getbaff.de": "2026-11-28",
+ "getnate.io": "2026-11-28",
+ "getquin.com": "2026-11-28",
+ "getresponse.de": "2026-11-28",
+ "getsolyd.com": "2026-11-28",
+ "getstaymate.com": "2026-11-28",
+ "giantswarm.io": "2026-11-28",
+ "givetastic.org": "2026-11-28",
+ "givve.com": "2026-12-04",
+ "glasbote.com": "2026-11-28",
+ "glassdollar.com": "2026-12-04",
+ "glassflow.dev": "2026-12-04",
+ "gmeonline.de": "2026-12-04",
+ "gokixx.de": "2026-11-28",
+ "gokoho.de": "2026-11-28",
+ "gokonfetti.com": "2026-11-28",
+ "golfpost.de": "2026-11-28",
+ "gourmy.de": "2026-11-28",
+ "gowemote.com": "2026-11-28",
+ "grandperspective.de": "2026-12-04",
+ "greendelta.com": "2026-12-04",
+ "greenlyte.tech": "2026-11-28",
+ "greyparrot.ai": "2026-11-28",
+ "gridhound.de": "2026-11-28",
+ "gridscale.io": "2026-11-28",
+ "grounda.de": "2026-12-04",
+ "grubel.ai": "2026-12-04",
+ "gs-bavaria.com": "2026-12-04",
+ "gucobon.de": "2026-11-28",
+ "gust.network": "2026-11-28",
+ "hackmag.com": "2026-11-28",
+ "hait.it": "2026-11-28",
+ "halloklarheit.de": "2026-11-28",
+ "hamburg-startups.net": "2026-11-28",
+ "handwerkconnected.de": "2026-11-28",
+ "hanko.io": "2026-12-04",
+ "hapila.de": "2026-12-04",
+ "hbox-therapies.com": "2026-12-04",
+ "headfound.com": "2026-11-28",
+ "healex.systems": "2026-11-28",
+ "heartbeat-med.de": "2026-12-04",
+ "hellodibsly.com": "2026-11-28",
+ "helmit.org": "2026-12-04",
+ "helpcheck.de": "2026-11-28",
+ "hemdlos.de": "2026-11-28",
+ "heyama.ai": "2026-12-04",
+ "highline-technology.com": "2026-12-04",
+ "hiperscan.com": "2026-12-04",
+ "hirebotiq.com": "2026-12-04",
+ "holocafe.de": "2026-11-28",
+ "holoeye.com": "2026-12-04",
+ "homeday.de": "2026-11-28",
+ "honig.games": "2026-12-04",
+ "hornetsecurity.com": "2026-12-04",
+ "hotelkit.net": "2026-11-28",
+ "hublo.com": "2026-11-28",
+ "humboldt-innovation.de": "2026-11-28",
+ "hypewave.de": "2026-11-28",
+ "i1box.eu": "2026-11-28",
+ "i3membrane.de": "2026-12-04",
+ "ic-services.io": "2026-11-28",
+ "ico-lux.de": "2026-12-04",
+ "identityvalley.eu": "2026-11-28",
+ "iguazio.com": "2026-11-28",
+ "immersight.com": "2026-12-04",
+ "immocloud.de": "2026-11-28",
+ "immorivo.de": "2026-11-28",
+ "implisense.com": "2026-12-04",
+ "imprintec.de": "2026-11-28",
+ "inconsu.de": "2026-11-28",
+ "ineratec.de": "2026-12-04",
+ "initiative-pflegehof.de": "2026-11-28",
+ "inleap-photonics.com": "2026-12-04",
+ "inlyse.com": "2026-11-28",
+ "innersense-research.com": "2026-11-28",
+ "innovation-radicals.com": "2026-11-28",
+ "innovative-robot-delivery.com": "2026-11-28",
+ "inspekto.com": "2026-11-28",
+ "inspired.consulting": "2026-11-28",
+ "instagrid.co": "2026-12-04",
+ "instant-help.de": "2026-11-28",
+ "insytes.ai": "2026-12-04",
+ "intelligent-fluids.com": "2026-12-04",
+ "intertempi.com": "2026-11-28",
+ "invecorum.com": "2026-12-04",
+ "invenox.de": "2026-11-28",
+ "iodynamics.de": "2026-11-28",
+ "iolitec.com": "2026-12-04",
+ "ionkraft.com": "2026-12-04",
+ "ioxlab.de": "2026-11-28",
+ "iq-evolution.com": "2026-12-04",
+ "irubis.com": "2026-12-04",
+ "iteratec.de": "2026-11-28",
+ "ivoryi-friends.de": "2026-11-28",
+ "jetlite.de": "2026-11-28",
+ "jobst-technologies.com": "2026-12-04",
+ "jointhecolony.squarespace.com": "2026-11-28",
+ "joju-fruits.de": "2026-11-28",
+ "jupus.de": "2026-12-04",
+ "jurando.de": "2026-11-28",
+ "justima.app": "2026-11-28",
+ "kalkulai.de": "2026-12-04",
+ "karriere-kapitaen.com": "2026-11-28",
+ "kerith.net": "2026-11-28",
+ "kernwerk.de": "2026-11-28",
+ "kesselheld.de": "2026-11-28",
+ "kibundo.de": "2026-12-04",
+ "kinderrechteforum.org": "2026-11-28",
+ "kinoflimmern.com": "2026-11-28",
+ "kiutra.com": "2026-12-04",
+ "kiwigrid.com": "2026-12-04",
+ "klarbeats.com": "2026-12-04",
+ "klarna.com": "2026-11-28",
+ "klickown.com": "2026-11-28",
+ "koawach.de": "2026-11-28",
+ "koeltbier.de": "2026-11-28",
+ "kolping-hochschule.de": "2026-11-28",
+ "kolula.com": "2026-11-28",
+ "kommit5.de": "2026-11-28",
+ "kontext.security": "2026-12-04",
+ "kranushealth.com": "2026-12-04",
+ "kryptonauten.org": "2026-11-28",
+ "ktwtechnology.de": "2026-11-28",
+ "kuechenherde.com": "2026-11-28",
+ "kullo.net": "2026-11-28",
+ "kumo-cloud.com": "2026-11-28",
+ "kumovis.com": "2026-12-04",
+ "kupando.com": "2026-12-04",
+ "lamarecycling.com": "2026-12-04",
+ "landing.nexato.de": "2026-11-28",
+ "lasertag-evolution.com": "2026-11-28",
+ "lasthello.de": "2026-11-28",
+ "lavaloft.de": "2026-12-04",
+ "lawpilots.com": "2026-11-28",
+ "lawyeah.de": "2026-12-04",
+ "leading.de": "2026-11-28",
+ "lemon.markets": "2026-11-28",
+ "leroma.de": "2026-11-28",
+ "lexatexer.com": "2026-11-28",
+ "lexbau.ai": "2026-12-04",
+ "lexdial.de": "2026-12-04",
+ "lignopure.com": "2026-12-04",
+ "limetax.de": "2026-12-04",
+ "littleplan.de": "2026-11-28",
+ "livello.com": "2026-11-28",
+ "livescience-rfid.de": "2026-11-28",
+ "livita.tech": "2026-11-28",
+ "localgymsandfitness.com": "2026-11-28",
+ "lorylist.com": "2026-11-28",
+ "ludego.com": "2026-11-28",
+ "lumoview.com": "2026-11-28",
+ "luon.io": "2026-12-04",
+ "lytra.ai": "2026-12-04",
+ "machinespace.ai": "2026-12-04",
+ "maennermehrwert.de": "2026-11-28",
+ "magazino.eu": "2026-12-04",
+ "mahlzeit.co": "2026-11-28",
+ "mainpath.ai": "2026-12-04",
+ "maiq.ai": "2026-11-28",
+ "maisonbaum.com": "2026-11-28",
+ "mak3it.de": "2026-11-28",
+ "mandelbaum.ai": "2026-11-28",
+ "mandelkowplus.de": "2026-11-28",
+ "manebiotech.com": "2026-11-28",
+ "marble-imaging.de": "2026-12-04",
+ "marcdominick.de": "2026-11-28",
+ "matchimize.de": "2026-12-04",
+ "matchplan.de": "2026-12-04",
+ "max-academy.de": "2026-11-28",
+ "mbiomics.com": "2026-12-04",
+ "mdtbcells.com": "2026-12-04",
+ "mealmatch.de": "2026-11-28",
+ "mealmates.de": "2026-11-28",
+ "mecorad.com": "2026-11-28",
+ "mediaire.ai": "2026-12-04",
+ "medicalcooling.com": "2026-11-28",
+ "mediclix.de": "2026-11-28",
+ "medineering.de": "2026-12-04",
+ "medipee.com": "2026-11-28",
+ "medyfi.com": "2026-11-28",
+ "meet5.de": "2026-11-28",
+ "meetergo.com": "2026-11-28",
+ "meinbafoeg.de": "2026-11-28",
+ "meinprospekt.de": "2026-12-04",
+ "memetis.com": "2026-12-04",
+ "menlosystems.com": "2026-12-04",
+ "messengerpeople.com": "2026-12-04",
+ "metismotion.com": "2026-12-04",
+ "metoda.com": "2026-12-04",
+ "micksplauderei.de": "2026-11-28",
+ "microfluidic-chipshop.com": "2026-12-04",
+ "midel-photonics.de ": "2026-12-04",
+ "mighty-office.com": "2026-11-28",
+ "millennials.team": "2026-11-28",
+ "mimilicious.com": "2026-11-28",
+ "mindance.de": "2026-12-04",
+ "mindelevate.app": "2026-11-28",
+ "mindzeit.app": "2026-11-28",
+ "mintano.com": "2026-11-28",
+ "minubo.com": "2026-12-04",
+ "mirdetect.de": "2026-12-04",
+ "misterspex.de": "2026-12-04",
+ "mita-consulting.de": "2026-11-28",
+ "mitakus.de": "2026-11-28",
+ "mitigant.io": "2026-12-04",
+ "mm1.com": "2026-11-28",
+ "mobile-retter.org": "2026-11-28",
+ "mobilitysignage.com": "2026-12-04",
+ "mobilversichert.de": "2026-12-04",
+ "modelateapps.com": "2026-11-28",
+ "mooncamp.com": "2026-11-28",
+ "moqo.de": "2026-11-28",
+ "motorido.com": "2026-11-28",
+ "moverii.de": "2026-11-28",
+ "movever.de": "2026-11-28",
+ "mr-online-marketing.de": "2026-11-28",
+ "mulberrybytes.com": "2026-11-28",
+ "multibind.de": "2026-12-04",
+ "multichannelsystems.com": "2026-12-04",
+ "my-recruiter.info": "2026-11-28",
+ "mylivingtree.de": "2026-11-28",
+ "mytattoo.com": "2026-11-28",
+ "n-activefibersystems": "2026-12-04",
+ "n-actome": "2026-12-04",
+ "n-aegisitresearch": "2026-12-04",
+ "n-akknatek": "2026-12-04",
+ "n-alocalo": "2026-12-04",
+ "n-amareatechnology": "2026-12-04",
+ "n-argosmesstechnik": "2026-12-04",
+ "n-arxum": "2026-12-04",
+ "n-assemblio": "2026-12-04",
+ "n-atmosspacecargo": "2026-12-04",
+ "n-augmentedindustries": "2026-12-04",
+ "n-basemark": "2026-12-04",
+ "n-biothrust": "2026-12-04",
+ "n-bioweg": "2026-12-04",
+ "n-blackdropbiodrucker": "2026-12-04",
+ "n-cellboxsolutions": "2026-12-04",
+ "n-cellendes": "2026-12-04",
+ "n-cerabyte": "2026-12-04",
+ "n-cinference": "2026-12-04",
+ "n-co2bioclean": "2026-12-04",
+ "n-codasip": "2026-12-04",
+ "n-constellr": "2026-12-04",
+ "n-coramazetechnologies": "2026-12-04",
+ "n-cybres": "2026-12-04",
+ "n-deepdrive": "2026-12-04",
+ "n-deepen": "2026-12-04",
+ "n-deeplight": "2026-12-04",
+ "n-deeppiction": "2026-12-04",
+ "n-dermagnostix": "2026-12-04",
+ "n-devanthro": "2026-12-04",
+ "n-diamontech": "2026-12-04",
+ "n-dtspatentundrechtsanwaltepartmbb": "2026-12-04",
+ "n-duniainnovations": "2026-12-04",
+ "n-eleqtron": "2026-12-04",
+ "n-emunotherapeutics": "2026-12-04",
+ "n-energyrobotics": "2026-12-04",
+ "n-enote": "2026-12-04",
+ "n-envola": "2026-12-04",
+ "n-esenciafoodshaftungsbeschrankt": "2026-12-04",
+ "n-esqlabs": "2026-12-04",
+ "n-exomatter": "2026-12-04",
+ "n-expectedit": "2026-12-04",
+ "n-faradaicsensors": "2026-12-04",
+ "n-farminsect": "2026-12-04",
+ "n-ferroelectricmemory": "2026-12-04",
+ "n-ficontecservice": "2026-12-04",
+ "n-fluidect": "2026-12-04",
+ "n-focusedenergy": "2026-12-04",
+ "n-formove": "2026-12-04",
+ "n-freiburgermedizintechnik": "2026-12-04",
+ "n-gigahertzsolutions": "2026-12-04",
+ "n-goldendevices": "2026-12-04",
+ "n-gremseit": "2026-12-04",
+ "n-grownvalve": "2026-12-04",
+ "n-headmadematerials": "2026-12-04",
+ "n-heycharge": "2026-12-04",
+ "n-highlinetechnology": "2026-12-04",
+ "n-htghyperschalltechologiegöttigen": "2026-12-04",
+ "n-hybridlidarsystems": "2026-12-04",
+ "n-hydrogeniouslohctechnologies": "2026-12-04",
+ "n-idloop": "2026-12-04",
+ "n-indiesemiconductorffo": "2026-12-04",
+ "n-innolume": "2026-12-04",
+ "n-invitris": "2026-12-04",
+ "n-ionysis": "2026-12-04",
+ "n-isarbioscience": "2026-12-04",
+ "n-itheramedical": "2026-12-04",
+ "n-jonessolutionholding": "2026-12-04",
+ "n-kraftblock": "2026-12-04",
+ "n-kronosmechatronics": "2026-12-04",
+ "n-lastmilesemiconductor": "2026-12-04",
+ "n-leitspalt": "2026-12-04",
+ "n-levelninelabs": "2026-12-04",
+ "n-lightntec": "2026-12-04",
+ "n-livair": "2026-12-04",
+ "n-liveeo": "2026-12-04",
+ "n-localite": "2026-12-04",
+ "n-lubiseda": "2026-12-04",
+ "n-lumoviewbuildinganalytics": "2026-12-04",
+ "n-magment": "2026-12-04",
+ "n-magnothermsolutions": "2026-12-04",
+ "n-marvelfusion": "2026-12-04",
+ "n-mbnresearchcenterggmbh": "2026-12-04",
+ "n-mediri": "2026-12-04",
+ "n-meotec": "2026-12-04",
+ "n-mushlabs": "2026-12-04",
+ "n-mybiotech": "2026-12-04",
+ "n-myopax": "2026-12-04",
+ "n-nanomatch": "2026-12-04",
+ "n-nanotagbiotechnologies": "2026-12-04",
+ "n-naturerobots": "2026-12-04",
+ "n-neotechamt": "2026-12-04",
+ "n-nextnano": "2026-12-04",
+ "n-noahlabs": "2026-12-04",
+ "n-nuventura": "2026-12-04",
+ "n-nvisionquantumtechnologies": "2026-12-04",
+ "n-omegga": "2026-12-04",
+ "n-optogentech": "2026-12-04",
+ "n-orbem": "2026-12-04",
+ "n-phaseform": "2026-12-04",
+ "n-phlair": "2026-12-04",
+ "n-pispacesolutions": "2026-12-04",
+ "n-planblue": "2026-12-04",
+ "n-planeteers": "2026-12-04",
+ "n-planqc": "2026-12-04",
+ "n-plasmotion": "2026-12-04",
+ "n-polysecure": "2026-12-04",
+ "n-porous": "2026-12-04",
+ "n-precisis": "2026-12-04",
+ "n-prevent": "2026-12-04",
+ "n-printoptix": "2026-12-04",
+ "n-prosion": "2026-12-04",
+ "n-pydro": "2026-12-04",
+ "n-qcdesign": "2026-12-04",
+ "n-qlibri": "2026-12-04",
+ "n-qruise": "2026-12-04",
+ "n-quantpi": "2026-12-04",
+ "n-quantumcharginggermany": "2026-12-04",
+ "n-quantumdiamonds": "2026-12-04",
+ "n-quantunetechnologies": "2026-12-04",
+ "n-qubedot": "2026-12-04",
+ "n-radontec": "2026-12-04",
+ "n-raydiax": "2026-12-04",
+ "n-reactiverobotics": "2026-12-04",
+ "n-reverion": "2026-12-04",
+ "n-rnhale": "2026-12-04",
+ "n-rooflineai": "2026-12-04",
+ "n-schellertechnology": "2026-12-04",
+ "n-scimoelektrischehochleistungsantriebe": "2026-12-04",
+ "n-semron": "2026-12-04",
+ "n-sipearl": "2026-12-04",
+ "n-smartlane": "2026-12-04",
+ "n-smartnanotubestechnologies": "2026-12-04",
+ "n-solarmaterials": "2026-12-04",
+ "n-sorptiontechnologies": "2026-12-04",
+ "n-spearhaftungsbeschrankt": "2026-12-04",
+ "n-spinncloudsystems": "2026-12-04",
+ "n-stablenergy": "2026-12-04",
+ "n-sthesis": "2026-12-04",
+ "n-sunaprecision": "2026-12-04",
+ "n-sypox": "2026-12-04",
+ "n-tansotechnologies": "2026-12-04",
+ "n-targetsystemelektronik": "2026-12-04",
+ "n-thericon": "2026-12-04",
+ "n-tilibitnanosystems": "2026-12-04",
+ "n-tozero": "2026-12-04",
+ "n-tracebloc": "2026-12-04",
+ "n-tripleye": "2026-12-04",
+ "n-turn2x": "2026-12-04",
+ "n-twaicetechnologies": "2026-12-04",
+ "n-twinsity": "2026-12-04",
+ "n-univercellholding": "2026-12-04",
+ "n-vanevo": "2026-12-04",
+ "n-vanguardautomation": "2026-12-04",
+ "n-vcgai": "2026-12-04",
+ "n-vesselsens": "2026-12-04",
+ "n-videantis": "2026-12-04",
+ "n-vimilabs": "2026-12-04",
+ "n-visystems": "2026-12-04",
+ "n-vivalyx": "2026-12-04",
+ "n-xeleratechnologies": "2026-12-04",
+ "nahklar.de": "2026-11-28",
+ "naion.tech": "2026-12-04",
+ "naix.de": "2026-11-28",
+ "nano4imaging.com": "2026-12-04",
+ "nanoss.de": "2026-12-04",
+ "nanostruct.eu   ": "2026-12-04",
+ "nanotest.eu": "2026-12-04",
+ "naontek.de": "2026-11-28",
+ "nauticassure.com": "2026-12-04",
+ "nebula-biocides.de": "2026-12-04",
+ "nemox.ai": "2026-12-04",
+ "neoalto.com": "2026-11-28",
+ "nerou.de": "2026-11-28",
+ "nethansa.com": "2026-11-28",
+ "new-consulting.eu": "2026-11-28",
+ "nexontic.de": "2026-11-28",
+ "next-kraftwerke.de": "2026-12-04",
+ "nextgreen.de": "2026-11-28",
+ "niahealth.ai": "2026-12-04",
+ "nlevel.de": "2026-11-28",
+ "noah.tech": "2026-11-28",
+ "node.energy": "2026-12-04",
+ "nordantech.com": "2026-12-04",
+ "northdata.de": "2026-11-28",
+ "notebuddys.de": "2026-11-28",
+ "notion-systems.com": "2026-12-04",
+ "novum-engineering.com": "2026-12-04",
+ "noxon.io": "2026-12-04",
+ "numaferm.com": "2026-12-04",
+ "nunq.ai": "2026-11-28",
+ "nuuenergy.com": "2026-12-04",
+ "nuuron.com": "2026-12-04",
+ "nyris.io": "2026-11-28",
+ "o11-biomedical.com": "2026-12-04",
+ "obsurver.com": "2026-11-28",
+ "octonomy.ai": "2026-11-28",
+ "oculai.de": "2026-12-04",
+ "oculavis.de": "2026-11-28",
+ "odacova.de": "2026-11-28",
+ "ofrieda.de": "2026-11-28",
+ "omeicos.com": "2026-12-04",
+ "ondeso.com": "2026-12-04",
+ "onepark.co": "2026-11-28",
+ "onomotion.com": "2026-11-28",
+ "optcl.io": "2026-11-28",
+ "opus-tech.ai": "2026-11-28",
+ "ordernaut.de": "2026-11-28",
+ "orderspot.de": "2026-11-28",
+ "othermo.de": "2026-11-28",
+ "ourdreamteam.io": "2026-11-28",
+ "outerscore.com": "2026-11-28",
+ "overfly.ai": "2026-12-04",
+ "ovolution.rocks": "2026-11-28",
+ "pactos.ai": "2026-12-04",
+ "pagent.ai": "2026-11-28",
+ "pakera.com": "2026-12-04",
+ "palary.io": "2026-12-04",
+ "palveera.com": "2026-12-04",
+ "panos.ai": "2026-11-28",
+ "pantherna-therapeutics.com": "2026-12-04",
+ "pareo.ai": "2026-12-04",
+ "paul-adolphs.de": "2026-11-28",
+ "payactive.eu": "2026-11-28",
+ "perfect-id.com": "2026-11-28",
+ "perfmatters.io": "2026-11-28",
+ "performanat.de": "2026-12-04",
+ "perspicuum.net": "2026-11-28",
+ "perto.de": "2026-11-28",
+ "petplanner.de": "2026-12-04",
+ "phoenixwall.com": "2026-11-28",
+ "phytonics.tech": "2026-12-04",
+ "picolas.de": "2026-12-04",
+ "picoquant.com": "2026-12-04",
+ "pillentaxi.de": "2026-11-28",
+ "pinkbus.de": "2026-11-28",
+ "pirate.global": "2026-11-28",
+ "pivio.ai": "2026-11-28",
+ "pixelphotonics.com": "2026-12-04",
+ "plagscan.com": "2026-11-28",
+ "planted.green": "2026-11-28",
+ "plastformance.com": "2026-12-04",
+ "plaze.in": "2026-11-28",
+ "plixos.com": "2026-12-04",
+ "plurago.ai": "2026-12-04",
+ "plusx.social": "2026-11-28",
+ "pmci.de": "2026-11-28",
+ "pododesk.de": "2026-11-28",
+ "polightfilters.com": "2026-11-28",
+ "poligy.com": "2026-11-28",
+ "polygon-one.com": "2026-12-04",
+ "popularc.com": "2026-11-28",
+ "pospulse.com": "2026-12-04",
+ "postando.de": "2026-11-28",
+ "postingboost.de": "2026-11-28",
+ "pozi.tech": "2026-11-28",
+ "praxis-eins.de": "2026-12-04",
+ "preisenergie.de": "2026-11-28",
+ "prematchapp.de": "2026-11-28",
+ "preomics.com": "2026-12-04",
+ "preplounge.com": "2026-11-28",
+ "prepmymeal.de": "2026-11-28",
+ "presentandfuture.de": "2026-11-28",
+ "pressmatrix.de": "2026-12-04",
+ "preventicus.com": "2026-12-04",
+ "primogene.bio": "2026-12-04",
+ "protostart.de": "2026-11-28",
+ "proximafusion.com": "2026-12-04",
+ "psycurio.de": "2026-11-28",
+ "psytastic.de": "2026-11-28",
+ "pulsar-photonics.de": "2026-12-04",
+ "purenum.com ": "2026-12-04",
+ "puripet.de": "2026-11-28",
+ "pxl-vision.com": "2026-12-04",
+ "qcentris.com": "2026-11-28",
+ "qualifio.com": "2026-11-28",
+ "quantumsimulations.de": "2026-12-04",
+ "quentic.de": "2026-12-04",
+ "quint-computing.com": "2026-12-04",
+ "quiply.com": "2026-11-28",
+ "quobyte.com": "2026-12-04",
+ "r3dt.com": "2026-12-04",
+ "rabot.energy": "2026-12-04",
+ "radbonus.com": "2026-11-28",
+ "radooh.com": "2026-11-28",
+ "raffleboxx.de": "2026-12-04",
+ "raidboxes.de": "2026-11-28",
+ "raising-perspectives.com": "2026-11-28",
+ "raketenstart.de": "2026-11-28",
+ "readymade-furniture.de": "2026-11-28",
+ "realto.pro": "2026-11-28",
+ "recruitix.eu": "2026-12-04",
+ "recyda.com": "2026-11-28",
+ "redmimicry.com": "2026-12-04",
+ "redpepper.de": "2026-11-28",
+ "refined-lasers.com": "2026-12-04",
+ "reflexaerospace.com ": "2026-12-04",
+ "refoxy.com": "2026-11-28",
+ "refuel.green": "2026-12-04",
+ "reiseretter.de": "2026-11-28",
+ "rement.tech": "2026-12-04",
+ "remind.me ": "2026-12-04",
+ "remoli.vercel.app": "2026-11-28",
+ "repair-rebels.com": "2026-11-28",
+ "requaire.com": "2026-11-28",
+ "rescora.de": "2026-12-04",
+ "resolve-biosciences.com": "2026-12-04",
+ "resourcify.de": "2026-12-04",
+ "respeak.io": "2026-11-28",
+ "retourenampel.de": "2026-12-04",
+ "retraced.co": "2026-11-28",
+ "reverse.fashion": "2026-12-04",
+ "revier.bio": "2026-12-04",
+ "revotion.de": "2026-11-28",
+ "rheingas.de": "2026-11-28",
+ "rhetoriktrainer-vr.de": "2026-11-28",
+ "rhymeq.com": "2026-12-04",
+ "rimasys.com": "2026-12-04",
+ "rise.tech": "2026-11-28",
+ "rizzqo.com": "2026-12-04",
+ "rm-impact.ai": "2026-12-04",
+ "roamlike.com": "2026-11-28",
+ "robinfoot.de": "2026-11-28",
+ "roover.de": "2026-11-28",
+ "ruhrsource.com": "2026-11-28",
+ "sa-voir.de": "2026-11-28",
+ "sablono.com": "2026-12-04",
+ "sacredvalleytech.com": "2026-11-28",
+ "samplistick.de": "2026-11-28",
+ "samsongroup.com": "2026-11-28",
+ "scalue.com": "2026-11-28",
+ "schlaraffia.de": "2026-11-28",
+ "schmerztherapie-dennis-eitner.de": "2026-11-28",
+ "schnupperkurs.de": "2026-11-28",
+ "schumpeter.vc": "2026-11-28",
+ "scirhom.com": "2026-12-04",
+ "sdui.de": "2026-11-28",
+ "sedivention.com": "2026-12-04",
+ "selfapy.de": "2026-12-04",
+ "semanticworks.de": "2026-12-04",
+ "semiant.com": "2026-11-28",
+ "sendbyfriend.de": "2026-11-28",
+ "senf.koeln": "2026-11-28",
+ "senodis.io": "2026-12-04",
+ "senostic.com": "2026-12-04",
+ "senselab.io": "2026-11-28",
+ "seqana.com": "2026-12-04",
+ "sevenshift.de": "2026-11-28",
+ "sewts.de": "2026-12-04",
+ "sharealook.com": "2026-11-28",
+ "sharednc.com": "2026-11-28",
+ "sharezone.info": "2026-11-28",
+ "sheforms.de": "2026-12-04",
+ "shikenso.com": "2026-11-28",
+ "sigfox.de": "2026-11-28",
+ "sigo.green": "2026-11-28",
+ "simheart.de": "2026-12-04",
+ "simple-job.de": "2026-11-28",
+ "simpleprax.de": "2026-11-28",
+ "simplymeal.de": "2026-11-28",
+ "simreka.com": "2026-12-04",
+ "simscale.de": "2026-12-04",
+ "sioptica.com": "2026-12-04",
+ "skinmade.de": "2026-11-28",
+ "skoove.com": "2026-12-04",
+ "skulio.de": "2026-11-28",
+ "skymatic.de": "2026-11-28",
+ "smartbax.de": "2026-12-04",
+ "smarteduai.de": "2026-11-28",
+ "smarterials.berlin": "2026-12-04",
+ "smarthaustech.de": "2026-11-28",
+ "smashleads.de": "2026-11-28",
+ "smokeless.world": "2026-11-28",
+ "snabble.io": "2026-11-28",
+ "snap-fusion.com": "2026-12-04",
+ "snap-one.com": "2026-11-28",
+ "soccerwatch.tv": "2026-11-28",
+ "socialapply.de": "2026-11-28",
+ "socialimpact.eu": "2026-11-28",
+ "soforce.ai": "2026-11-28",
+ "softgarden.de": "2026-12-04",
+ "solaga.de": "2026-11-28",
+ "solaregy.de": "2026-11-28",
+ "solarspring.de": "2026-12-04",
+ "soley.io": "2026-12-04",
+ "solidlabs.com": "2026-12-04",
+ "solistiq.com": "2026-12-04",
+ "sonah.tech": "2026-11-28",
+ "sonntagenergy.com": "2026-12-04",
+ "sonormed.com": "2026-12-04",
+ "sopat.de": "2026-12-04",
+ "sorala.de": "2026-12-04",
+ "sourcera.ai": "2026-11-28",
+ "sovity.de": "2026-12-04",
+ "sparks4fin.com": "2026-11-28",
+ "sparrow.parts": "2026-11-28",
+ "spellfusion.com": "2026-11-28",
+ "sphere.com.co": "2026-11-28",
+ "spoks.de": "2026-12-04",
+ "sportsbookcloud.com": "2026-11-28",
+ "sportspeople.de": "2026-11-28",
+ "squeaker.net": "2026-11-28",
+ "squills.eu": "2026-11-28",
+ "srtd-biotech.com": "2026-12-04",
+ "staaff.ai": "2026-11-28",
+ "stackgini.de": "2026-12-04",
+ "stadtguthaben-duesseldorf.de": "2026-11-28",
+ "start-with-a-friend.de": "2026-11-28",
+ "startone.io": "2026-11-28",
+ "steuerboard.net": "2026-12-04",
+ "studirabatte.com": "2026-11-28",
+ "studydrive.net": "2026-11-28",
+ "suena.energy": "2026-11-28",
+ "summ-ai.com": "2026-11-28",
+ "surfly.com": "2026-11-28",
+ "sustainable.de": "2026-11-28",
+ "svntn.ai": "2026-12-04",
+ "swapfiets.de": "2026-11-28",
+ "symbioflow.ai": "2026-12-04",
+ "symphera.io": "2026-12-04",
+ "synnous.de": "2026-11-28",
+ "syntinels.com": "2026-11-28",
+ "syte.ms": "2026-12-04",
+ "talpasolutions.eu": "2026-12-04",
+ "tangany.com": "2026-12-04",
+ "tanked.de": "2026-11-28",
+ "tanzguru.de": "2026-11-28",
+ "tapdo.io": "2026-11-28",
+ "tapwork.de": "2026-11-28",
+ "taramax.de": "2026-11-28",
+ "taskoapp.de": "2026-11-28",
+ "taxdoo.com": "2026-12-04",
+ "taxy.io": "2026-11-28",
+ "teachino.io": "2026-11-28",
+ "tech11.com": "2026-12-04",
+ "tenderflow.de": "2026-11-28",
+ "teresa.ai": "2026-11-28",
+ "terrameta.de": "2026-11-28",
+ "terrawater.de": "2026-12-04",
+ "thinkfield.li": "2026-11-28",
+ "threedy.io": "2026-12-04",
+ "tilly-technology.com": "2026-12-04",
+ "tiramizoo.com": "2026-12-04",
+ "tiretask.de": "2026-11-28",
+ "tixeltec.com": "2026-12-04",
+ "tm3-software.de": "2026-12-04",
+ "tokiphy.com": "2026-11-28",
+ "tomorrowthings.com": "2026-12-04",
+ "tonicore.com": "2026-11-28",
+ "tox-help.de": "2026-12-04",
+ "tp21.com": "2026-12-04",
+ "tqtherapeutics.com": "2026-12-04",
+ "tracekey.com": "2026-12-04",
+ "traceless.eu": "2026-12-04",
+ "trackle.de": "2026-11-28",
+ "tradeanymachine.com": "2026-12-04",
+ "traide.ai": "2026-12-04",
+ "trailerdynamics.de": "2026-11-28",
+ "trait.club": "2026-12-04",
+ "transduodenal.com": "2026-12-04",
+ "travelhomie.com": "2026-11-28",
+ "trovara.io": "2026-11-28",
+ "troy-bleiben.de": "2026-12-04",
+ "trunksta.de": "2026-11-28",
+ "trustcerts.de": "2026-11-28",
+ "trustedreferences.de": "2026-11-28",
+ "trustnxt.com": "2026-12-04",
+ "tryworkabroad.com": "2026-11-28",
+ "ttc-ag.de": "2026-11-28",
+ "tubulis.com": "2026-12-04",
+ "tunnelware.io": "2026-11-28",
+ "tvarit.com": "2026-11-28",
+ "twogee-biotech.com": "2026-12-04",
+ "ubermetrics-technologies.com": "2026-12-04",
+ "umlaut.bio": "2026-12-04",
+ "unfall-navi.de": "2026-11-28",
+ "uniki.de": "2026-12-04",
+ "urbanground.de": "2026-12-04",
+ "url-monitor.com": "2026-11-28",
+ "valispace.com": "2026-12-04",
+ "vansite.eu": "2026-11-28",
+ "variolytics.de": "2026-12-04",
+ "varomo.de": "2026-11-28",
+ "vathos-robotics.com": "2026-11-28",
+ "veboost.de": "2026-11-28",
+ "vera-app.de": "2026-11-28",
+ "verovaccines.com": "2026-12-04",
+ "verso.de": "2026-11-28",
+ "vethome.de": "2026-11-28",
+ "vetsak.com": "2026-11-28",
+ "veynosmart.de": "2026-11-28",
+ "viamon.com": "2026-12-04",
+ "viboo.io": "2026-12-04",
+ "vioso.com": "2026-12-04",
+ "vireed.de": "2026-11-28",
+ "viridion.de": "2026-12-04",
+ "virtualq.io": "2026-12-04",
+ "visidoo.de": "2026-11-28",
+ "visiolab.io": "2026-12-04",
+ "visualmakers.de": "2026-11-28",
+ "vitascale.de": "2026-11-28",
+ "vodo.app": "2026-11-28",
+ "vogt-druck.de": "2026-12-04",
+ "voltastics.org": "2026-11-28",
+ "volterion.com": "2026-12-04",
+ "voltfang.de": "2026-11-28",
+ "volunteerworld.com": "2026-11-28",
+ "vorwaerts.com": "2026-11-28",
+ "votebase.com": "2026-11-28",
+ "vrey.io": "2026-12-04",
+ "vrt-info.de": "2026-11-28",
+ "vytal.org": "2026-11-28",
+ "wandermut.de": "2026-11-28",
+ "warenkorb.com": "2026-11-28",
+ "waschmal.de": "2026-11-28",
+ "wdw-consulting.com": "2026-11-28",
+ "weare-rooms.com": "2026-11-28",
+ "webdecologne.de": "2026-11-28",
+ "wegatech.de": "2026-11-28",
+ "wegzwei.com": "2026-11-28",
+ "wellenpuls.de": "2026-11-28",
+ "wellplayd.org": "2026-12-04",
+ "wetransform.to": "2026-12-04",
+ "whatsinmymeds.de": "2026-11-28",
+ "wienburg.io": "2026-11-28",
+ "wiferion.com": "2026-12-04",
+ "windeln.de": "2026-12-04",
+ "wirbauendigital.de": "2026-11-28",
+ "wirecloud.de": "2026-11-28",
+ "wirelane.com": "2026-12-04",
+ "wirewire.de": "2026-11-28",
+ "wohnsinn.com": "2026-11-28",
+ "woogency.de": "2026-11-28",
+ "wooknows.de": "2026-11-28",
+ "workpath.com  ": "2026-12-04",
+ "worldofvr.net": "2026-11-28",
+ "worxplorer.de": "2026-11-28",
+ "wotch.de": "2026-11-28",
+ "wpmacroverse.com": "2026-11-28",
+ "wunderbon.app": "2026-11-28",
+ "wundercurves.de": "2026-11-28",
+ "x-wind.de": "2026-11-28",
+ "xheron.com": "2026-12-04",
+ "xignsys.com": "2026-11-28",
+ "xito.one": "2026-12-04",
+ "xxformat.com": "2026-11-28",
+ "yas.life": "2026-11-28",
+ "yeswedo.de": "2026-11-28",
+ "youreasyai.de": "2026-11-28",
+ "youro.shop": "2026-11-28",
+ "youspan.de": "2026-12-04",
+ "yuccahr.com": "2026-11-28",
+ "zedira.com": "2026-12-04",
+ "zeeg.me": "2026-12-04",
+ "zeit-ai.com": "2026-12-04",
+ "zentio.io": "2026-12-04",
+ "zeroland.io": "2026-11-28",
+ "zolitron.com": "2026-11-28",
+ "zopaai.com": "2026-12-04"
+}

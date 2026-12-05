@@ -1,0 +1,41 @@
+name: Startup eintragen
+description: Trag dein Startup auf der Startup-Karte ein. Wir prüfen den Eintrag und schalten ihn frei.
+title: "Eintrag: "
+labels: ["eintrag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Eintragen! Ein Mitglied des Venture Club Münster prüft den Eintrag, meist innerhalb einer Woche.
+        Ort und Registernummer lesen wir aus dem Impressum deiner Website, die musst du nicht eintragen.
+  - type: input
+    id: name
+    attributes:
+      label: Name des Startups
+      placeholder: z. B. Pareo
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: Mit Impressum, darüber prüfen wir den Eintrag.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: Ort (optional)
+  - type: textarea
+    id: pitch
+    attributes:
+      label: Kurzbeschreibung (ein Satz)
+      placeholder: Was macht ihr, für wen?
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Einverständnis
+      options:
+        - label: Name, Website, Ort und Kurzbeschreibung dürfen auf der öffentlichen Startup-Karte erscheinen.
+          required: true

@@ -1,0 +1,4 @@
+# Manual corrections, applied on every run. domain = website without www.
+# field: exclude (value 1) | sector | city | name
+domain,field,value
+mayventures.vc,exclude,1

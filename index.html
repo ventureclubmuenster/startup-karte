@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Startup-Karte</title>
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try { const t = localStorage.getItem('sm-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+  <main class="site-main">
+    <!-- ===== Startup map module: everything inside .sm is self-contained ===== -->
+    <section class="sm" id="startup-map">
+      <div class="sm-head">
+        <div>
+          <h1>Startup-<br>Karte</h1>
+          <p class="sm-sub"><b id="stat-total">0</b> Startups · <b id="stat-month" class="hot">0</b> in Münster</p>
+        </div>
+        <button class="sm-theme" id="sm-theme" type="button" aria-label="Hell/Dunkel umschalten">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+      </div>
+
+      <div class="sm-toolbar">
+        <input id="sm-search" type="search" placeholder="Suchen" aria-label="Startups suchen">
+        <div class="sm-range" id="sm-range" role="group" aria-label="Auswahl">
+          <button data-view="all" class="on">Alle</button>
+          <button data-view="verified" title="Impressum nennt einen Handelsregistereintrag">Im Register</button>
+          <button data-view="funded" title="Finanzierungsrunde oder EU-Förderung bekannt">Finanziert</button>
+          <button data-view="new" title="In den letzten 30 Tagen neu gefunden">Neu</button>
+        </div>
+      </div>
+      <div class="sm-sectors" id="sm-sectors" role="group" aria-label="Branche"></div>
+
+      <div class="sm-body" id="sm-body">
+        <div class="sm-map-wrap">
+          <div id="sm-map"></div>
+          <div class="sm-mapctl">
+            <div class="sm-seg" id="sm-style" role="group" aria-label="Kartenstil">
+              <button type="button" data-style="hell">Hell</button>
+              <button type="button" data-style="strasse">Straßen</button>
+              <button type="button" data-style="topo">Gelände</button>
+              <button type="button" data-style="satellit">Satellit</button>
+            </div>
+            <button class="sm-ctl" id="sm-reset" type="button" title="Ganz Deutschland zeigen" aria-label="Ganz Deutschland zeigen"><i data-lucide="locate-fixed"></i></button>
+            <button class="sm-ctl" id="sm-fs" type="button" title="Vollbild" aria-label="Vollbild umschalten"><i data-lucide="maximize"></i></button>
+          </div>
+        </div>
+        <aside class="sm-list">
+          <ul id="sm-items"></ul>
+        </aside>
+      </div>
+
+      <div class="sm-foot-row">
+        <p class="sm-foot" id="sm-foot"></p>
+        <a class="sm-submit" id="sm-submit" href="#" target="_blank" rel="noopener" hidden><i data-lucide="plus"></i>Startup eintragen</a>
+      </div>
+    </section>
+    <!-- ===== /module ===== -->
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>window.SM_SUBMIT_URL = 'https://github.com/ventureclubmuenster/startup-karte/issues/new?template=startup-eintragen.yml';</script>
+  <script src="data/startups.js"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>

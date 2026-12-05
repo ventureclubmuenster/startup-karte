@@ -1,0 +1,47 @@
+# Refreshes data/startups.json every morning and commits it when something changed.
+name: Startup-Daten aktualisieren
+
+on:
+  schedule:
+    - cron: "15 4 * * *"   # daily 04:15 UTC
+  workflow_dispatch:        # manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # HTTP cache between runs: unchanged pages are not fetched again (Nominatim results are kept for a year)
+      - uses: actions/cache@v4
+        with:
+          path: pipeline/.cache
+          key: pipeline-cache-${{ github.run_id }}
+          restore-keys: pipeline-cache-
+
+      - name: Pipeline
+        run: python pipeline/run.py
+        env:
+          # Settings → Secrets and variables → Actions → New repository secret
+          OPENREGISTER_API_KEY: ${{ secrets.OPENREGISTER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # higher GitHub API limit (register announcements, self-entries)
+          # Free plan (500 credits/month): only the Münsterland, 45 km around Münster. Empty = all of Germany (Pro plan).
+          OPENREGISTER_AREA: "51.96,7.63,45"
+          OPENREGISTER_EVERY_DAYS: "7"  # search one week at a time (1 search + details)
+          OPENREGISTER_BUDGET: "120"    # max credits per run: 4 runs ≈ 480 of the 500 free credits; Pro plan: 1 day / 1500
+
+      - name: Commit, wenn sich Daten geändert haben
+        run: |
+          git config user.name "startup-karte-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/startups.json data/startups.js pipeline/state.json pipeline/registry.json pipeline/review.csv
+          git diff --cached --quiet || git commit -m "Startup-Daten aktualisiert"
+          git push
