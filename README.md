@@ -2,7 +2,7 @@
 
 Interactive map of real startups in North Rhine-Westphalia, built for the Venture Club Münster. Static page, no build step.
 
-# PULL FIRST BEFORE CHANGING ANYTHING, OTHERWISE THE PUSH WILL BE BLOCKED
+# VOR DEM ÄNDERN BITTE PULLEN, SONST WIRD DER PUSH GEBLOCKT
 
 ## Run locally
 
