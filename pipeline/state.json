@@ -1297,6 +1297,12 @@
    "via": "Startup-Radar",
    "website": ""
   },
+  "quint": {
+   "name": "Quint",
+   "url": "https://www.deutsche-startups.de/2026/12/07/5-neue-startups-square8-zura-health-tilly-technology-donnadesk-quint/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.quint.de/"
+  },
   "quintcomputing": {
    "name": "Quint Computing",
    "url": "https://startupradar.substack.com/p/startup-radar-349",
@@ -2614,6 +2620,7 @@
  "quantumsimulations.de": "2026-12-04",
  "quentic.de": "2026-12-04",
  "quint-computing.com": "2026-12-04",
+ "quint.de": "2026-12-07",
  "quiply.com": "2026-11-28",
  "quobyte.com": "2026-12-04",
  "r3dt.com": "2026-12-04",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:29:04+00:00",
+ "generatedAt": "2026-12-07T15:20:05+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -18887,7 +18887,7 @@
   {
    "id": "mintano.com",
    "name": "Mintano",
-   "legalName": "MINTANO GmbH",
+   "legalName": "Mintano GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -24312,6 +24312,35 @@
    "funding": []
   },
   {
+   "id": "quint.de",
+   "name": "Quint",
+   "legalName": "Quint Warenhandel GmbH",
+   "sector": "Sonstige",
+   "city": "Trier",
+   "state": "Rheinland-Pfalz",
+   "lat": 49.739,
+   "lng": 6.641,
+   "locationPrecision": "address",
+   "website": "https://www.quint.de/",
+   "pitch": "",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Wittlich",
+    "number": "HRB 2921"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-07",
+   "sources": [
+    {
+     "name": "deutsche-startups.de #Brandneu",
+     "url": "https://www.deutsche-startups.de/2026/12/07/5-neue-startups-square8-zura-health-tilly-technology-donnadesk-quint/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "quint-computing.com",
    "name": "Quint Computing",
    "legalName": "Quint Computing GmbH",
@@ -27584,7 +27613,7 @@
   {
    "id": "softgarden.de",
    "name": "softgarden (Exit)",
-   "legalName": "Kontrolle. Die softgarden e-recruiting GmbH",
+   "legalName": "Zustimmung der softgarden e-recruiting GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -32418,7 +32447,7 @@
   {
    "id": "vytal.org",
    "name": "VYTAL Global GmbH",
-   "legalName": "VYTAL Global GmbH",
+   "legalName": "Vytal Global GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
