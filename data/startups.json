@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:20:05+00:00",
+ "generatedAt": "2026-12-08T15:29:50+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -6978,7 +6978,7 @@
   {
    "id": "dcubed.space",
    "name": "DCUBED",
-   "legalName": "DCUBED GmbH",
+   "legalName": "Dcubed GmbH",
    "sector": "Industrie & Hardware",
    "city": "Germering",
    "state": "Bayern",
@@ -18887,7 +18887,7 @@
   {
    "id": "mintano.com",
    "name": "Mintano",
-   "legalName": "Mintano GmbH",
+   "legalName": "MINTANO GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -32447,7 +32447,7 @@
   {
    "id": "vytal.org",
    "name": "VYTAL Global GmbH",
-   "legalName": "Vytal Global GmbH",
+   "legalName": "VYTAL Global GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
