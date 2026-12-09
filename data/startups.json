@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:29:50+00:00",
+ "generatedAt": "2026-12-09T17:55:27+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -182,7 +182,7 @@
   {
    "id": "alsterscience.com",
    "name": "4 Animals AlsterScience",
-   "legalName": "AlsterScience GmbH",
+   "legalName": "4 Animals AlsterScience GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Hamburg",
    "state": "",
@@ -476,7 +476,7 @@
   {
    "id": "adnio.de",
    "name": "ad.nio",
-   "legalName": "2026 ad.nio GmbH",
+   "legalName": "ad.nio GmbH",
    "sector": "Konsum & Food",
    "city": "Leverkusen",
    "state": "Nordrhein-Westfalen",
@@ -1089,7 +1089,7 @@
   {
    "id": "aimpera.de",
    "name": "aimpera",
-   "legalName": "2026 aimpera GmbH",
+   "legalName": "aimpera GmbH",
    "sector": "Klima & Energie",
    "city": "Trier",
    "state": "Rheinland-Pfalz",
@@ -1499,7 +1499,7 @@
   {
    "id": "heyama.ai",
    "name": "Ama",
-   "legalName": "2026 ama Holding GmbH",
+   "legalName": "Name und Anschrift ama Holding GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -1649,7 +1649,7 @@
   {
    "id": "amedrix.de",
    "name": "Amedrix (Exit)",
-   "legalName": "Barth Datenschutz GmbH",
+   "legalName": "meidrix biomedicals GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Esslingen am Neckar",
    "state": "Baden-Württemberg",
@@ -1835,7 +1835,7 @@
   {
    "id": "anny.co",
    "name": "anny GmbH",
-   "legalName": "Die anny GmbH",
+   "legalName": "anny GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -1893,7 +1893,7 @@
   {
    "id": "anybill.de",
    "name": "anybill",
-   "legalName": "2026 anybill GmbH",
+   "legalName": "anybill GmbH",
    "sector": "Fintech & Insurtech",
    "city": "München",
    "state": "Bayern",
@@ -1955,7 +1955,7 @@
   {
    "id": "apadua.com",
    "name": "apadua",
-   "legalName": "2026 apadua GmbH",
+   "legalName": "apadua GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -2210,7 +2210,7 @@
   {
    "id": "arflo.io",
    "name": "arflo",
-   "legalName": "2026 arflo GmbH",
+   "legalName": "arflo GmbH",
    "sector": "Industrie & Hardware",
    "city": "Stuttgart",
    "state": "Baden-Württemberg",
@@ -2273,7 +2273,7 @@
   {
    "id": "artaios.ai",
    "name": "artaios",
-   "legalName": "2026 arttac solutions GmbH",
+   "legalName": "arttac solutions GmbH",
    "sector": "KI & Daten",
    "city": "Nürnberg",
    "state": "Bayern",
@@ -2557,7 +2557,7 @@
   {
    "id": "attenio.de",
    "name": "attenio",
-   "legalName": "Impressum der attenio GmbH",
+   "legalName": "attenio GmbH",
    "sector": "Industrie & Hardware",
    "city": "Hamburg",
    "state": "",
@@ -2765,7 +2765,7 @@
   {
    "id": "autoaid.de",
    "name": "Autoaid",
-   "legalName": "2026 autoaid GmbH",
+   "legalName": "autoaid GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Berlin",
    "state": "",
@@ -3178,7 +3178,7 @@
   {
    "id": "beel.com",
    "name": "beel (ehemals Tokenize.it)",
-   "legalName": "Tokenize.it GmbH",
+   "legalName": "Concedus GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Mittweida",
    "state": "Sachsen",
@@ -3347,7 +3347,7 @@
   {
    "id": "better-bites.de",
    "name": "better bites",
-   "legalName": "Die better bites UG (haftungsbeschränkt)",
+   "legalName": "better bites UG (haftungsbeschränkt)",
    "sector": "Industrie & Hardware",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
@@ -3376,7 +3376,7 @@
   {
    "id": "behome.info",
    "name": "Better@Home Service GmbH",
-   "legalName": "Amtsgericht AG",
+   "legalName": "Home Service GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Berlin",
    "state": "",
@@ -3548,7 +3548,7 @@
   {
    "id": "billyard.de",
    "name": "Billyard",
-   "legalName": "8 bis 10 TMG ist die billyard GmbH",
+   "legalName": "billyard GmbH",
    "sector": "Bildung & HR",
    "city": "Bonn",
    "state": "Nordrhein-Westfalen",
@@ -4643,7 +4643,7 @@
   {
    "id": "casavi.de",
    "name": "casavi",
-   "legalName": "2026 casavi GmbH",
+   "legalName": "casavi GmbH",
    "sector": "Immobilien & Bau",
    "city": "München",
    "state": "Bayern",
@@ -5301,7 +5301,7 @@
   {
    "id": "co-reactive.com",
    "name": "Co-reactive",
-   "legalName": "2025 Co-reactive GmbH",
+   "legalName": "Co-reactive GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Erkrath",
    "state": "Nordrhein-Westfalen",
@@ -5714,7 +5714,7 @@
   {
    "id": "comdaily.ai",
    "name": "comdaily GmbH",
-   "legalName": "2025 comdaily GmbH",
+   "legalName": "comdaily GmbH",
    "sector": "Klima & Energie",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -5896,7 +5896,7 @@
   {
    "id": "compelling.ai",
    "name": "Compelling",
-   "legalName": "Zustimmung der seekwhens GmbH",
+   "legalName": "seekwhens GmbH",
    "sector": "Immobilien & Bau",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -6274,7 +6274,7 @@
   {
    "id": "cortec-neuro.com",
    "name": "CorTec",
-   "legalName": "2026 CorTec GmbH",
+   "legalName": "CorTec GmbH",
    "sector": "Bildung & HR",
    "city": "Freiburg im Breisgau",
    "state": "Baden-Württemberg",
@@ -6329,7 +6329,7 @@
   {
    "id": "crealytics.com",
    "name": "Crealytics",
-   "legalName": "2024 Crealytics GmbH",
+   "legalName": "VAT-ID crealytics GmbH",
    "sector": "Software & SaaS",
    "city": "Berlin",
    "state": "",
@@ -6425,7 +6425,7 @@
   {
    "id": "crossvertise.com",
    "name": "crossvertise (Exit)",
-   "legalName": "Impressum der crossvertise GmbH",
+   "legalName": "crossvertise GmbH",
    "sector": "Konsum & Food",
    "city": "München",
    "state": "Bayern",
@@ -6483,7 +6483,7 @@
   {
    "id": "ctrl-s.io",
    "name": "ctrl+s",
-   "legalName": "2026 ctrl+s GmbH",
+   "legalName": "ctrl+s GmbH",
    "sector": "Klima & Energie",
    "city": "Berlin",
    "state": "",
@@ -6538,7 +6538,7 @@
   {
    "id": "curassist.de",
    "name": "curassist",
-   "legalName": "Marke der curassist GmbH",
+   "legalName": "curassist GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Dernbach",
    "state": "Rheinland-Pfalz",
@@ -6726,7 +6726,7 @@
   {
    "id": "cygrid.io",
    "name": "Cygrid",
-   "legalName": "2026 Cygrid GmbH",
+   "legalName": "Cygrid GmbH",
    "sector": "KI & Daten",
    "city": "Berlin",
    "state": "",
@@ -6784,7 +6784,7 @@
   {
    "id": "dmed-healthcare.com",
    "name": "d.med works",
-   "legalName": "D.Med Shared Services GmbH",
+   "legalName": "D.med Healthcare GmbH & Co. KG",
    "sector": "Gesundheit & Bio",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -6865,7 +6865,7 @@
   {
    "id": "datasolut.com",
    "name": "datasolut",
-   "legalName": "Büro Bloock Design GmbH",
+   "legalName": "Datasolut GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -7420,7 +7420,7 @@
   {
    "id": "demtrik.com",
    "name": "demtrik",
-   "legalName": "2026 demtrik GmbH",
+   "legalName": "demtrik GmbH",
    "sector": "Sonstige",
    "city": "Weilheim in Oberbayern",
    "state": "Bayern",
@@ -7884,7 +7884,7 @@
   {
    "id": "reiseretter.de",
    "name": "Die Reiseretter",
-   "legalName": "Kinglike Werbung GmbH",
+   "legalName": "Schmetterling International GmbH & Co. KG",
    "sector": "Konsum & Food",
    "city": "Plauen",
    "state": "Sachsen",
@@ -8307,7 +8307,7 @@
   {
    "id": "dotega.de",
    "name": "dotega",
-   "legalName": "2026 dotega GmbH",
+   "legalName": "dotega GmbH",
    "sector": "Immobilien & Bau",
    "city": "Stuttgart",
    "state": "Baden-Württemberg",
@@ -8853,7 +8853,7 @@
   {
    "id": "eddyson.de",
    "name": "eddyson",
-   "legalName": "Die eddyson GmbH",
+   "legalName": "eddyson GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Göttingen",
    "state": "Niedersachsen",
@@ -9150,7 +9150,7 @@
   {
    "id": "emproof.com ",
    "name": "emproof",
-   "legalName": "2026 emproof GmbH",
+   "legalName": "emproof GmbH",
    "sector": "Industrie & Hardware",
    "city": "Bochum",
    "state": "Nordrhein-Westfalen",
@@ -9179,7 +9179,7 @@
   {
    "id": "emteria.com",
    "name": "Emteria",
-   "legalName": "2017 - 2026 emteria GmbH",
+   "legalName": "emteria GmbH",
    "sector": "Industrie & Hardware",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -9272,7 +9272,7 @@
   {
    "id": "enercast.de",
    "name": "enercast",
-   "legalName": "2026 enercast GmbH",
+   "legalName": "enercast GmbH",
    "sector": "Klima & Energie",
    "city": "Kassel",
    "state": "Hessen",
@@ -9431,7 +9431,7 @@
   {
    "id": "envelio.com",
    "name": "envelio (Exit)",
-   "legalName": "2026 envelio GmbH",
+   "legalName": "envelio GmbH",
    "sector": "Klima & Energie",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -9649,7 +9649,7 @@
   {
    "id": "estem.de",
    "name": "estem",
-   "legalName": "2026 estem GmbH",
+   "legalName": "estem GmbH",
    "sector": "KI & Daten",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -9974,7 +9974,7 @@
   {
    "id": "everyone-energy.de",
    "name": "everyone energy",
-   "legalName": "Marke der ENEKA Energie & Karten GmbH",
+   "legalName": "ENEKA Energie & Karten GmbH",
    "sector": "Klima & Energie",
    "city": "Rostock",
    "state": "Mecklenburg-Vorpommern",
@@ -10340,7 +10340,7 @@
   {
    "id": "fairlanguage.com",
    "name": "Fairlanguage",
-   "legalName": "Eine Marke der LUB GmbH",
+   "legalName": "LUB GmbH",
    "sector": "Bildung & HR",
    "city": "Mannheim",
    "state": "Baden-Württemberg",
@@ -10837,7 +10837,7 @@
   {
    "id": "fgveurope.de",
    "name": "FGV Europe",
-   "legalName": "GmbH & Co. KG",
+   "legalName": "FGV Europe GmbH",
    "sector": "Sonstige",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -10965,7 +10965,7 @@
   {
    "id": "fidlock.com",
    "name": "FIDLOCK (Exit)",
-   "legalName": "FIDLOCK GmbH",
+   "legalName": "Fidlock GmbH",
    "sector": "Industrie & Hardware",
    "city": "Hannover",
    "state": "Niedersachsen",
@@ -11052,7 +11052,7 @@
   {
    "id": "finative.com",
    "name": "finative GmbH",
-   "legalName": "Copyright 2015 - 2026 finative GmbH",
+   "legalName": "finative GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -11143,7 +11143,7 @@
   {
    "id": "fine.so ",
    "name": "FINE Legal",
-   "legalName": "2026 volders GmbH",
+   "legalName": "FINE Legal GmbH",
    "sector": "Software & SaaS",
    "city": "Berlin",
    "state": "",
@@ -11198,7 +11198,7 @@
   {
    "id": "finmarie.com",
    "name": "finmarie",
-   "legalName": "FinMarie GmbH",
+   "legalName": "finmarie GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -11282,7 +11282,7 @@
   {
    "id": "flightcomp.de",
    "name": "flightcomp.de GmbH",
-   "legalName": "2023 flightcomp GmbH",
+   "legalName": "R+V Allgemeine Versicherung AG",
    "sector": "Fintech & Insurtech",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -11369,7 +11369,7 @@
   {
    "id": "flowdrei.de",
    "name": "flow3",
-   "legalName": "2026 Medical Assistance & Logistics UG (haftungsbeschränkt)",
+   "legalName": "Medical Assistance & Logistics UG (haftungsbeschränkt)",
    "sector": "Gesundheit & Bio",
    "city": "Liblar",
    "state": "Nordrhein-Westfalen",
@@ -11487,7 +11487,7 @@
   {
    "id": "flyingshapes.com",
    "name": "Flyingshapes",
-   "legalName": "2026 flyingshapes GmbH",
+   "legalName": "flyingshapes GmbH",
    "sector": "Industrie & Hardware",
    "city": "Mainz",
    "state": "Rheinland-Pfalz",
@@ -11977,7 +11977,7 @@
   {
    "id": "ofrieda.de",
    "name": "Futterzeit GmbH",
-   "legalName": "Ontaro GmbH",
+   "legalName": "Futterzeit GmbH",
    "sector": "Konsum & Food",
    "city": "Sindorf",
    "state": "Nordrhein-Westfalen",
@@ -12090,7 +12090,7 @@
   {
    "id": "get-in-it.de",
    "name": "get in GmbH (get-in-it.de / get-in-engineering.de)",
-   "legalName": "2026 get in GmbH",
+   "legalName": "Medien Union GmbH",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -12145,7 +12145,7 @@
   {
    "id": "getquin.com",
    "name": "getquin",
-   "legalName": "Axel Springer SE",
+   "legalName": "QUIN Technologies GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Berlin",
    "state": "",
@@ -12319,7 +12319,7 @@
   {
    "id": "glassdollar.com",
    "name": "GlassDollar",
-   "legalName": "2026 GlassDollar GmbH",
+   "legalName": "GlassDollar GmbH",
    "sector": "KI & Daten",
    "city": "Berlin",
    "state": "",
@@ -12679,7 +12679,7 @@
   {
    "id": "gridhound.de",
    "name": "Gridhound GmbH",
-   "legalName": "2025 gridhound GmbH",
+   "legalName": "gridhound GmbH",
    "sector": "Klima & Energie",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -12708,7 +12708,7 @@
   {
    "id": "gridscale.io",
    "name": "gridscale",
-   "legalName": "Impressum gridscale GmbH",
+   "legalName": "gridscale GmbH",
    "sector": "Software & SaaS",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -13309,7 +13309,7 @@
   {
    "id": "helpcheck.de",
    "name": "helpcheck",
-   "legalName": "Die helpcheck GmbH",
+   "legalName": "helpcheck GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -14164,7 +14164,7 @@
   {
    "id": "immersight.com",
    "name": "immersight",
-   "legalName": "Erfahrt mehr über das Unternehmen immersight GmbH",
+   "legalName": "immersight GmbH",
    "sector": "Industrie & Hardware",
    "city": "Ulm",
    "state": "Baden-Württemberg",
@@ -14222,7 +14222,7 @@
   {
    "id": "immorivo.de",
    "name": "immorivo",
-   "legalName": "Die immorivo GmbH",
+   "legalName": "immorivo GmbH",
    "sector": "Immobilien & Bau",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -14284,7 +14284,7 @@
   {
    "id": "imprintec.de",
    "name": "Imprintec",
-   "legalName": "ALEN GmbH",
+   "legalName": "Imprintec GmbH",
    "sector": "Industrie & Hardware",
    "city": "Bochum",
    "state": "Nordrhein-Westfalen",
@@ -14314,7 +14314,7 @@
   {
    "id": "inconsu.de",
    "name": "Inconsu",
-   "legalName": "2026 Inconsu GmbH",
+   "legalName": "Inconsu GmbH",
    "sector": "Klima & Energie",
    "city": "Nottuln",
    "state": "Nordrhein-Westfalen",
@@ -14406,7 +14406,7 @@
   {
    "id": "informove.com",
    "name": "Informove UG (haftungsbeschränkt)",
-   "legalName": "Die informove UG (haftungsbeschränkt)",
+   "legalName": "informove UG (haftungsbeschränkt)",
    "sector": "Software & SaaS",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -14435,7 +14435,7 @@
   {
    "id": "initiative-pflegehof.de",
    "name": "INITIATIVE PFLEGEHOF",
-   "legalName": "Registernummer der GmbH",
+   "legalName": "Initiative Pflegehof GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Zernien",
    "state": "Niedersachsen",
@@ -15686,7 +15686,7 @@
   {
    "id": "kiutra.com",
    "name": "kiutra",
-   "legalName": "2026 kiutra GmbH",
+   "legalName": "Ascon-Datenschutz GmbH & Co.KG",
    "sector": "Industrie & Hardware",
    "city": "München",
    "state": "Bayern",
@@ -15792,7 +15792,7 @@
   {
    "id": "halloklarheit.de",
    "name": "KLARHEIT",
-   "legalName": "Deutsche Bureau AG",
+   "legalName": "Klarheit Vertriebs GmbH",
    "sector": "Konsum & Food",
    "city": "Heilsbronn",
    "state": "Bayern",
@@ -15902,7 +15902,7 @@
   {
    "id": "kolula.com",
    "name": "kolula",
-   "legalName": "SchneiderGolling & Cie. AG",
+   "legalName": "Solutions UG (haftungsbeschränkt)",
    "sector": "Immobilien & Bau",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -16082,7 +16082,7 @@
   {
    "id": "kinderrechteforum.org",
    "name": "KRF (KinderRechteForum)",
-   "legalName": "Die KRF Ventures UG",
+   "legalName": "KRF KinderRechteForum gemeinnützige GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -16287,7 +16287,7 @@
   {
    "id": "koeltbier.de",
    "name": "költ",
-   "legalName": "AGB und die Datenschutzbestimmungen der költ GmbH",
+   "legalName": "költ GmbH",
    "sector": "Konsum & Food",
    "city": "Monheim am Rhein",
    "state": "Nordrhein-Westfalen",
@@ -16521,7 +16521,7 @@
   {
    "id": "de.lawlift.com",
    "name": "LAWLIFT GmbH",
-   "legalName": "2026 Lawlift GmbH",
+   "legalName": "Unternehmen LAWLIFT GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Berlin",
    "state": "",
@@ -17361,7 +17361,7 @@
   {
    "id": "magazino.eu",
    "name": "MAGAZINO (Exit)",
-   "legalName": "Impressum - Magazino GmbH",
+   "legalName": "Magazino GmbH",
    "sector": "Mobilität & Logistik",
    "city": "München",
    "state": "Bayern",
@@ -17465,7 +17465,7 @@
   {
    "id": "yas.life",
    "name": "MAGNUM EST Digital He",
-   "legalName": "YAS.life Consulting GmbH",
+   "legalName": "MAGNUM EST Digital Health GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Berlin",
    "state": "",
@@ -17520,7 +17520,7 @@
   {
    "id": "mainpath.ai",
    "name": "MainPath",
-   "legalName": "Hier stehen die Anschrift der doppelt.digital GmbH",
+   "legalName": "doppelt.digital GmbH",
    "sector": "Immobilien & Bau",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -17579,7 +17579,7 @@
   {
    "id": "maisonbaum.com",
    "name": "Maison Baum",
-   "legalName": "Co KG",
+   "legalName": "Black Forest Footwear Technologies GmbH",
    "sector": "Konsum & Food",
    "city": "Berlin",
    "state": "",
@@ -18038,7 +18038,7 @@
   {
    "id": "mealmates.de",
    "name": "mealmates",
-   "legalName": "Die mealmates GmbH",
+   "legalName": "mealmates GmbH",
    "sector": "Konsum & Food",
    "city": "Leverkusen",
    "state": "Nordrhein-Westfalen",
@@ -18093,7 +18093,7 @@
   {
    "id": "mediaire.ai",
    "name": "mediaire",
-   "legalName": "2026 mediaire GmbH",
+   "legalName": "mediaire GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Berlin",
    "state": "",
@@ -18774,7 +18774,7 @@
   {
    "id": "humboldt-innovation.de",
    "name": "Mind Intelligence",
-   "legalName": "WISTA Management GmbH",
+   "legalName": "Humboldt-Innovation GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -18887,7 +18887,7 @@
   {
    "id": "mintano.com",
    "name": "Mintano",
-   "legalName": "MINTANO GmbH",
+   "legalName": "Mintano GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -19316,7 +19316,7 @@
   {
    "id": "motorido.com",
    "name": "motorido GmbH / BIDaTRUCK",
-   "legalName": "Motorido GmbH",
+   "legalName": "motorido GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Lüdenscheid",
    "state": "Nordrhein-Westfalen",
@@ -19799,7 +19799,7 @@
   {
    "id": "naion.tech",
    "name": "naion.tech",
-   "legalName": "2026 naion.tech GmbH",
+   "legalName": "naion.tech GmbH",
    "sector": "Sonstige",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -20143,7 +20143,7 @@
   {
    "id": "nebula-biocides.de",
    "name": "Nebula Biocides",
-   "legalName": "Impressum - Nebula Biocides GmbH",
+   "legalName": "Nebula Biocides GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Greifswald",
    "state": "Mecklenburg-Vorpommern",
@@ -20172,7 +20172,7 @@
   {
    "id": "nemox.ai",
    "name": "nemox",
-   "legalName": "2026 nemox GmbH",
+   "legalName": "nemox GmbH",
    "sector": "KI & Daten",
    "city": "Bodolz",
    "state": "Bayern",
@@ -20198,7 +20198,7 @@
   {
    "id": "neoalto.com",
    "name": "Neoalto",
-   "legalName": "2026 neoalto GmbH",
+   "legalName": "neoalto GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -20313,7 +20313,7 @@
   {
    "id": "nevisq.com",
    "name": "nevisQ",
-   "legalName": "2026 nevisQ GmbH",
+   "legalName": "nevisQ GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -20775,7 +20775,7 @@
   {
    "id": "numaferm.com",
    "name": "NUMAFERM",
-   "legalName": "Evonik Industries AG",
+   "legalName": "NUMAFERM GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -20804,7 +20804,7 @@
   {
    "id": "nunq.ai",
    "name": "nunq GmbH",
-   "legalName": "2026 nunq GmbH",
+   "legalName": "nunq GmbH",
    "sector": "KI & Daten",
    "city": "Dortmund",
    "state": "Nordrhein-Westfalen",
@@ -21114,7 +21114,7 @@
   {
    "id": "oculai.de",
    "name": "oculai",
-   "legalName": "2026 oculai GmbH",
+   "legalName": "oculai GmbH",
    "sector": "KI & Daten",
    "city": "München",
    "state": "Bayern",
@@ -21172,7 +21172,7 @@
   {
    "id": "odacova.de",
    "name": "odacova",
-   "legalName": "2026 odacova UG (haftungsbeschränkt)",
+   "legalName": "odacova UG (haftungsbeschränkt)",
    "sector": "Konsum & Food",
    "city": "Dortmund",
    "state": "Nordrhein-Westfalen",
@@ -21264,7 +21264,7 @@
   {
    "id": "ondeso.com",
    "name": "ondeso",
-   "legalName": "Inhalte die ondeso GmbH",
+   "legalName": "ondeso GmbH",
    "sector": "Software & SaaS",
    "city": "Regensburg",
    "state": "Bayern",
@@ -21559,7 +21559,7 @@
   {
    "id": "othermo.de",
    "name": "Othermo",
-   "legalName": "Die othermo GmbH",
+   "legalName": "othermo GmbH",
    "sector": "Klima & Energie",
    "city": "Alzenau",
    "state": "Bayern",
@@ -21990,7 +21990,7 @@
   {
    "id": "payactive.eu",
    "name": "payactive",
-   "legalName": "Bilder liegt das Urheberrecht bei der payactive GmbH",
+   "legalName": "payactive GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Dresden",
    "state": "Sachsen",
@@ -24380,7 +24380,7 @@
   {
    "id": "quiply.com",
    "name": "Quiply",
-   "legalName": "Co KG",
+   "legalName": "G. Kraft Maschinenbau GmbH",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -24594,7 +24594,7 @@
   {
    "id": "raffleboxx.de",
    "name": "raffleboxx",
-   "legalName": "2026 raffleboxx GmbH",
+   "legalName": "raffleboxx GmbH",
    "sector": "Software & SaaS",
    "city": "Sankt Wendel",
    "state": "Saarland",
@@ -24893,7 +24893,7 @@
   {
    "id": "redpepper.de",
    "name": "red pepper Gesellschaft für neurowissenschaftliche Markenverankerung mbH",
-   "legalName": "Usercentrics GmbH",
+   "legalName": "SIX DATENSCHUTZ GmbH",
    "sector": "Sonstige",
    "city": "Bremen",
    "state": "Bremen",
@@ -25091,7 +25091,7 @@
   {
    "id": "remind.me ",
    "name": "Remind.me",
-   "legalName": "2026 remind me GmbH",
+   "legalName": "remind me GmbH",
    "sector": "Klima & Energie",
    "city": "Berlin",
    "state": "",
@@ -25175,7 +25175,7 @@
   {
    "id": "requaire.com",
    "name": "requAIre",
-   "legalName": "AIre GmbH",
+   "legalName": "requAIre GmbH",
    "sector": "Immobilien & Bau",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -25413,7 +25413,7 @@
   {
    "id": "reverse.fashion",
    "name": "reverse.fashion",
-   "legalName": "2026 reverse.fashion GmbH",
+   "legalName": "reverse.fashion GmbH",
    "sector": "Klima & Energie",
    "city": "Berlin",
    "state": "",
@@ -25617,7 +25617,7 @@
   {
    "id": "rizzqo.com",
    "name": "Rizzqo",
-   "legalName": "2026 Rizzqo GmbH",
+   "legalName": "Rizzqo GmbH",
    "sector": "Software & SaaS",
    "city": "Ahaus",
    "state": "Nordrhein-Westfalen",
@@ -25970,7 +25970,7 @@
   {
    "id": "samplistick.de",
    "name": "samplistick",
-   "legalName": "Die samplistick GmbH",
+   "legalName": "samplistick GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -26437,7 +26437,7 @@
   {
    "id": "senodis.io",
    "name": "Senodis",
-   "legalName": "Co KG",
+   "legalName": "Senodis Technologies GmbH",
    "sector": "Industrie & Hardware",
    "city": "Dresden",
    "state": "Sachsen",
@@ -26878,7 +26878,7 @@
   {
    "id": "simpleprax.de",
    "name": "Simpleprax",
-   "legalName": "2026 Simpleprax GmbH",
+   "legalName": "Simpleprax GmbH",
    "sector": "Gesundheit & Bio",
    "city": "München",
    "state": "Bayern",
@@ -27260,7 +27260,7 @@
   {
    "id": "smarthaustech.de",
    "name": "SmartHouse Technologies",
-   "legalName": "SmartHouse Technologies UG",
+   "legalName": "SmartHouse Technologies UG (haftungsbeschränkt)",
    "sector": "Konsum & Food",
    "city": "Hamburg",
    "state": "",
@@ -27554,7 +27554,7 @@
   {
    "id": "socialapply.de",
    "name": "Socialapply",
-   "legalName": "Die Socialapply UG",
+   "legalName": "Socialapply UG (haftungsbeschränkt)",
    "sector": "Software & SaaS",
    "city": "Krefeld",
    "state": "Nordrhein-Westfalen",
@@ -27613,7 +27613,7 @@
   {
    "id": "softgarden.de",
    "name": "softgarden (Exit)",
-   "legalName": "Zustimmung der softgarden e-recruiting GmbH",
+   "legalName": "softgarden e-recruiting GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -27892,7 +27892,7 @@
   {
    "id": "getsolyd.com",
    "name": "solyd",
-   "legalName": "2023 solyd GmbH",
+   "legalName": "solyd GmbH",
    "sector": "Software & SaaS",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -27979,7 +27979,7 @@
   {
    "id": "sonormed.com",
    "name": "Sonormed",
-   "legalName": "BAYOOCARE GmbH",
+   "legalName": "InfectoPharm Digital Health GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Hamburg",
    "state": "",
@@ -28467,7 +28467,7 @@
   {
    "id": "squeaker.net",
    "name": "squeaker.net GmbH",
-   "legalName": "Heydata GmbH",
+   "legalName": "lila Logistik Fulfillment Solutions GmbH & Co. KG",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -28848,7 +28848,7 @@
   {
    "id": "studirabatte.com",
    "name": "studirabatte",
-   "legalName": "Verwaltungs GmbH",
+   "legalName": "Skala Next GmbH & Co. KG",
    "sector": "Fintech & Insurtech",
    "city": "Monheim am Rhein",
    "state": "Nordrhein-Westfalen",
@@ -28877,7 +28877,7 @@
   {
    "id": "studydrive.net",
    "name": "StudyDrive",
-   "legalName": "Inhalte. Darüber hinaus übernimmt die Studydrive GmbH",
+   "legalName": "Studydrive GmbH",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -28906,7 +28906,7 @@
   {
    "id": "suena.energy",
    "name": "suena",
-   "legalName": "2025 all rights reserved by suena GmbH",
+   "legalName": "suena GmbH",
    "sector": "Klima & Energie",
    "city": "Hamburg",
    "state": "",
@@ -29270,7 +29270,7 @@
   {
    "id": "syte.ms",
    "name": "syte",
-   "legalName": "2026 syte GmbH",
+   "legalName": "syte GmbH",
    "sector": "Klima & Energie",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
@@ -29475,7 +29475,7 @@
   {
    "id": "tapdo.io",
    "name": "tapdo",
-   "legalName": "2026 tapdo technologies GmbH",
+   "legalName": "tapdo technologies GmbH",
    "sector": "Konsum & Food",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
@@ -29590,7 +29590,7 @@
   {
    "id": "taxdoo.com",
    "name": "Taxdoo",
-   "legalName": "Accounting-digital Verwaltungs GmbH",
+   "legalName": "Unternehmensberatungsgesellschaft mbH & Co. KG",
    "sector": "Fintech & Insurtech",
    "city": "Mülheim-Kärlich",
    "state": "Rheinland-Pfalz",
@@ -29703,7 +29703,7 @@
   {
    "id": "tenderflow.de",
    "name": "TenderFlow",
-   "legalName": "HubSpot Germany GmbH",
+   "legalName": "TenderFlow GmbH",
    "sector": "Software & SaaS",
    "city": "Paderborn",
    "state": "Nordrhein-Westfalen",
@@ -29761,7 +29761,7 @@
   {
    "id": "terrameta.de",
    "name": "TerraMeta 3D Laser Service",
-   "legalName": "Leica Geosystems GmbH",
+   "legalName": "Fachwerkstatt Drücker GmbH",
    "sector": "Immobilien & Bau",
    "city": "Alsdorf",
    "state": "Nordrhein-Westfalen",
@@ -30017,7 +30017,7 @@
   {
    "id": "tiramizoo.com",
    "name": "tiramizoo (Exit)",
-   "legalName": "2020 - 2026 by tiramizoo GmbH",
+   "legalName": "tiramizoo GmbH",
    "sector": "Industrie & Hardware",
    "city": "München",
    "state": "Bayern",
@@ -30368,7 +30368,7 @@
   {
    "id": "tracekey.com",
    "name": "tracekey",
-   "legalName": "Impressum - tracekey solutions GmbH",
+   "legalName": "tracekey solutions GmbH",
    "sector": "Industrie & Hardware",
    "city": "Bochum",
    "state": "Nordrhein-Westfalen",
@@ -30397,7 +30397,7 @@
   {
    "id": "traceless.eu",
    "name": "traceless materials",
-   "legalName": "2026 traceless materials GmbH",
+   "legalName": "traceless materials GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Hamburg",
    "state": "",
@@ -30650,7 +30650,7 @@
   {
    "id": "travelhomie.com",
    "name": "Tripsuit / Travelhomie",
-   "legalName": "2019 by kivili UG",
+   "legalName": "kivili UG",
    "sector": "KI & Daten",
    "city": "Hamburg",
    "state": "",
@@ -31326,7 +31326,7 @@
   {
    "id": "urban-tree-tec.de",
    "name": "urban tree tec",
-   "legalName": "2022 Urban Tree Tec GmbH",
+   "legalName": "Urban Tree Tec GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -31841,7 +31841,7 @@
   {
    "id": "viamon.com",
    "name": "Viamon",
-   "legalName": "This data cannot be assigned to specific persons by viamon GmbH",
+   "legalName": "viamon GmbH",
    "sector": "Klima & Energie",
    "city": "Kaiserslautern",
    "state": "Rheinland-Pfalz",
@@ -32048,7 +32048,7 @@
   {
    "id": "virtualq.io",
    "name": "virtualQ",
-   "legalName": "E.VITA GmbH",
+   "legalName": "LEW Verteilnetz GmbH",
    "sector": "KI & Daten",
    "city": "Stuttgart",
    "state": "Baden-Württemberg",
@@ -32618,7 +32618,7 @@
   {
    "id": "wegatech.de",
    "name": "Wegatech Greenergy GmbH",
-   "legalName": "Austria Email GmbH",
+   "legalName": "heimWatt GmbH",
    "sector": "Klima & Energie",
    "city": "Salzhausen",
    "state": "Niedersachsen",
@@ -32792,7 +32792,7 @@
   {
    "id": "betterplace.org",
    "name": "WEpads",
-   "legalName": "Angebot der betterplace.org gGmbH",
+   "legalName": "betterplace.org gGmbH",
    "sector": "Gesundheit & Bio",
    "city": "Berlin",
    "state": "",
@@ -33076,7 +33076,7 @@
   {
    "id": "woogency.de",
    "name": "WooCommerce Agentur",
-   "legalName": "Für die woogency GmbH",
+   "legalName": "woogency GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -33160,7 +33160,7 @@
   {
    "id": "tryworkabroad.com",
    "name": "Workabroad BV",
-   "legalName": "WorkAbroad GmbH",
+   "legalName": "Anbieter WorkAbroad GmbH",
    "sector": "Bildung & HR",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -33423,7 +33423,7 @@
   {
    "id": "xheron.com",
    "name": "xHeron",
-   "legalName": "2026 xHeron Solutions GmbH",
+   "legalName": "xHeron Solutions GmbH",
    "sector": "Immobilien & Bau",
    "city": "Berlin",
    "state": "",
