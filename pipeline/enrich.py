@@ -59,12 +59,57 @@ RE_PLZ = re.compile(r"(?<!\d)(?:D-[ \t]?)?(\d{5})[ \t]+((?:(?:Bad|Sankt|St\.|Ber
 RE_STREET = re.compile(r"([A-ZÄÖÜ][A-Za-zÄÖÜäöüß.\-]+(?:[ \-][A-Za-zÄÖÜäöüß.\-]+){0,3}\s\d{1,4}\s?[a-zA-Z]?(?:\s?[-–]\s?\d{1,4}[a-z]?)?)\s*[,\n]?\s*$")
 
 
+# Text a name match drags in from before the name: "Kontrolle. Die X GmbH", "Zustimmung der X GmbH",
+# "© 2017 - 2026 X GmbH", "all rights reserved by X GmbH". Each is cut off up to the name.
+LEGAL_CUTS = [
+    r"^.*[a-zäöüß]{3}[.:;]\s+",                          # earlier sentence ("Dr.", "Co." are no sentence end)
+    r"^.*?\b(?:der|die|des|den|dem|by)\s+",              # "... der X GmbH", "... by X GmbH"
+    r"^(?:Die|Der|Das)\s+",
+    r"^(?:Copyright|Impressum|Imprint)\b\s*[-–:]?\s*",
+    r"^.*?\bdas Unternehmen\s+",
+    r"^©?\s*(?:19|20)\d\d(?:\s*[-–]\s*(?:19|20)\d\d)?\s+",  # copyright years
+]
+
+
+def clean_legal(name):
+    name = re.sub(r"\s+", " ", name).strip(" ,.-©")
+    changed = True
+    while changed:
+        changed = False
+        for cut in LEGAL_CUTS:
+            rest = re.sub(cut, "", name, count=1)
+            # keep at least one word in front of the legal form
+            if rest != name and re.search(r"\S\s+" + LEGAL_FORM + r"$", rest):
+                name, changed = rest.strip(" ,.-©"), True
+    # a bare legal form ("GmbH") or a sentence fragment is no name
+    if not re.search(r"\S\s+" + LEGAL_FORM + r"$", name) or re.search(r"\b(?:der|die|des|den|dem|by)\s+" + LEGAL_FORM + r"$", name):
+        return None
+    return name
+
+
+def best_legal_name(text):
+    """Most frequent legal name in the text. Spellings that differ only in case count together;
+    ties go to the one that appears first. Deterministic, so the name doesn't flip between runs."""
+    groups = {}
+    for i, raw in enumerate(RE_LEGAL.findall(text)):
+        name = clean_legal(raw)
+        if not name:
+            continue
+        g = groups.setdefault(name.lower(), {"n": 0, "first": i, "spell": {}})
+        g["n"] += 1
+        sp = g["spell"].setdefault(name, [0, i])
+        sp[0] += 1
+    if not groups:
+        return None
+    g = min(groups.values(), key=lambda g: (-g["n"], g["first"]))
+    return min(g["spell"], key=lambda s: (-g["spell"][s][0], g["spell"][s][1]))
+
+
 def parse_impressum(text):
     info = {}
-    names = RE_LEGAL.findall(text)
-    if names:
-        best = max(set(names), key=lambda n: (names.count(n), -len(n)))
-        info["legalName"] = re.sub(r"\s+", " ", best).strip(" ,.-")
+    name = best_legal_name(text)
+    if name:
+        info["legalName"] = name
     reg = RE_REG.search(text)
     if reg:
         info["registerNumber"] = f"{reg.group(1)} {reg.group(2).strip()}"
