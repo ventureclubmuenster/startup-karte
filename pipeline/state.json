@@ -10,6 +10,13 @@
  "7learnings.com": "2026-12-04",
  "_deals": [
   {
+   "amountEUR": 150000000,
+   "date": "2026-12-14",
+   "name": "Auterion",
+   "title": "Auterion sammelt 150 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/12/14/pitch-it-zabr-black-forest-labs-hv-capital-earlybird-amnis-seven-senders/"
+  },
+  {
    "amountEUR": 23000000,
    "date": "2026-12-12",
    "name": "Rematiq",
@@ -434,6 +441,12 @@
   "calliora": {
    "name": "calliora",
    "url": "https://www.deutsche-startups.de/2026/11/04/5-neue-startups-complianty-calliora-xheron-lebensstimmen-amara/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
+  "caltrix": {
+   "name": "Caltrix",
+   "url": "https://www.deutsche-startups.de/2026/12/14/5-neue-startups-healura-caltrix-fintavo-aedil-coswap/",
    "via": "deutsche-startups.de #Brandneu",
    "website": ""
   },
