@@ -59,40 +59,93 @@ RE_PLZ = re.compile(r"(?<!\d)(?:D-[ \t]?)?(\d{5})[ \t]+((?:(?:Bad|Sankt|St\.|Ber
 RE_STREET = re.compile(r"([A-ZÄÖÜ][A-Za-zÄÖÜäöüß.\-]+(?:[ \-][A-Za-zÄÖÜäöüß.\-]+){0,3}\s\d{1,4}\s?[a-zA-Z]?(?:\s?[-–]\s?\d{1,4}[a-z]?)?)\s*[,\n]?\s*$")
 
 
-# Text a name match drags in from before the name: "Kontrolle. Die X GmbH", "Zustimmung der X GmbH",
-# "© 2017 - 2026 X GmbH", "all rights reserved by X GmbH". Each is cut off up to the name.
-LEGAL_CUTS = [
-    r"^.*[a-zäöüß]{3}[.:;]\s+",                          # earlier sentence ("Dr.", "Co." are no sentence end)
-    r"^.*?\b(?:der|die|des|den|dem|by)\s+",              # "... der X GmbH", "... by X GmbH"
-    r"^(?:Die|Der|Das)\s+",
-    r"^(?:Copyright|Impressum|Imprint)\b\s*[-–:]?\s*",
-    r"^.*?\bdas Unternehmen\s+",
-    r"^©?\s*(?:19|20)\d\d(?:\s*[-–]\s*(?:19|20)\d\d)?\s+",  # copyright years
-]
+# RE_LEGAL also catches text in front of the name: "Kontrolle. Die X GmbH", "Zustimmung der X GmbH",
+# "© 2017 - 2026 X GmbH", "all rights reserved by X GmbH". clean_legal() cuts that off, but only where the
+# words in front are clearly not part of the name ("Haus der Zukunft GmbH", "2020 Capital GmbH" stay whole).
+
+# Abbreviations that end in a full stop without ending a sentence
+ABBREVIATIONS = {"prof", "gebr", "dipl", "ing", "ges", "inh", "verw", "med", "nat", "phil", "jur", "tech", "allg", "vgl", "bzw", "str"}
+# Words that, right before "der/die/by/von ...", mean the company name starts after the article
+LEAD_WORDS = set("""
+    zustimmung genehmigung impressum imprint copyright marke marken unionsmarke produktmarke bildmarke warenzeichen kennzeichen
+    angebot angebote angeboten web-angebote inhalt inhalte website webseite webseiten internetseite internetseiten internet-seiten
+    internetauftritt plattform portal produkt produkte service kundenservice eigentum registernummer handelsregister
+    geschäftsführer geschäftsführung geschäftsleitung geschäftsbetrieb vertreter verantwortlicher betreiber anbieter mitarbeiter
+    vorstandsmitglied aufsichtsratsvorsitzender tochtergesellschaft rechtsnachfolgerin mehrheitsgesellschafterin gründung
+    grundsatzerklärung datenschutzerklärung haftung haftungsdach vermittler newsletter kontaktdaten kontaktdatenblatt
+    firmeninformationen hinweise anschrift einfluss kontrolle nutzung interessen fahrlässigkeit verantwortungsbereiches auftrag
+    social-media-profile social-media-auftritte
+    ist sind wird werden kann darf bietet übernimmt erklärt verarbeitet betrieben
+    für über bei mit von durch gegen auf unter an zwischen weder
+    reserved powered provided operated issued owned trademark behalf offerings
+""".split())
+JOINERS = {"für", "und", "and", "of", "for", "the", "der", "die", "des", "den", "dem", "by", "von"}
+RE_ARTICLE = re.compile(r"(?<!\S)(?:der|die|des|den|dem|by|von|of)\s+")
+RE_YEARS = re.compile(r"^(?:19|20)\d\d(\s*-\s*(?:19|20)\d\d)?\s+")
+RE_COPYRIGHT = re.compile(r"(?:©|\(c\)|copyright)[^\n]{0,15}$", re.I)
+RE_NO_NAME = re.compile(r"(?:^|\s)(?:[Dd](?:er|ie|as|es|en|em)|by|von|of)\s+" + LEGAL_FORM + r"$|^" + LEGAL_FORM + r"$")
 
 
-def clean_legal(name):
-    name = re.sub(r"\s+", " ", name).strip(" ,.-©")
-    changed = True
-    while changed:
-        changed = False
-        for cut in LEGAL_CUTS:
-            rest = re.sub(cut, "", name, count=1)
-            # keep at least one word in front of the legal form
-            if rest != name and re.search(r"\S\s+" + LEGAL_FORM + r"$", rest):
-                name, changed = rest.strip(" ,.-©"), True
-    # a bare legal form ("GmbH") or a sentence fragment is no name
-    if not re.search(r"\S\s+" + LEGAL_FORM + r"$", name) or re.search(r"\b(?:der|die|des|den|dem|by)\s+" + LEGAL_FORM + r"$", name):
-        return None
-    return name
+def _squash(s):
+    return re.sub(r"\s+", " ", s).strip(" ,.-©")
 
 
-def best_legal_name(text):
-    """Most frequent legal name in the text. Spellings that differ only in case count together;
-    ties go to the one that appears first. Deterministic, so the name doesn't flip between runs."""
+def _is_lead(lead):
+    """Is this text in front of an article a lead-in (True) or the start of a company name (False)?"""
+    words = lead.lower().split()
+    if not words or re.fullmatch(r"(?:copyright)?[\d\s\-]*", lead, re.I):   # "2020 - 2026 by X"
+        return True
+    plain = [w for w in lead.split() if w.isalpha() and w.islower() and w not in JOINERS]
+    return words[-1].strip(".,") in LEAD_WORDS or len(plain) >= 2   # two ordinary lowercase words: a sentence
+
+
+def clean_legal(name, before="", text=""):
+    """Company name without the text in front of it, or None if no name is left.
+    before: the characters right before the match; text: the whole page. Both only help to decide."""
+    name = _squash(name)
+    lines = {_squash(l) for l in text.splitlines()}
+
+    def cut(rest):
+        nonlocal name
+        rest = _squash(rest)
+        if rest != name and not RE_NO_NAME.search(rest):
+            name = rest
+
+    for m in reversed(list(re.finditer(r"([A-Za-zÄÖÜäöüß]{3,})[.:;]\s+", name))):
+        if m.group(1)[-3:].islower() and m.group(1).lower() not in ABBREVIATIONS:
+            cut(name[m.end():])
+            break
+    for m in reversed(list(RE_ARTICLE.finditer(name))):
+        if _is_lead(name[:m.start()]):
+            cut(name[m.end():])
+            break
+    cut(re.sub(r"^.*?\b[Dd]as Unternehmen\s+", "", name))
+    own_copyright = re.match(r"^Copyright\b", name)
+    cut(re.sub(r"^(?:Copyright|Impressum|Imprint)\b\s*[-:]?\s*", "", name))
+    if name not in lines:                                  # "Die Digitalisten GmbH" on a line of its own is the name
+        cut(re.sub(r"^(?:Die|Der|Das)\s+", "", name))
+    years = RE_YEARS.match(name)
+    if years:
+        rest = name[years.end():]
+        alone = re.search(r"(?<!\d\d\d\d )(?<!\w)" + re.escape(rest), re.sub(r"\s+", " ", text))
+        if years.group(1) or own_copyright or RE_COPYRIGHT.search(before) or alone:
+            cut(rest)
+    return None if RE_NO_NAME.search(name) else name
+
+
+def _compact(s):
+    s = s.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def best_legal_name(text, site=""):
+    """The site owner's legal name. An Impressum also names agencies, hosters and parent companies, so the name
+    that fits the site's domain wins, then the most frequent one (spellings that differ only in case count
+    together). Ties: a name that other matches only extend to the left ("4 Animals X GmbH" / "X GmbH"),
+    then the first. Same input, same result."""
     groups = {}
-    for i, raw in enumerate(RE_LEGAL.findall(text)):
-        name = clean_legal(raw)
+    for i, m in enumerate(RE_LEGAL.finditer(text)):
+        name = clean_legal(m.group(1), text[max(0, m.start() - 30): m.start()], text)
         if not name:
             continue
         g = groups.setdefault(name.lower(), {"n": 0, "first": i, "spell": {}})
@@ -101,13 +154,24 @@ def best_legal_name(text):
         sp[0] += 1
     if not groups:
         return None
-    g = min(groups.values(), key=lambda g: (-g["n"], g["first"]))
-    return min(g["spell"], key=lambda s: (-g["spell"][s][0], g["spell"][s][1]))
+    label = _compact((domain(site).split(".")[-2:] or [""])[0]) if site else ""
+
+    def fits(low):
+        """2: name is the domain, 1: one contains the other, 0: unrelated"""
+        base = _compact(re.sub(r"\s" + LEGAL_FORM + r"$", "", low, flags=re.I))
+        if base == label:
+            return 2
+        return int(min(len(base), len(label)) >= 4 and (base in label or label in base))
+
+    low = min(groups, key=lambda k: (-fits(k), -groups[k]["n"],
+                                     not any(o.endswith(" " + k) for o in groups), groups[k]["first"]))
+    spell = groups[low]["spell"]
+    return min(spell, key=lambda s: (-spell[s][0], spell[s][1]))
 
 
-def parse_impressum(text):
+def parse_impressum(text, site=""):
     info = {}
-    name = best_legal_name(text)
+    name = best_legal_name(text, site)
     if name:
         info["legalName"] = name
     reg = RE_REG.search(text)
@@ -142,7 +206,7 @@ def check_website(url):
     imp_url, imp_text = find_impressum(final, markup)
     if imp_url:
         out["impressumUrl"] = imp_url
-        out.update(parse_impressum(imp_text))
+        out.update(parse_impressum(imp_text, final))
     return out
 
 
