@@ -10,6 +10,20 @@
  "7learnings.com": "2026-12-04",
  "_deals": [
   {
+   "amountEUR": 31000000,
+   "date": "2026-12-15",
+   "name": "LatentWorlds",
+   "title": "LatentWorlds sammelt 31 Mio ein",
+   "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/"
+  },
+  {
+   "amountEUR": 17500000,
+   "date": "2026-12-15",
+   "name": "assemblean",
+   "title": "assemblean erhält 17,5 Mio",
+   "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/"
+  },
+  {
    "amountEUR": 150000000,
    "date": "2026-12-14",
    "name": "Auterion",
@@ -605,6 +619,12 @@
    "url": "https://www.deutsche-startups.de/2026/11/24/5-neue-startups-arveum-elevateone-ai-tenpal-baubyte-aurelle/",
    "via": "deutsche-startups.de #Brandneu",
    "website": ""
+  },
+  "elevatry": {
+   "name": "Elevatry",
+   "url": "https://www.deutsche-startups.de/2026/12/15/5-neue-startups-elevatry-findar-pakera-minerva-carbon-orgazee/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://www.elevatry.ai/"
   },
   "elsterbot": {
    "name": "Elsterbot",
@@ -2025,6 +2045,7 @@
  "eichhorn-grundmann.de": "2026-11-28",
  "einfacheauto.de": "2026-11-28",
  "eit-culture-creativity.eu": "2026-11-28",
+ "elevatry.ai": "2026-12-16",
  "emerge-tech.io": "2026-12-04",
  "emma-matratze.de": "2026-12-04",
  "emproof.com ": "2026-12-04",

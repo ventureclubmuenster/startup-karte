@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:53:08+00:00",
+ "generatedAt": "2026-12-16T00:22:33+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -182,7 +182,7 @@
   {
    "id": "alsterscience.com",
    "name": "4 Animals AlsterScience",
-   "legalName": "4 Animals AlsterScience GmbH",
+   "legalName": "AlsterScience GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Hamburg",
    "state": "",
@@ -924,7 +924,7 @@
   {
    "id": "agriportance.com",
    "name": "agriportance",
-   "legalName": "Vertreter von agriportance GmbH",
+   "legalName": "agriportance GmbH",
    "sector": "Klima & Energie",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
@@ -1499,7 +1499,7 @@
   {
    "id": "heyama.ai",
    "name": "Ama",
-   "legalName": "Name und Anschrift ama Holding GmbH",
+   "legalName": "ama Holding GmbH",
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
@@ -1620,7 +1620,7 @@
   {
    "id": "amber.de",
    "name": "amber",
-   "legalName": "Tech GmbH",
+   "legalName": "amber Tech GmbH",
    "sector": "KI & Daten",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
@@ -1922,7 +1922,7 @@
   {
    "id": "anzeiger24.de",
    "name": "anzeiger24.de",
-   "legalName": "24.de GmbH & Co. KG",
+   "legalName": "anzeiger24.de GmbH & Co. KG",
    "sector": "Konsum & Food",
    "city": "Hilden",
    "state": "Nordrhein-Westfalen",
@@ -3178,7 +3178,7 @@
   {
    "id": "beel.com",
    "name": "beel (ehemals Tokenize.it)",
-   "legalName": "Concedus GmbH",
+   "legalName": "beel GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Mittweida",
    "state": "Sachsen",
@@ -3207,7 +3207,7 @@
   {
    "id": "beeoled.com",
    "name": "beeOLED",
-   "legalName": "OLED GmbH",
+   "legalName": "beeOLED GmbH",
    "sector": "Industrie & Hardware",
    "city": "Dresden",
    "state": "Sachsen",
@@ -3303,7 +3303,7 @@
   {
    "id": "bentekk.com",
    "name": "bentekk (Exit)",
-   "legalName": "bentekk GmbH",
+   "legalName": "Copyright bentekk GmbH",
    "sector": "Industrie & Hardware",
    "city": "Hamburg",
    "state": "",
@@ -4578,7 +4578,7 @@
   {
    "id": "carmasec.com",
    "name": "carmasec Ltd. &CO. Kg",
-   "legalName": "GmbH & Co. KG",
+   "legalName": "carmasec GmbH & Co. KG",
    "sector": "KI & Daten",
    "city": "Essen",
    "state": "Nordrhein-Westfalen",
@@ -5182,7 +5182,7 @@
   {
    "id": "clickworker.de",
    "name": "clickworker",
-   "legalName": "Germany GmbH",
+   "legalName": "Clickworker GmbH",
    "sector": "Bildung & HR",
    "city": "Essen",
    "state": "Nordrhein-Westfalen",
@@ -6326,7 +6326,7 @@
   {
    "id": "crealytics.com",
    "name": "Crealytics",
-   "legalName": "VAT-ID crealytics GmbH",
+   "legalName": "Crealytics GmbH",
    "sector": "Software & SaaS",
    "city": "Berlin",
    "state": "",
@@ -6778,7 +6778,7 @@
   {
    "id": "northdata.de",
    "name": "d.med",
-   "legalName": "AF AG",
+   "legalName": "North Data GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Hamburg",
    "state": "",
@@ -7962,7 +7962,7 @@
   {
    "id": "digital-health-systems.com",
    "name": "DiHeSys",
-   "legalName": "DiHeSys Digital Health Systems GmbH",
+   "legalName": "Digital Health Systems GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Schwäbisch Gmünd",
    "state": "Baden-Württemberg",
@@ -8275,7 +8275,7 @@
   {
    "id": "doqtor.de",
    "name": "doQtor I Psychologie- & Facharztservice",
-   "legalName": "Qtor GmbH",
+   "legalName": "doQtor GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -9090,6 +9090,35 @@
    ]
   },
   {
+   "id": "elevatry.ai",
+   "name": "Elevatry",
+   "legalName": "Elevatry GmbH",
+   "sector": "KI & Daten",
+   "city": "Vaterstetten",
+   "state": "Bayern",
+   "lat": 48.099,
+   "lng": 11.784,
+   "locationPrecision": "address",
+   "website": "https://www.elevatry.ai/",
+   "pitch": "Elevatry ist die KI-Plattform für den strategischen Einkauf: Companions erledigen die Arbeit von der Analyse bis zum Vertrag. Ihr Einkaufsteam entscheidet.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht München",
+    "number": "HRB 316025\nD"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-16",
+   "sources": [
+    {
+     "name": "deutsche-startups.de #Brandneu",
+     "url": "https://www.deutsche-startups.de/2026/12/15/5-neue-startups-elevatry-findar-pakera-minerva-carbon-orgazee/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "emerge-tech.io",
    "name": "Emerge Tech",
    "legalName": "Emerge Tech GmbH",
@@ -9774,7 +9803,7 @@
   {
    "id": "eurice.eu",
    "name": "Eurice European Research And Project Office GmbH",
-   "legalName": "European Research and Project Office GmbH",
+   "legalName": "EURICE European Research and Project Office GmbH",
    "sector": "Sonstige",
    "city": "St. Ingbert",
    "state": "Saarland",
@@ -11111,7 +11140,7 @@
   {
    "id": "fine.so ",
    "name": "FINE Legal",
-   "legalName": "FINE Legal GmbH",
+   "legalName": "volders GmbH",
    "sector": "Software & SaaS",
    "city": "Berlin",
    "state": "",
@@ -11250,7 +11279,7 @@
   {
    "id": "flightcomp.de",
    "name": "flightcomp.de GmbH",
-   "legalName": "R+V Allgemeine Versicherung AG",
+   "legalName": "flightcomp GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -11832,7 +11861,7 @@
   {
    "id": "ftapi.com",
    "name": "FTAPI Software (Exit)",
-   "legalName": "FTAPI Software GmbH",
+   "legalName": "FTAPI GmbH",
    "sector": "KI & Daten",
    "city": "München",
    "state": "Bayern",
@@ -11982,7 +12011,7 @@
    "lng": 6.925,
    "locationPrecision": "address",
    "website": "https://fynn.eu",
-   "pitch": "Fynn vereint Revenue Operations in einer automatisierten Plattform, ermöglicht fehlerfreie Umsatzabwicklung komplexer Abrechnungsmodelle im großem Umfang und verwaltet Forderungen im Autopilot-Modus.",
+   "pitch": "Fynn vereint Revenue Operations in einer automatisierten Plattform, ermöglicht fehlerfreie Umsatzabwicklung komplexer Abrechnungsmodelle im großen Umfang und verwaltet Forderungen im Autopilot-Modus.",
    "foundedYear": null,
    "incorporatedAt": null,
    "register": {
@@ -12058,7 +12087,7 @@
   {
    "id": "get-in-it.de",
    "name": "get in GmbH (get-in-it.de / get-in-engineering.de)",
-   "legalName": "Medien Union GmbH",
+   "legalName": "get in GmbH",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -13364,6 +13393,39 @@
    ]
   },
   {
+   "id": "immorivo.de",
+   "name": "heyLudwig",
+   "legalName": "immorivo GmbH",
+   "sector": "Immobilien & Bau",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.938,
+   "lng": 6.96,
+   "locationPrecision": "plz",
+   "website": "https://www.immorivo.de/",
+   "pitch": "Der erste KI-native Immobilienmakler in Deutschland",
+   "foundedYear": 2026,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 128568"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3002399-immorivo"
+    },
+    {
+     "name": "Startup-Radar",
+     "url": "https://startupradar.substack.com/p/startup-radar-335"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "highline-technology.com",
    "name": "HighLine",
    "legalName": "HighLine Technology GmbH",
@@ -13956,7 +14018,7 @@
   {
    "id": "i3membrane.de",
    "name": "i3 Membrane",
-   "legalName": "3 Membrane GmbH",
+   "legalName": "i3 Membrane GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Radeberg",
    "state": "Sachsen",
@@ -14183,39 +14245,6 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000855-immocloud"
-    }
-   ],
-   "funding": []
-  },
-  {
-   "id": "immorivo.de",
-   "name": "immorivo",
-   "legalName": "immorivo GmbH",
-   "sector": "Immobilien & Bau",
-   "city": "Köln",
-   "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "plz",
-   "website": "https://www.immorivo.de/",
-   "pitch": "Der erste KI-native Immobilienmakler in Deutschland",
-   "foundedYear": 2026,
-   "incorporatedAt": null,
-   "register": {
-    "court": "Amtsgericht Köln",
-    "number": "HRB 128568"
-   },
-   "verified": true,
-   "status": "aktiv",
-   "firstSeen": "2026-11-28",
-   "sources": [
-    {
-     "name": "STARTPLATZ",
-     "url": "https://www.startplatz.de/startup/3002399-immorivo"
-    },
-    {
-     "name": "Startup-Radar",
-     "url": "https://startupradar.substack.com/p/startup-radar-335"
     }
    ],
    "funding": []
@@ -15171,7 +15200,7 @@
   {
    "id": "iteratec.de",
    "name": "iteratec",
-   "legalName": "Ligalux GmbH",
+   "legalName": "iteratec GmbH",
    "sector": "KI & Daten",
    "city": "München",
    "state": "Bayern",
@@ -15654,7 +15683,7 @@
   {
    "id": "kiutra.com",
    "name": "kiutra",
-   "legalName": "Ascon-Datenschutz GmbH & Co.KG",
+   "legalName": "kiutra GmbH",
    "sector": "Industrie & Hardware",
    "city": "München",
    "state": "Bayern",
@@ -15870,7 +15899,7 @@
   {
    "id": "kolula.com",
    "name": "kolula",
-   "legalName": "Solutions UG (haftungsbeschränkt)",
+   "legalName": "kolula Solutions UG",
    "sector": "Immobilien & Bau",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
@@ -16489,7 +16518,7 @@
   {
    "id": "de.lawlift.com",
    "name": "LAWLIFT GmbH",
-   "legalName": "Unternehmen LAWLIFT GmbH",
+   "legalName": "Lawlift GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Berlin",
    "state": "",
@@ -19055,7 +19084,7 @@
   {
    "id": "mm1.com",
    "name": "mm1 Beratungs &  Service GmbH",
-   "legalName": "AI-powered product data for PIK AG",
+   "legalName": "The valantic GmbH",
    "sector": "KI & Daten",
    "city": "München",
    "state": "Bayern",
@@ -19454,7 +19483,7 @@
   {
    "id": "multibind.de",
    "name": "multiBIND",
-   "legalName": "BIND biotec GmbH",
+   "legalName": "multiBIND biotec GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Leverkusen",
    "state": "Nordrhein-Westfalen",
@@ -20776,7 +20805,7 @@
   {
    "id": "nuuenergy.com",
    "name": "nuuEnergy",
-   "legalName": "Energy GmbH",
+   "legalName": "nuuEnergy GmbH",
    "sector": "Klima & Energie",
    "city": "München",
    "state": "Bayern",
@@ -21024,7 +21053,7 @@
   {
    "id": "octonomy.ai",
    "name": "octonomy AI",
-   "legalName": "AI GmbH",
+   "legalName": "octonomy AI GmbH",
    "sector": "KI & Daten",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -21284,7 +21313,7 @@
   {
    "id": "onomotion.com",
    "name": "ONO",
-   "legalName": "ONO GmbH",
+   "legalName": "ONOMOTION GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Berlin",
    "state": "",
@@ -21666,7 +21695,7 @@
   {
    "id": "pagent.ai",
    "name": "pagent",
-   "legalName": "The aihumin GmbH",
+   "legalName": "aihumin GmbH",
    "sector": "KI & Daten",
    "city": "Bonn",
    "state": "Nordrhein-Westfalen",
@@ -22690,7 +22719,7 @@
   {
    "id": "planted.green",
    "name": "PLANTED",
-   "legalName": "I PLANTED GmbH",
+   "legalName": "Planted GmbH",
    "sector": "Klima & Energie",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -23074,7 +23103,7 @@
   {
    "id": "popularc.com",
    "name": "popularc",
-   "legalName": "Doppelhammer Architektur GmbH",
+   "legalName": "Baupotenzial - Doppelhammer Architektur GmbH",
    "sector": "Immobilien & Bau",
    "city": "München",
    "state": "Bayern",
@@ -26085,7 +26114,7 @@
   {
    "id": "schnupperkurs.de",
    "name": "Schnupperkurs",
-   "legalName": "TBBD GmbH",
+   "legalName": "schnupperkurs.media GmbH",
    "sector": "Konsum & Food",
    "city": "Ratingen",
    "state": "Nordrhein-Westfalen",
@@ -26675,7 +26704,7 @@
   {
    "id": "sharednc.com",
    "name": "shareDnC",
-   "legalName": "DnC GmbH",
+   "legalName": "shareDnC GmbH",
    "sector": "Software & SaaS",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
@@ -27581,14 +27610,14 @@
    "id": "soforce.ai",
    "name": "Soforce",
    "legalName": null,
-   "sector": "Immobilien & Bau",
+   "sector": "KI & Daten",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
    "lat": 50.938,
    "lng": 6.96,
    "locationPrecision": "city",
    "website": "https://soforce.ai/",
-   "pitch": "Der Markt ist voll mit KI-Tools – und alle haben denselben Fehler: Wenn der Prozess nachts um zwei fehlschlägt, ist es das Problem des Kunden. Soforce dreht das um. Wir verkaufen keine Software, wir verkaufen erledigte Arbeit – und haften für das Ergebnis. Läuft ein Vorgang nicht, ist das unser Problem, nicht deins. Abgerechnet wird pro Ergebnis. Wer selbst bauen will, kann das auf unserer Plattform tun. Wer Verantwortung abgeben will, gibt sie an uns.",
+   "pitch": "Soforce ist eine verlässliche Automatisierungsschicht für operative Teams: Auf der No-Code-Plattform baut jede:r per einfacher Texteingabe KI-Agenten für die tägliche Routinearbeit.",
    "foundedYear": 2026,
    "incorporatedAt": null,
    "register": null,
@@ -27598,11 +27627,11 @@
    "sources": [
     {
      "name": "STARTPLATZ",
-     "url": "https://www.startplatz.de/startup/3002373-soforce"
+     "url": "https://www.startplatz.de/startup/3002233-soforce"
     },
     {
      "name": "STARTPLATZ",
-     "url": "https://www.startplatz.de/startup/3002233-soforce"
+     "url": "https://www.startplatz.de/startup/3002373-soforce"
     }
    ],
    "funding": []
@@ -29616,7 +29645,7 @@
   {
    "id": "tech11.com",
    "name": "Tech11 (Exit)",
-   "legalName": "11 GmbH",
+   "legalName": "tech11 GmbH",
    "sector": "Fintech & Insurtech",
    "city": "Würzburg",
    "state": "Bayern",
@@ -30040,7 +30069,7 @@
   {
    "id": "tm3-software.de",
    "name": "TM3 (Exit)",
-   "legalName": "Logistik Holding GmbH",
+   "legalName": "Firma proLogistik Holding GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Dortmund",
    "state": "Nordrhein-Westfalen",
@@ -30438,7 +30467,7 @@
   {
    "id": "traide.ai",
    "name": "traide",
-   "legalName": "AI GmbH",
+   "legalName": "traide AI GmbH",
    "sector": "KI & Daten",
    "city": "Berlin",
    "state": "",
@@ -32560,7 +32589,7 @@
   {
    "id": "wegatech.de",
    "name": "Wegatech Greenergy GmbH",
-   "legalName": "heimWatt GmbH",
+   "legalName": "Firma wegatech greenergy GmbH",
    "sector": "Klima & Energie",
    "city": "Salzhausen",
    "state": "Niedersachsen",
@@ -32821,7 +32850,7 @@
   {
    "id": "wiferion.com",
    "name": "Wiferion",
-   "legalName": "PULS GmbH",
+   "legalName": "Wiferion GmbH",
    "sector": "Mobilität & Logistik",
    "city": "München",
    "state": "Bayern",
@@ -33076,7 +33105,7 @@
   {
    "id": "warenkorb.com",
    "name": "woogency",
-   "legalName": "E-Commerce Agentur UG (haftungsbeschränkt)",
+   "legalName": "warenkorb I E-Commerce Agentur UG",
    "sector": "Konsum & Food",
    "city": "München",
    "state": "Bayern",
@@ -33131,7 +33160,7 @@
   {
    "id": "tryworkabroad.com",
    "name": "Workabroad BV",
-   "legalName": "Anbieter WorkAbroad GmbH",
+   "legalName": "WorkAbroad GmbH",
    "sector": "Bildung & HR",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
