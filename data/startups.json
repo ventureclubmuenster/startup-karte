@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T10:58:22+00:00",
+ "generatedAt": "2026-12-17T15:07:23+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -7,6 +7,7 @@
   "High-Tech Gründerfonds",
   "STARTPLATZ",
   "Startup-Radar",
+  "VCM-Recherche 12/2026",
   "Venture Club Münster",
   "deutsche-startups.de #Brandneu"
  ],
@@ -720,6 +721,35 @@
    "funding": []
   },
   {
+   "id": "adwerk.ai",
+   "name": "ADWERK",
+   "legalName": "DEEPWERK UG (haftungsbeschränkt)",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://adwerk.ai",
+   "pitch": "KI-generierte Produktwerbung (Bilder/Anzeigen) für E-Commerce-Händler.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22249"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "aedifion.com",
    "name": "Aedifion",
    "legalName": null,
@@ -1082,6 +1112,32 @@
     {
      "name": "Startup-Radar",
      "url": "https://startupradar.substack.com/p/startup-radar-351"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "airbon.de",
+   "name": "AirBon",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.951,
+   "lng": 7.621,
+   "locationPrecision": "address",
+   "website": "https://airbon.de",
+   "pitch": "Digitale Kassenbons: Kunden tippen ihr Handy per NFC an ein Gerät neben der Kasse und erhalten den Beleg im Browser, ohne App.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -1676,6 +1732,35 @@
    "funding": []
   },
   {
+   "id": "andsafe.de",
+   "name": "Andsafe",
+   "legalName": null,
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.991,
+   "lng": 7.619,
+   "locationPrecision": "address",
+   "website": "https://andsafe.de",
+   "pitch": "Digitaler Versicherer/Insurtech, aufgebaut von der Provinzial NordWest.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 17592"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "angiolutions.com",
    "name": "Angiolutions",
    "legalName": null,
@@ -2118,6 +2203,35 @@
    "funding": []
   },
   {
+   "id": "applysia.de",
+   "name": "Applysia",
+   "legalName": "Applysia GmbH",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.968,
+   "lng": 7.607,
+   "locationPrecision": "address",
+   "website": "https://applysia.de",
+   "pitch": "Software zur Durchführung digitaler Assessment-Center.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 17555"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "apronex.de",
    "name": "aproneX",
    "legalName": "SIDESTREAM GmbH",
@@ -2142,6 +2256,32 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000052-apronex"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "aquaty.capital",
+   "name": "AQUATY",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://aquaty.capital",
+   "pitch": "Plattform, die private Marktanlagen (VC, PE u.a.) über Verbriefung für Investoren zugänglich und liquider macht.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -3116,6 +3256,35 @@
    "funding": []
   },
   {
+   "id": "bausicht.de",
+   "name": "Bausicht",
+   "legalName": "Bausicht GmbH",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.955,
+   "lng": 7.643,
+   "locationPrecision": "address",
+   "website": "https://www.bausicht.com/",
+   "pitch": "SaaS für Bauleitung und Subunternehmer zur Baustellensteuerung.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 19820"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "bayti-hier.de",
    "name": "bayti hier",
    "legalName": null,
@@ -3267,6 +3436,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000071-beesharing"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "belego.com",
+   "name": "Belego",
+   "legalName": "belego GmbH",
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "plz",
+   "website": "https://belego.com",
+   "pitch": "Digitale Buchhaltung für Steuerberater und deren Mandanten.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster Handelsregister",
+    "number": "HRB 23830"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -3509,6 +3707,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000869-bezma"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "bisure.de",
+   "name": "bi:sure",
+   "legalName": null,
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.953,
+   "lng": 7.613,
+   "locationPrecision": "address",
+   "website": "https://www.bisure.de/",
+   "pitch": "Insurtech-Plattform für digitale Versicherungsverwaltung.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 16752"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -4609,6 +4836,35 @@
    "funding": []
   },
   {
+   "id": "carvinci.ai",
+   "name": "CARvinci",
+   "legalName": "HAIAR GmbH",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.977,
+   "lng": 7.612,
+   "locationPrecision": "address",
+   "website": "https://www.carvinci.ai",
+   "pitch": "KI-Plattform für Autohäuser mit vorgefertigten Anwendungen für Verkauf, Service, Marketing und Verwaltung.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21050"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "casavitri.com",
    "name": "casa vitri",
    "legalName": "Casa Vitri Manufaktur GmbH",
@@ -4662,6 +4918,35 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/casavi/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "catego.org",
+   "name": "Catego Technologies",
+   "legalName": "Catego Technologies UG (haftungsbeschränkt)",
+   "sector": "Sonstige",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://www.catego.org/",
+   "pitch": "Einkaufs-Guide, der Beschaffern Orientierung zu Warengruppen gibt.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21311"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -5233,6 +5518,61 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000975-climate-farmers"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "clockin.de",
+   "name": "clockin",
+   "legalName": "clockin GmbH",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.987,
+   "lng": 7.608,
+   "locationPrecision": "address",
+   "website": "https://www.clockin.de/",
+   "pitch": "Digitale Zeiterfassung und Prozessdigitalisierung für Handwerk und KMU.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "closdcases.com",
+   "name": "Closd",
+   "legalName": "Closd Kunststoffprodukte GmbH",
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://closdcases.com",
+   "pitch": "Nachhaltige Handyhüllen aus pflanzlichen Materialien.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21037"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -6024,6 +6364,35 @@
      "url": "https://cordis.europa.eu/project/id/190114688"
     }
    ]
+  },
+  {
+   "id": "comuneo.org",
+   "name": "comuneo",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://www.comuneo.org/",
+   "pitch": "Planungs- und Monitoring-Software für Kommunen und den öffentlichen Sektor.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22552"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
   },
   {
    "id": "comydo.com",
@@ -7207,6 +7576,35 @@
    ]
   },
   {
+   "id": "deepinvoice.ai",
+   "name": "deepinvoice",
+   "legalName": null,
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.643,
+   "locationPrecision": "address",
+   "website": "https://www.deepinvoice.ai/",
+   "pitch": "KI-gestützte Abrechnung für Arztpraxen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 23718"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "deepl.com",
    "name": "DeepL GmbH",
    "legalName": "DeepL SE",
@@ -7357,6 +7755,35 @@
    "funding": []
   },
   {
+   "id": "deepwerk.io",
+   "name": "DEEPWERK",
+   "legalName": "DEEPWERK UG (haftungsbeschränkt)",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://deepwerk.io/",
+   "pitch": "KI-Musikvideo-Generator: Song hochladen, mit KI-Regisseur Konzept entwickeln und Video szenenweise erzeugen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22249"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "deinepflege.de",
    "name": "DeinePflege (by ucura)",
    "legalName": "Pflege GmbH",
@@ -7410,6 +7837,35 @@
     {
      "name": "Startup-Radar",
      "url": "https://startupradar.substack.com/p/startup-radar-336"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "democracy-hub.de",
+   "name": "DemocracyHub",
+   "legalName": "DemocracyHub UG (haftungsbeschränkt)",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "plz",
+   "website": "https://democracy-hub.de",
+   "pitch": "Plattform für digitale Wahlen und Abstimmungen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22479"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -8877,6 +9333,32 @@
    "funding": []
   },
   {
+   "id": "edyoucated.org",
+   "name": "edyoucated",
+   "legalName": "edyoucated GmbH",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://edyoucated.org",
+   "pitch": "Skillbasierte Lernplattform für Mitarbeitende in Unternehmen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "eeden.world",
    "name": "EEDEN",
    "legalName": null,
@@ -8898,6 +9380,10 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/eeden/"
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -9114,6 +9600,35 @@
     {
      "name": "deutsche-startups.de #Brandneu",
      "url": "https://www.deutsche-startups.de/2026/12/15/5-neue-startups-elevatry-findar-pakera-minerva-carbon-orgazee/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "emborado.de",
+   "name": "emborado",
+   "legalName": "emborado GmbH & Co. KG",
+   "sector": "Konsum & Food",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "plz",
+   "website": "https://www.emborado.de/de/",
+   "pitch": "Cloud-Organizer für Dateien rund um DIY-Projekte.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRA 12188"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -10277,6 +10792,32 @@
    "funding": []
   },
   {
+   "id": "fahrschulfux.de",
+   "name": "fahrschulfux",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://www.fahrschulfux.de/",
+   "pitch": "Lernvideos und digitale Lernhilfen für Fahrschüler.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "fainin.com",
    "name": "fainin GmbH",
    "legalName": "Fainin GmbH",
@@ -11018,6 +11559,35 @@
    "funding": []
   },
   {
+   "id": "fillibri.com",
+   "name": "fillibri",
+   "legalName": "Gesellschafterin fillibri Verwaltungs- und Beteiligungs GmbH",
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.987,
+   "lng": 7.619,
+   "locationPrecision": "address",
+   "website": "https://www.fillibri.de/",
+   "pitch": "Digitale Kundenschnittstelle (App/Bezahlung) für Tankstellen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRA 11139"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "fimohealth.com",
    "name": "FIMO - Finding Millions",
    "legalName": "Fimo Health GmbH",
@@ -11272,6 +11842,32 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3002350-flaca-engagement-ai"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "fleext.de",
+   "name": "Fleext",
+   "legalName": null,
+   "sector": "Mobilität & Logistik",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.959,
+   "lng": 7.566,
+   "locationPrecision": "address",
+   "website": "https://fleext.de",
+   "pitch": "Sharing von Transportern: flexible Fahrzeugnutzung für Gewerbekunden mit Live-Karte und digitalem Mietvertrag.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -11629,6 +12225,35 @@
    "funding": []
   },
   {
+   "id": "foodtracks.de",
+   "name": "FoodTracks",
+   "legalName": "Antegon GmbH",
+   "sector": "Konsum & Food",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.951,
+   "lng": 7.645,
+   "locationPrecision": "address",
+   "website": "https://www.foodtracks.de/",
+   "pitch": "Bestell- und Filialsoftware für Bäckereien zur Planung und Reduktion von Retouren.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 16714"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-formove",
    "name": "Formove GmbH",
    "legalName": null,
@@ -11715,6 +12340,36 @@
    "funding": []
   },
   {
+   "id": "fr3n.tech",
+   "name": "fr3n",
+   "legalName": null,
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://fr3n.tech/en",
+   "pitch": "All-in-one-Toolkit für Creator zum Aufbau eigener Fan-Communities und Fan-CRM (Web3-Ansatz).",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "fraba.com",
    "name": "FRABA GmbH",
    "legalName": null,
@@ -11736,6 +12391,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3002160-fraba-gmbh"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "frachtpilot.de",
+   "name": "FrachtPilot",
+   "legalName": "Solutions GmbH",
+   "sector": "Mobilität & Logistik",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://www.frachtpilot.de/",
+   "pitch": "ERP-Software für die regionale Lebensmittel-Direktvermarktung.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 18420"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -12255,6 +12939,35 @@
    ]
   },
   {
+   "id": "gigasystec.de",
+   "name": "GigaSysTec",
+   "legalName": null,
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.967,
+   "lng": 7.635,
+   "locationPrecision": "address",
+   "website": "https://www.gigasystec.de/",
+   "pitch": "Textile Sensormatten für Pflegebetten, die Pflegekräfte über einen digitalen Pflegeassistenten (Digital Care Assist) unterstützen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21503"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "givetastic.org",
    "name": "Givetastic.org",
    "legalName": null,
@@ -12367,6 +13080,35 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/glassflow/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "glowkitchen.de",
+   "name": "Glowkitchen Food",
+   "legalName": "Glowkitchen GmbH",
+   "sector": "Konsum & Food",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.958,
+   "lng": 7.639,
+   "locationPrecision": "address",
+   "website": "https://www.glowkitchen.de/",
+   "pitch": "Food-Marke aus Münster mit gesunden Backwaren wie Bananenbrot; Gewinner des MUT-Gründungspreises NRW 2025.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Registergericht",
+    "number": "HRB 17072"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -13359,6 +14101,36 @@
    "funding": []
   },
   {
+   "id": "herbsom.de",
+   "name": "Herbsom",
+   "legalName": null,
+   "sector": "Konsum & Food",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://herbsom.de/",
+   "pitch": "Individualisierbare, wissenschaftlich entwickelte Naturkosmetik.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "Venture Club Münster",
+     "url": "https://www.ventureclub.ms/startups/"
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-heycharge",
    "name": "Heycharge GmbH",
    "legalName": null,
@@ -14304,6 +15076,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000964-imprintec"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "imscollect.de",
+   "name": "IMScollect",
+   "legalName": "IMScollect GmbH",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.951,
+   "lng": 7.611,
+   "locationPrecision": "address",
+   "website": "https://imscollect.de",
+   "pitch": "Software für integrierte Managementsysteme (ISO-Normen).",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 23870"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -15297,6 +16098,35 @@
    "funding": []
   },
   {
+   "id": "jahresabschluss.io",
+   "name": "Jahresabschluss.io",
+   "legalName": "MLR Ventures GmbH",
+   "sector": "Mobilität & Logistik",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://jahresabschluss.io/",
+   "pitch": "KI-Software, die aus der Saldenliste HGB-Jahresabschlüsse inkl. Anhang, Lagebericht und E-Bilanz-Übermittlung erstellt.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Charlottenburg",
+    "number": "HRB 284829 B"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "jetlite.de",
    "name": "Jetlite",
    "legalName": null,
@@ -15510,6 +16340,35 @@
    "funding": []
   },
   {
+   "id": "kaitos.ai",
+   "name": "Kaitos",
+   "legalName": "Kaitos GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.958,
+   "lng": 7.644,
+   "locationPrecision": "address",
+   "website": "https://www.kaitos.ai",
+   "pitch": "KI-basierte Inline-Qualitätskontrolle für Fehlerbilder in der Produktion, an denen Standard-Bildverarbeitung scheitert.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 18116"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "kalkulai.de",
    "name": "KalkulAI",
    "legalName": "Kalkulai GmbH",
@@ -15589,6 +16448,10 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3001153-kerith"
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -15647,6 +16510,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000354-kesselheld"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "karriere-heykiki.de",
+   "name": "Kiki Chat",
+   "legalName": "Kiki Chat GmbH",
+   "sector": "Bildung & HR",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.641,
+   "locationPrecision": "address",
+   "website": "https://www.karriere-heykiki.de/",
+   "pitch": "KI-Assistent (Chat) für Handwerksbetriebe, u.a. für Recruiting.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22261"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -15921,6 +16813,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3002336-kolula"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "komati.app",
+   "name": "komati",
+   "legalName": null,
+   "sector": "Bildung & HR",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.971,
+   "lng": 7.619,
+   "locationPrecision": "address",
+   "website": "https://komati.app",
+   "pitch": "Mobile Software, die Arbeitsabläufe auf Baustellen und in der Produktion digitalisiert.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 19524"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -17172,6 +18093,35 @@
    "funding": []
   },
   {
+   "id": "loyjoy.com",
+   "name": "LoyJoy",
+   "legalName": "LoyJoy GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.971,
+   "lng": 7.608,
+   "locationPrecision": "address",
+   "website": "https://www.loyjoy.com/de/",
+   "pitch": "No-Code-Chatbots und dialogbasierte Kundenführung für Handel und Marken.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 17049"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-lubiseda",
    "name": "Lubis Eda GmbH",
    "legalName": null,
@@ -18007,6 +18957,32 @@
    "funding": []
   },
   {
+   "id": "mealandheal.de",
+   "name": "meal&heal",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://mealandheal.de",
+   "pitch": "App-basiertes Ernährungsprogramm bei Verdauungsbeschwerden und Nahrungsmittelunverträglichkeiten mit Symptomtagebuch, individuellem Ernährungsplan und Chat-/Video-Beratung, von Krankenkassen wie der DAK erstattet.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "mealmatch.de",
    "name": "Mealmatch",
    "legalName": "Mealmatch GmbH",
@@ -18236,6 +19212,32 @@
      "url": "https://cordis.europa.eu/project/id/101099210"
     }
    ]
+  },
+  {
+   "id": "medizen.digital",
+   "name": "medizen.digital",
+   "legalName": null,
+   "sector": "Bildung & HR",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://medizen.digital",
+   "pitch": "Online-Bewegungskurse, die von gesetzlichen Krankenkassen bezuschusst werden.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
   },
   {
    "id": "medyfi.com",
@@ -19306,6 +20308,36 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000434-moqo"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "moreover.app",
+   "name": "Moreover",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://moreover.app",
+   "pitch": "Englisch-Lern-App für Fortgeschrittene, die über das Lernplateau hinauskommen wollen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -20803,6 +21835,32 @@
    "funding": []
   },
   {
+   "id": "agriblubio.de",
+   "name": "NURICOS biosolutions",
+   "legalName": null,
+   "sector": "Sonstige",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.965,
+   "lng": 7.615,
+   "locationPrecision": "address",
+   "website": "https://agriblubio.de",
+   "pitch": "Entwickelt mit CaraPlant ein Pflanzenstärkungsmittel aus Chitosanen aus Krabbenschalen-Abfällen, das Nutzpflanzen gegen Hitze- und Trockenstress widerstandsfähiger macht und im Ökolandbau zugelassen ist.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "nuuenergy.com",
    "name": "nuuEnergy",
    "legalName": "nuuEnergy GmbH",
@@ -21340,6 +22398,68 @@
    "funding": []
   },
   {
+   "id": "openedc.app",
+   "name": "OpenEDC",
+   "legalName": "Formerly OpenEDC Health UG",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://openedc.health/",
+   "pitch": "Offene Software zur Datenerfassung in klinischen Studien (aus der Uni Münster ausgegründet).",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 21217"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "openmonitor.de",
+   "name": "OpenMonitor",
+   "legalName": "PolyTaksys GmbH",
+   "sector": "Sonstige",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.969,
+   "lng": 7.593,
+   "locationPrecision": "address",
+   "website": "https://openmonitor.de/",
+   "pitch": "Patentierte Nanoprozessor-Technik für Monitore und dynamische Etiketten zur Qualitätsüberwachung empfindlicher Produkte (elektronisches Mindesthaltbarkeitsdatum).",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRA 16148"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "optcl.io",
    "name": "Optcl",
    "legalName": "Optcl UG (haftungsbeschränkt)",
@@ -21784,6 +22904,35 @@
    "funding": []
   },
   {
+   "id": "getpalu.com",
+   "name": "PALU",
+   "legalName": "PALU Design GmbH",
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.641,
+   "locationPrecision": "address",
+   "website": "https://getpalu.com",
+   "pitch": "Modulares Familienbett, das mit der Familie mitwächst.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 20921"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "palveera.com",
    "name": "Palveera",
    "legalName": "LEON Mobility GmbH",
@@ -21808,6 +22957,32 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/palveera/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "pill-e.de",
+   "name": "pana.care",
+   "legalName": null,
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.63,
+   "locationPrecision": "address",
+   "website": "https://www.pill-e.de/",
+   "pitch": "Smarte Pillendose (Marke 'clara') mit App zur Medikamenteneinnahme-Erinnerung und Angehörigen-Benachrichtigung.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -21899,6 +23074,35 @@
     {
      "name": "deutsche-startups.de #Brandneu",
      "url": "https://www.deutsche-startups.de/2026/12/02/5-neue-startups-pareo-senani-aenny-cygrid-plurago/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "paselo.de",
+   "name": "paselo",
+   "legalName": "IBS Logistics GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.962,
+   "lng": 7.627,
+   "locationPrecision": "address",
+   "website": "https://paselo.de",
+   "pitch": "Direct-to-Consumer-Marke für tierärztlich mitentwickelte Nahrungsergänzungsmittel für Hunde (Gelenke, Verdauung, Fell, Beruhigung), die ihre Wertschöpfungskette mit KI automatisieren will.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22616"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -22980,6 +24184,35 @@
    "funding": []
   },
   {
+   "id": "pogy.app",
+   "name": "POGY",
+   "legalName": "POGY UG (haftungsbeschränkt)",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.919,
+   "lng": 7.53,
+   "locationPrecision": "address",
+   "website": "https://pogy.app",
+   "pitch": "Digitale Reha- und Trainingspläne für Pferde.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 23850"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "polightfilters.com",
    "name": "PoLightFilters",
    "legalName": "PoLightFilters GmbH",
@@ -23398,6 +24631,35 @@
    "funding": []
   },
   {
+   "id": "prepair.house",
+   "name": "Prepair",
+   "legalName": "Prepair Technologies GmbH",
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.951,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://www.prepair.house/",
+   "pitch": "Software für Energieberater (Datenerfassung, Kundenkommunikation, Auftragsmanagement) mit digitaler Gebäudeakte, die Hausbesitzer, Energieberater und Handwerker bei der Sanierung vernetzt.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 20672"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "preplounge.com",
    "name": "PrepLounge GmbH",
    "legalName": "PrepLounge GmbH",
@@ -23638,6 +24900,35 @@
      "url": "https://cordis.europa.eu/project/id/101113140"
     }
    ]
+  },
+  {
+   "id": "prolend.de",
+   "name": "proLend",
+   "legalName": "DTES2 GmbH",
+   "sector": "Immobilien & Bau",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.953,
+   "lng": 7.641,
+   "locationPrecision": "address",
+   "website": "https://prolend.de",
+   "pitch": "Plattform zum Mieten und Vermieten von Land- und Forstmaschinen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 18035"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
   },
   {
    "id": "rheingas.de",
@@ -24079,6 +25370,39 @@
    ]
   },
   {
+   "id": "peqy.ai",
+   "name": "qodev / peqy",
+   "legalName": null,
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.926,
+   "lng": 7.569,
+   "locationPrecision": "address",
+   "website": "https://peqy.ai/",
+   "pitch": "KI-gestütztes Code-Review-Tool (PEQY) gegen technische Schulden für AL- und Business-Central-Entwicklungsteams.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21663"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-qruise",
    "name": "Qruise GmbH",
    "legalName": null,
@@ -24275,6 +25599,35 @@
    ]
   },
   {
+   "id": "quasser.com",
+   "name": "QUASSER",
+   "legalName": "Quasser GmbH",
+   "sector": "Konsum & Food",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://www.quasser.com/",
+   "pitch": "Marke für High-Protein-Getränke.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 22206"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-qubedot",
    "name": "Qubedot GmbH",
    "legalName": null,
@@ -24307,6 +25660,32 @@
      "url": "https://cordis.europa.eu/project/id/101161674"
     }
    ]
+  },
+  {
+   "id": "qubeto.de",
+   "name": "qubeto",
+   "legalName": null,
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://www.qubeto.de/",
+   "pitch": "Verbindet automatisierte Datenerfassung, Versuchsplanung und KI-Analyse für das Screening von Substanzen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
   },
   {
    "id": "quentic.de",
@@ -24859,6 +26238,35 @@
    "funding": []
   },
   {
+   "id": "rechnungswaechter.de",
+   "name": "RechnungsWächter",
+   "legalName": "RechnungsWächter GmbH",
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://rechnungswaechter.de",
+   "pitch": "KI-gestützte Prüfung von Rechnungen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 23184"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "foxio.com",
    "name": "recruiter#objects",
    "legalName": "Foxio Consulting GmbH",
@@ -24972,6 +26380,35 @@
    "funding": []
   },
   {
+   "id": "refined-diagnostics.com",
+   "name": "Refined Diagnostics",
+   "legalName": "Refined Laser Systems GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://refined-diagnostics.com",
+   "pitch": "Uni-Münster-Ausgründung, die mit färbefreier Raman-Laserbildgebung und KI Gewebeproben in Minuten statt Stunden analysiert, damit Krebsdiagnostik direkt im OP möglich wird.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 17936"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "refined-lasers.com",
    "name": "Refined Laser Systems",
    "legalName": "Refined Laser Systems GmbH",
@@ -24996,6 +26433,10 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/refined-laser-systems/"
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -25524,6 +26965,35 @@
    "funding": []
   },
   {
+   "id": "rezeptapp.de",
+   "name": "RezeptApp",
+   "legalName": "RezeptApp UG (haftungsbeschränkt)",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.929,
+   "lng": 7.613,
+   "locationPrecision": "address",
+   "website": "https://rezeptapp.de",
+   "pitch": "App zur sicheren Übermittlung von Rezept- und Patientendaten bei der Medikamentenbestellung in Apotheken.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 17483"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "rhetoriktrainer-vr.de",
    "name": "Rhetoriktrainer-VR",
    "legalName": null,
@@ -26023,6 +27493,35 @@
    "funding": []
   },
   {
+   "id": "saniup.de",
+   "name": "SaniUp",
+   "legalName": "SaniUp GmbH",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.972,
+   "lng": 7.635,
+   "locationPrecision": "address",
+   "website": "https://www.saniup.de/",
+   "pitch": "KI-gestützte Abrechnung von Hilfsmittel-Rezepten für Sanitätshäuser.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21355"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "sa-voir.de",
    "name": "SAVOIR Cosmetics",
    "legalName": null,
@@ -26254,6 +27753,32 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000568-sdui"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "seadssolution.de",
+   "name": "SEADS",
+   "legalName": null,
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://www.seadssolution.de",
+   "pitch": "Stellt CO2-bindende Seegraswiesen an der Ostseeküste wieder her und will die Seegrassamen als nachhaltiges, getreideähnliches Lebensmittel nutzbar machen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -28263,6 +29788,32 @@
    "funding": []
   },
   {
+   "id": "spatio-ai.com",
+   "name": "spatio.AI",
+   "legalName": null,
+   "sector": "Bildung & HR",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://spatio-ai.com",
+   "pitch": "Workplace-Analytics: verbindet Mitarbeiterfeedback mit Grundrissdaten, um Büroflächen zu verbessern.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-spearhaftungsbeschrankt",
    "name": "Spear UG (Haftungsbeschrankt)",
    "legalName": null,
@@ -28696,6 +30247,32 @@
    "funding": []
   },
   {
+   "id": "stallgruen.de",
+   "name": "Stallgrün",
+   "legalName": null,
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://stallgruen.de",
+   "pitch": "Gemüseanbau als Indoor Farming in umgebauten, leerstehenden Schweineställen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "start-with-a-friend.de",
    "name": "Start with a Friend e.V.",
    "legalName": null,
@@ -28896,6 +30473,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000626-studydrive"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "stylink.com",
+   "name": "stylink",
+   "legalName": "stylink Social Media GmbH",
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.942,
+   "lng": 7.625,
+   "locationPrecision": "address",
+   "website": "https://www.stylink.com/",
+   "pitch": "Creator-Marketing-Plattform, über die Influencer Produkte per Affiliate-Link empfehlen und daran verdienen und Marken performance-basierte Creator-Kampagnen steuern.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 18156"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -29176,6 +30782,35 @@
    ]
   },
   {
+   "id": "synlegis.de",
+   "name": "Synlegis",
+   "legalName": "HDX Intelligence UG (haftungsbeschränkt)",
+   "sector": "Sonstige",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.971,
+   "lng": 7.639,
+   "locationPrecision": "address",
+   "website": "https://synlegis.de",
+   "pitch": "Monitoring von Gesetzesänderungen für Unternehmen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster Handelsregister",
+    "number": "HRB 23600"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "synnous.de",
    "name": "Synnous Consulting",
    "legalName": "Synnous Consulting GmbH",
@@ -29215,7 +30850,7 @@
    "lng": 11.569,
    "locationPrecision": "address",
    "website": "https://www.syntinels.com/",
-   "pitch": "SYNTINELS | AI Sales Co Pilot that identifies, prioritises and engages with potential customers always based on Timing & Relevance!",
+   "pitch": "KI-Analyse von Unternehmenssignalen für personalisierte Verkaufsansätze im B2B-Vertrieb.",
    "foundedYear": null,
    "incorporatedAt": null,
    "register": null,
@@ -29226,6 +30861,10 @@
     {
      "name": "Venture Club Münster",
      "url": "https://www.ventureclub.ms/startups/"
+    },
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -29289,6 +30928,35 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/syte/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "tabya.de",
+   "name": "tabya",
+   "legalName": "tabya GmbH",
+   "sector": "Immobilien & Bau",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://www.tabya.de/",
+   "pitch": "Software für papierloses, besser planbares Bauen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 17325"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -29531,6 +31199,35 @@
      "url": "https://cordis.europa.eu/project/id/101130979"
     }
    ]
+  },
+  {
+   "id": "tariffpilot.com",
+   "name": "TariffPilot",
+   "legalName": "TariffPilot GmbH",
+   "sector": "KI & Daten",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.968,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://www.tariffpilot.com/de/",
+   "pitch": "KI-gestützte Zolltarifeinreihung für Unternehmen im Außenhandel.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 21797"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
   },
   {
    "id": "taskoapp.de",
@@ -30580,6 +32277,35 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/transduodenal/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "tretty.de",
+   "name": "tretty",
+   "legalName": null,
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.962,
+   "lng": 7.715,
+   "locationPrecision": "address",
+   "website": "https://www.tretty.de/",
+   "pitch": "App-basiertes Sharing von Lastenrädern in Münster plus Firmenflotten.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 18145"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -32358,6 +34084,35 @@
    "funding": []
   },
   {
+   "id": "vpathai.com",
+   "name": "VPATH AI",
+   "legalName": "VPATH AI GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.944,
+   "lng": 7.712,
+   "locationPrecision": "address",
+   "website": "https://vpathai.com",
+   "pitch": "KI-Wissensgraph für Engineering-Daten und -Prozesse.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster (Local",
+    "number": "HRB 22715"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "vrey.io",
    "name": "VREY",
    "legalName": "RE Joule GmbH",
@@ -32906,6 +34661,32 @@
    "funding": []
   },
   {
+   "id": "wings49.com",
+   "name": "wings49 (Adler & Pfau)",
+   "legalName": null,
+   "sector": "Software & SaaS",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
+   "website": "https://wings49.com/",
+   "pitch": "Digitale Plattform für den strukturierten Weg internationaler Fachkräfte nach Deutschland.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "wirbauendigital.de",
    "name": "wirbauen.digital GmbH",
    "legalName": "BPC GmbH",
@@ -33300,6 +35081,61 @@
    "funding": []
   },
   {
+   "id": "wuddi.de",
+   "name": "wuddi",
+   "legalName": "wuddi GmbH",
+   "sector": "Fintech & Insurtech",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.941,
+   "lng": 7.645,
+   "locationPrecision": "address",
+   "website": "https://www.wuddi.de/",
+   "pitch": "Auto-Abo: digitale Fahrzeug-Abonnements statt Kauf oder Leasing.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Rechtform",
+    "number": "HRB 18075"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "wunderantrag.de",
+   "name": "wunderantrag",
+   "legalName": "Blackbox Innovation GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.956,
+   "lng": 7.646,
+   "locationPrecision": "address",
+   "website": "https://www.wunderantrag.de/",
+   "pitch": "Digitale Hilfe beim Ausfüllen von Anträgen für Psychotherapie.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "wunderbon.app",
    "name": "wunderbon",
    "legalName": "Operation GmbH & Co. KG",
@@ -33555,6 +35391,32 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000737-yeswedo-ug"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "yooleo.de",
+   "name": "YOOLEO",
+   "legalName": "YOOLEO GmbH",
+   "sector": "Klima & Energie",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.951,
+   "lng": 7.629,
+   "locationPrecision": "address",
+   "website": "https://www.yooleo.de/",
+   "pitch": "Plattform für Familien, Kitas und Grundschulen rund um Kinder und Generationen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-17",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
