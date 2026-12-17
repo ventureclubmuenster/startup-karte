@@ -2,3 +2,5 @@
 # field: exclude (value 1) | sector | city | name
 domain,field,value
 mayventures.vc,exclude,1
+eeden.world,city,Münster
+syntinels.com,city,Münster

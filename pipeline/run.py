@@ -249,6 +249,9 @@ def build(cands, events, overrides, state, region=None):
     for c in cands:
         o = overrides.get(c["id"], {}) or overrides.get(norm_name(c["name"]), {})
         web, geo, reg = c.get("web", {}), c.get("geo"), c.get("registry") or {}
+        # a manual city fix also moves the pin (the Impressum address can be a production site or partner firm)
+        if o.get("city") and o["city"].lower() != ((geo or {}).get("city") or "").lower():
+            geo = geocode(city=o["city"]) or geo
         # on the map: website alive (portfolio sources) or confirmed register entry (OpenRegister)
         if o.get("exclude") or not geo or not (web.get("alive") or reg or c.get("geoHint")):
             continue
