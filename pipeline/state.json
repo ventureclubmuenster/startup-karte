@@ -38,13 +38,6 @@
    "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/"
   },
   {
-   "amountEUR": 40000000,
-   "date": "2026-12-05",
-   "name": "reonic",
-   "title": "reonic sammelt 40 Millionen ein",
-   "url": "https://www.deutsche-startups.de/2026/12/05/quantum-systems-reonic-planqc-planet-a-ventures-porsche-ventures-dlt-finance/"
-  },
-  {
    "amountEUR": 100000000,
    "date": "2026-11-24",
    "name": "Allocator One",
@@ -895,6 +888,12 @@
    "url": "https://www.deutsche-startups.de/2026/10/28/5-neue-startups-sorala-insytes-pid1-uhrwerk-ai-petplanner/",
    "via": "deutsche-startups.de #Brandneu",
    "website": "https://www.insytes.ai/"
+  },
+  "intusan": {
+   "name": "Intusan",
+   "url": "https://www.deutsche-startups.de/2026/12/16/5-neue-startups-intusan-svntn-aistralys-hewo-systems-enyra/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
   },
   "invecorum": {
    "name": "Invecorum",
