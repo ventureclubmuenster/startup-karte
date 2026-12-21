@@ -8,7 +8,204 @@
  "6ex-technologies.com": "2026-12-04",
  "7education.com": "2026-12-04",
  "7learnings.com": "2026-12-04",
- "_deals": [],
+ "_deals": [
+  {
+   "amountEUR": 75000000,
+   "date": "2026-12-21",
+   "name": "enmacc",
+   "title": "enmacc erhält 75 Mio",
+   "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/"
+  },
+  {
+   "amountEUR": 44000000,
+   "date": "2026-12-19",
+   "name": "Beo Energy",
+   "title": "Beo Energy sammelt 44 Millionen Euro ein",
+   "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/"
+  },
+  {
+   "amountEUR": 10000000,
+   "date": "2026-12-18",
+   "name": "Solar Materials",
+   "title": "Solar Materials sammelt weitere 10 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/12/18/bergfuerst-crowdinvesting-cloover-better-ventures-nina-kani-solar-materials/"
+  },
+  {
+   "amountEUR": 31000000,
+   "date": "2026-12-15",
+   "name": "LatentWorlds",
+   "title": "LatentWorlds sammelt 31 Mio ein",
+   "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/"
+  },
+  {
+   "amountEUR": 17500000,
+   "date": "2026-12-15",
+   "name": "assemblean",
+   "title": "assemblean erhält 17,5 Mio",
+   "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/"
+  },
+  {
+   "amountEUR": 150000000,
+   "date": "2026-12-14",
+   "name": "Auterion",
+   "title": "Auterion sammelt 150 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/12/14/pitch-it-zabr-black-forest-labs-hv-capital-earlybird-amnis-seven-senders/"
+  },
+  {
+   "amountEUR": 23000000,
+   "date": "2026-12-12",
+   "name": "Rematiq",
+   "title": "Rematiq sammelt 23 Millionen US-Dollar ein",
+   "url": "https://www.deutsche-startups.de/2026/12/12/black-forest-labs-mcmakler-almedia-rematiq-emil-kenjo-innok-robotics/"
+  },
+  {
+   "amountEUR": 40000000,
+   "date": "2026-12-05",
+   "name": "reonic",
+   "title": "reonic sammelt 40 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/12/05/quantum-systems-reonic-planqc-planet-a-ventures-porsche-ventures-dlt-finance/"
+  },
+  {
+   "amountEUR": 200000000,
+   "date": "2026-11-28",
+   "name": "Pliant",
+   "title": "Pliant sichert sich über 200 Millionen Euro Fremdkapital",
+   "url": "https://www.deutsche-startups.de/2026/11/28/cylib-pair-finance-pliant-commerzventures-n26-fly-ventures/"
+  },
+  {
+   "amountEUR": 12300000,
+   "date": "2026-11-27",
+   "name": "Wingcopter",
+   "title": "Wingcopter fährt 12,3 Mio Verlust ein",
+   "url": "https://www.deutsche-startups.de/2026/11/27/circula-zahlen-bitte-wingcopter-n26-ratzfatz-nextesy/"
+  },
+  {
+   "amountEUR": 10400000,
+   "date": "2026-11-27",
+   "name": "nextesy",
+   "title": "nextesy erhält 10,4 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/27/circula-zahlen-bitte-wingcopter-n26-ratzfatz-nextesy/"
+  },
+  {
+   "amountEUR": 100000000,
+   "date": "2026-11-24",
+   "name": "Allocator One",
+   "title": "Allocator One sammelt über 100 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/11/24/carsten-maschmeyer-fly-ventures-allocator-one-konux-roll-ups-playbook/"
+  },
+  {
+   "amountEUR": 8000000,
+   "date": "2026-11-24",
+   "name": "Playbook",
+   "title": "Playbook erhält 8 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/24/carsten-maschmeyer-fly-ventures-allocator-one-konux-roll-ups-playbook/"
+  },
+  {
+   "amountEUR": 27200000,
+   "date": "2026-11-21",
+   "name": "DcubeD",
+   "title": "DcubeD bekommt 27,2 Millionen Euro",
+   "url": "https://www.deutsche-startups.de/2026/11/21/wochenrueckblick-47-2026/"
+  },
+  {
+   "amountEUR": 228000000,
+   "date": "2026-11-14",
+   "name": "sennder",
+   "title": "sennder sichert sich 228 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/14/agile-robots-sennder-se3-labs-ratepay-redalpine-xentral/"
+  },
+  {
+   "amountEUR": 500000000,
+   "date": "2026-11-13",
+   "name": "Agile Robots",
+   "title": "Agile Robots erhält 500 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/13/cvc-anchor-energy-partners-visionaries-tomorrow-parloa-openai-agent-f/"
+  },
+  {
+   "amountEUR": 30000000,
+   "date": "2026-11-13",
+   "name": "SE3 Labs",
+   "title": "SE3 Labs erhält 30 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/13/cvc-anchor-energy-partners-visionaries-tomorrow-parloa-openai-agent-f/"
+  },
+  {
+   "amountEUR": 20000000,
+   "date": "2026-11-11",
+   "name": "Sparetech",
+   "title": "Sparetech sammelt 20 Millionen ein",
+   "url": "https://www.deutsche-startups.de/2026/11/11/alstin-capital-recycling-redalpine-lea-ventures-sparetech/"
+  },
+  {
+   "amountEUR": 6000000,
+   "date": "2026-11-10",
+   "name": "SpaceTech Marble Imaging",
+   "title": "SpaceTech Marble Imaging erhält 6 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/10/startup-deutschland-relaxdays-bosch-business-innovations-lisa-gradow-pitchbuehel/"
+  },
+  {
+   "amountEUR": 124000000,
+   "date": "2026-11-06",
+   "name": "Vaeridion",
+   "title": "Vaeridion erhält 124 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/11/06/exit-illusion-gostudent-sequoia-capital-langdock-vaeridion-pliant/"
+  },
+  {
+   "amountEUR": 80000000,
+   "date": "2026-11-06",
+   "name": "Pliant",
+   "title": "Pliant sammelt 80 Millionen Dollar ein",
+   "url": "https://www.deutsche-startups.de/2026/11/06/exit-illusion-gostudent-sequoia-capital-langdock-vaeridion-pliant/"
+  },
+  {
+   "amountEUR": 11000000,
+   "date": "2026-11-05",
+   "name": "Atlas Bio",
+   "title": "Atlas Bio bekommt 11 Mio",
+   "url": "https://www.deutsche-startups.de/2026/11/05/gropyus-blocks-aretea-group-roll-up-atlas-bio-quint-computing/"
+  },
+  {
+   "amountEUR": 9100000,
+   "date": "2026-11-05",
+   "name": "Quint Computing",
+   "title": "Quint Computing sammelt 9,1 Mio ein",
+   "url": "https://www.deutsche-startups.de/2026/11/05/gropyus-blocks-aretea-group-roll-up-atlas-bio-quint-computing/"
+  },
+  {
+   "amountEUR": 100000000,
+   "date": "2026-11-04",
+   "name": "Hypersonica",
+   "title": "Hypersonica erhält 100 Mio.",
+   "url": "https://www.deutsche-startups.de/2026/11/04/summersaver-square8-milano-vice-finmid-upwork-workmotion-hypersonica/"
+  },
+  {
+   "amountEUR": 22000000,
+   "date": "2026-10-30",
+   "name": "StrollMe",
+   "title": "StrollMe erhält 22 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/30/halloween-lena-gercke-sumup-snap-fusion-bolzplatzkind-strollme/"
+  },
+  {
+   "amountEUR": 70000000,
+   "date": "2026-10-29",
+   "name": "MedTech Distalmotion",
+   "title": "MedTech Distalmotion erhält 70 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/29/holidu-companisto-science-fiction-knight-rider-crate-io-distalmotion/"
+  },
+  {
+   "amountEUR": 12000000,
+   "date": "2026-10-27",
+   "name": "ConTech Tendos",
+   "title": "ConTech Tendos erhält 12 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/27/reverse-pitches-mcmakler-refurbed-point-nine-louis-coppey-tendos/"
+  },
+  {
+   "amountEUR": 10000000,
+   "date": "2026-10-26",
+   "name": "hansetherm",
+   "title": "hansetherm erhält 10 Millionen",
+   "url": "https://www.deutsche-startups.de/2026/10/26/food-drinks-klao-justwatch-sonnen-skylanx-hansetherm/"
+  }
+ ],
  "_names": {
   "221bselect": {
    "name": "221bSelect",
@@ -2936,6 +3133,7 @@
  "wohnsinn.com": "2026-11-28",
  "woogency.de": "2026-11-28",
  "wooknows.de": "2026-11-28",
+ "wordtoworld.io": "2026-12-21",
  "workpath.com  ": "2026-12-04",
  "worldofvr.net": "2026-11-28",
  "worxplorer.de": "2026-11-28",
