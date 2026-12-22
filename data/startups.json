@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:44:15+00:00",
+ "generatedAt": "2026-12-22T17:52:54+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -3253,6 +3253,35 @@
    "funding": []
   },
   {
+   "id": "bauerntuete.de",
+   "name": "Bauerntüte",
+   "legalName": "Bauerntüte GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.947,
+   "lng": 6.898,
+   "locationPrecision": "address",
+   "website": "https://bauerntuete.de",
+   "pitch": "Die Bauerntüte bringt das Land in die Stadt und spart dabei Zeit. So sind die Wege kurz, die Umwelt wird geschont und die Region nachhaltig gestärkt.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 79583"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000962-bauerntuete"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "bausicht.de",
    "name": "Bausicht",
    "legalName": "Bausicht GmbH",
@@ -3566,6 +3595,35 @@
    ]
   },
   {
+   "id": "better-bites.de",
+   "name": "better bites",
+   "legalName": "better bites UG (haftungsbeschränkt)",
+   "sector": "Industrie & Hardware",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
+   "website": "https://www.better-bites.de/",
+   "pitch": "better bites ist die KI-Plattform für die Produktionsplanung in Großküchen: Prognosen für Bedarf, Gäste und Gerichte im 15-Minuten-Takt und ein Speiseplan, der nach Ihren Prioritäten optimiert. ✓ Lebensmittel sparen ✓ Kosten senken",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster (Deutschland)",
+    "number": "HRB 23292"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "deutsche-startups.de #Brandneu",
+     "url": "https://www.deutsche-startups.de/2026/11/16/5-neue-startups-biwak-tilde-dearbelly-better-bites-dear-noah/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "behome.info",
    "name": "Better@Home Service GmbH",
    "legalName": "Home Service GmbH",
@@ -3711,19 +3769,22 @@
   {
    "id": "biberservice.gmbh",
    "name": "BIBER Service GmbH",
-   "legalName": null,
+   "legalName": "BIBER Service GmbH",
    "sector": "Klima & Energie",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.902,
+   "lng": 6.932,
+   "locationPrecision": "address",
    "website": "https://biberservice.gmbh",
    "pitch": "BIBER Service bietet Event- und Veranstaltungsreinigung mit einem Fokus auf Nachhaltigkeit.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 104813"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -3916,6 +3977,35 @@
    ]
   },
   {
+   "id": "bitwatt.io",
+   "name": "BitWatt Systems",
+   "legalName": "BitWatt Systems GmbH",
+   "sector": "Klima & Energie",
+   "city": "Düsseldorf",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.242,
+   "lng": 6.799,
+   "locationPrecision": "address",
+   "website": "https://www.bitwatt.com/",
+   "pitch": "Datengesteuerte Preisoptimierungfür innovative Energieversorger",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Düsseldorf",
+    "number": "HRB 81958"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-22",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000771-bitwatt-systems"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "biwak.com",
    "name": "Biwak",
    "legalName": "BIWAK Outdoor-Shop GmbH",
@@ -4095,19 +4185,22 @@
   {
    "id": "blockchainakademie.de",
    "name": "Blockchain Acedemy UG",
-   "legalName": null,
+   "legalName": "Start-One UG (haftungsbeschränkt)",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://blockchainakademie.de/",
    "pitch": "Wir sind Blockchain- und Krypto-Enthusiasten der ersten Stunde, die ihr Wissen gerne weitergeben und Anderen somit den Einstieg und das Verständnis der Blockchain-Technologie erleichtern möchten.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 90893"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -4253,6 +4346,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000095-book-a-street-artist"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "box-id.com",
+   "name": "BOX ID Systems",
+   "legalName": "BOX ID Systems GmbH",
+   "sector": "Mobilität & Logistik",
+   "city": "Garching bei München",
+   "state": "Bayern",
+   "lat": 48.251,
+   "lng": 11.651,
+   "locationPrecision": "plz",
+   "website": "https://box-id.com/",
+   "pitch": "Blackbox Solutios ist Teil unseres Hardware Portfolios. Das Start-Up spezialisiert sich im Bereich Applications auf Logistics >>Hier klicken zum Profil",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht München",
+    "number": "HRB 238226"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/box-id-systems-2/"
     }
    ],
    "funding": []
@@ -4514,11 +4636,11 @@
    "name": "Call a nerd",
    "legalName": null,
    "sector": "Sonstige",
-   "city": "Köln",
+   "city": "Ratingen",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 51.297,
+   "lng": 6.87,
+   "locationPrecision": "address",
    "website": "https://callanerd.help",
    "pitch": "Willkommen bei deiner WordPress Agentur Köln.",
    "foundedYear": null,
@@ -5427,6 +5549,35 @@
    "funding": []
   },
   {
+   "id": "climatefarmers.org",
+   "name": "Climate Farmers",
+   "legalName": null,
+   "sector": "Klima & Energie",
+   "city": "Berlin",
+   "state": "",
+   "lat": 52.481,
+   "lng": 13.435,
+   "locationPrecision": "plz",
+   "website": "https://www.climatefarmers.org",
+   "pitch": "My company, climate farmers, is building an effective carbon market for agriculture, through the development of soil carbon monitoring systems, that enable farmers to transition to regenerative practices.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Charlottenburg",
+    "number": "HRB 230756 B"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000975-climate-farmers"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "clockin.de",
    "name": "clockin",
    "legalName": "clockin GmbH",
@@ -5765,9 +5916,9 @@
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.915,
+   "lng": 6.922,
+   "locationPrecision": "address",
    "website": "https://codiviti.de",
    "pitch": "Codiviti bietet kreatives Coding für Kinder zwischen 6 und 14 Jahren an.",
    "foundedYear": null,
@@ -5936,9 +6087,9 @@
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.956,
+   "locationPrecision": "address",
    "website": "https://colonia-aktiv.de",
    "pitch": "Unser Konzept: Geführte Fahrradtouren & klassischer Fahrradverleih",
    "foundedYear": null,
@@ -6195,19 +6346,22 @@
   {
    "id": "complero.de",
    "name": "Complero",
-   "legalName": null,
+   "legalName": "Complero GmbH",
    "sector": "Konsum & Food",
-   "city": "Köln",
-   "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "city": "Zermüllen",
+   "state": "Rheinland-Pfalz",
+   "lat": 50.285,
+   "lng": 6.913,
+   "locationPrecision": "address",
    "website": "https://www.complero.com/",
    "pitch": "With Complero, for the first time the possibilities of digitization are also used for contact data.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Wittlich",
+    "number": "HRB 44038"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -6327,19 +6481,22 @@
   {
    "id": "comydo.com",
    "name": "Comydo",
-   "legalName": null,
+   "legalName": "Uniberry GmbH",
    "sector": "Immobilien & Bau",
    "city": "Hamburg",
    "state": "",
-   "lat": 53.55,
-   "lng": 10.001,
-   "locationPrecision": "city",
+   "lat": 53.567,
+   "lng": 9.952,
+   "locationPrecision": "address",
    "website": "https://comydo.com",
    "pitch": "We offer flexible access management for apartment buildings without physical keys or transponders. Instead, barcodes are used, which are already present (e.g. on parcels) or can be generated on demand to integrate them into documents. Deliverers scan the barcode of a parcel at the building’s entry. If the shipment is \"in delivery” and addressed to a resident of the respective building, the front door is opened automatically.Thereby selective access can be granted to deliverers (based on track and trace data) and companies from other industries such as cleaners or janitors.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Hamburg",
+    "number": "HRB 147324"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -7261,19 +7418,22 @@
   {
    "id": "ddmconsulting.eu",
    "name": "DDM Consulting Deutschland GmbH",
-   "legalName": null,
+   "legalName": "DDM Consulting Deutschland GmbH",
    "sector": "KI & Daten",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://www.ddmconsulting.eu/en",
    "pitch": "Customer Service is what we stand for at DDM Consulting, in everything we do. It is the reason that our customers choose us for advice on customer contact solutions and their implementation.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": null,
+    "number": "HRB 79561"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -7714,9 +7874,9 @@
    "sector": "Software & SaaS",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.963,
-   "lng": 7.625,
-   "locationPrecision": "plz",
+   "lat": 51.954,
+   "lng": 7.633,
+   "locationPrecision": "address",
    "website": "https://democracy-hub.de",
    "pitch": "Plattform für digitale Wahlen und Abstimmungen.",
    "foundedYear": null,
@@ -8078,6 +8238,35 @@
      "url": "https://cordis.europa.eu/project/id/101329100"
     }
    ]
+  },
+  {
+   "id": "dia-software.de",
+   "name": "Dia Connecting Software",
+   "legalName": "DIA Connecting Software GmbH & Co. KG",
+   "sector": "KI & Daten",
+   "city": "Schortens",
+   "state": "Niedersachsen",
+   "lat": 53.538,
+   "lng": 7.948,
+   "locationPrecision": "address",
+   "website": "https://dia-software.de/",
+   "pitch": "DIA creates highly flexible multi-channel systems for e-procurement and e-commerce.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRA 130"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000961-dia-connecting-software"
+    }
+   ],
+   "funding": []
   },
   {
    "id": "n-diamontech",
@@ -8956,19 +9145,22 @@
   {
    "id": "easly.de",
    "name": "Easly",
-   "legalName": null,
+   "legalName": "AdsMasters GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.225,
-   "lng": 6.776,
-   "locationPrecision": "city",
+   "lat": 51.245,
+   "lng": 6.739,
+   "locationPrecision": "address",
    "website": "https://adsmasters.de/",
    "pitch": "Easly ist eine intelligente Browser-Erweiterung, die selbstständig Preise vergleicht und so beim Online-Shopping effektiv Zeit & Geld spart.Die besten Angebote, Gutscheine und Rabattaktionen werden passend zum Produkt angezeigt – der Nutzer muss nur noch draufklicken.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Düsseldorf Registernummer",
+    "number": "HRB 108796"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -10135,6 +10327,35 @@
    "funding": []
   },
   {
+   "id": "esy-labs.de ",
+   "name": "ESy-Labs",
+   "legalName": "ESy-Labs GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Regensburg",
+   "state": "Bayern",
+   "lat": 49.01,
+   "lng": 12.146,
+   "locationPrecision": "address",
+   "website": "https://www.esy-labs.de",
+   "pitch": "ESy-Labs ist ein Life Science Startup in Regensburg",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Regensburg",
+    "number": "HRB 16749"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/esy-labs/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "etvas.com",
    "name": "Etvas",
    "legalName": "Etvas GmbH",
@@ -11211,9 +11432,9 @@
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://felix-bauer.de",
    "pitch": "MIT EINER E-COMMERCE-BERATUNG ZUM ERFOLG IM ONLINEHANDEL\r\n\r\nVon der Abbruch- über die Konversionsrate zur zielführenden und kanalübergreifenden Nutzerführung: Erfolg ist kein Zufall!",
    "foundedYear": null,
@@ -11322,19 +11543,22 @@
   {
    "id": "fgveurope.de",
    "name": "FGV Europe",
-   "legalName": null,
+   "legalName": "FGV Europe GmbH",
    "sector": "Sonstige",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://www.fgveurope.de/de/homepage/",
    "pitch": "FGV Europe verbindet als europäischer Repräsentanz des renommierten brasilianischen Think Tanks Fundação Getulio Vargas Wissen, Forschung und internationale Partnerschaften, um innovative Lösungen für globale Herausforderungen zu fördern.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": null,
+    "number": "HRB 112332"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -11647,6 +11871,32 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/fine-legal/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "finls.de",
+   "name": "FinLS",
+   "legalName": "FinLS Technologies UG (haftungsbeschränkt)",
+   "sector": "Sonstige",
+   "city": "Dietzenbach",
+   "state": "Hessen",
+   "lat": 49.998,
+   "lng": 8.774,
+   "locationPrecision": "address",
+   "website": "https://www.finls.de/",
+   "pitch": "",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "deutsche-startups.de #Brandneu",
+     "url": "https://www.deutsche-startups.de/2026/10/27/5-neue-startups-melodic-nemox-palma-finls-rm-impact/"
     }
    ],
    "funding": []
@@ -12687,6 +12937,35 @@
    "funding": []
   },
   {
+   "id": "get-in-it.de",
+   "name": "get in GmbH (get-in-it.de / get-in-engineering.de)",
+   "legalName": "get in GmbH",
+   "sector": "Bildung & HR",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.926,
+   "lng": 6.978,
+   "locationPrecision": "address",
+   "website": "https://www.get-in-it.de",
+   "pitch": "We build the leading talent marketplaces for university graduates in particularly sought-after disciplines. We started with \"IT\": More than a third of all graduates submit their CV so that companies can approach them about interesting IT positions. The reversal of the classic application route combined with an overview of all entry programs in Germany and very specific application information lead to the high attractiveness.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 79378"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000263-get-in-gmbh-get-in-itde-get-in-engineeringde"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "getbaff.de",
    "name": "getbaff",
    "legalName": null,
@@ -13147,6 +13426,35 @@
    "funding": []
   },
   {
+   "id": "grandperspective.de",
+   "name": "Grandperspective",
+   "legalName": "Grandperspective GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Teltow",
+   "state": "Brandenburg",
+   "lat": 52.399,
+   "lng": 13.245,
+   "locationPrecision": "address",
+   "website": "https://www.grandperspective.de/de/",
+   "pitch": "Grandperspective ist ein Chemie Startup in Berlin",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Potsdam",
+    "number": "HRB 36050 P"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/grandperspective/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "greendelta.com",
    "name": "Greendelta GmbH",
    "legalName": "GreenDelta GmbH",
@@ -13405,6 +13713,35 @@
    ]
   },
   {
+   "id": "grubel.ai",
+   "name": "Grubel",
+   "legalName": "Grubel GmbH",
+   "sector": "KI & Daten",
+   "city": "München",
+   "state": "Bayern",
+   "lat": 48.158,
+   "lng": 11.616,
+   "locationPrecision": "address",
+   "website": "https://grubel.ai",
+   "pitch": "grubel is a research lab automating the specialization loop, so that every legal matter builds its own AI — data curation, adaptation, and evaluation in a loop that trains and improves on the matter itself. Frontier performance at lower cost, beyond the frontier on complex matters.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Charlottenburg",
+    "number": "HRB 289470 B"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "Startup-Radar",
+     "url": "https://startupradar.substack.com/p/startup-radar-342"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "gs-bavaria.com",
    "name": "GS Bavaria",
    "legalName": "GS Bavaria GmbH",
@@ -13601,19 +13938,22 @@
   {
    "id": "handwerkconnected.de",
    "name": "Handwerk Connected GmbH",
-   "legalName": null,
+   "legalName": "Handwerk Connected GmbH",
    "sector": "Bildung & HR",
    "city": "Wermelskirchen",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.141,
-   "lng": 7.216,
-   "locationPrecision": "city",
+   "lat": 51.14,
+   "lng": 7.222,
+   "locationPrecision": "address",
    "website": "https://handwerkconnected.de/",
    "pitch": "With Handwerk Connected, we offer the German skilled trades a network based on an automated platform that enables each individual tradesman to immediately use a real solution in the fight against the shortage of skilled workers by connecting many businesses. Thus, order peaks and gaps of individual craftsmen can be better handled by networking many, customer and employee satisfaction is increased, the total installation capacity in the market is increased and the profitability of each individual craftsman is increased.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 96769"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -13808,6 +14148,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000801-healex"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "heartbeat-med.de",
+   "name": "heartbeat medical",
+   "legalName": "HRTBT Medical Solutions GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Berlin",
+   "state": "",
+   "lat": 52.521,
+   "lng": 13.404,
+   "locationPrecision": "address",
+   "website": "https://heartbeat-med.com/",
+   "pitch": "heartbeat medical ist ein Life Sciences Startup in Berlin",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 155807 B"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/heartbeat-medical/"
     }
    ],
    "funding": []
@@ -14673,19 +15042,22 @@
   {
    "id": "identityvalley.eu",
    "name": "Identity Valley Research GmbH",
-   "legalName": null,
+   "legalName": "Identity Valley Research gGmbH",
    "sector": "KI & Daten",
    "city": "Unkel",
    "state": "Rheinland-Pfalz",
-   "lat": 50.6,
-   "lng": 7.216,
-   "locationPrecision": "city",
+   "lat": 50.599,
+   "lng": 7.215,
+   "locationPrecision": "address",
    "website": "https://identityvalley.eu",
    "pitch": "Identity Valley®is a non-profit organisation that is committed to trustworthy digitalisation. Based on seven Digital Responsibility Goals, Identity Valley is developing a value framework that can be used to measure and compare trustworthiness in digital products and services. The aim is to provide users with guidance on which products they can trust and to give developers and providers of digital solutions a guideline on what to consider regarding trust values during production. In the medium term, companies/organisations should be able to position themselves on the market with the unique selling point of \"trust inside\".",
    "foundedYear": 2020,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": null,
+    "number": "HRB 28465"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -14792,21 +15164,53 @@
    "sector": "Immobilien & Bau",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.225,
-   "lng": 6.776,
-   "locationPrecision": "city",
+   "lat": 51.235,
+   "lng": 6.796,
+   "locationPrecision": "address",
    "website": "https://www.immocloud.de",
    "pitch": "immocloud is a smart platform for the private management of real estate. The goal: to take the complexity out of property management and provide property owners with a digital assistant. Customers are guided and advised through the entire property management process, enabling them to increase the return on their leased properties and significantly reduce the time spent.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Düsseldorf",
+    "number": "HRB 101443"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000855-immocloud"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "immulogics.com",
+   "name": "ImmuLogics",
+   "legalName": "ImmuLogics GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.952,
+   "lng": 7.64,
+   "locationPrecision": "address",
+   "website": "https://immulogics.com",
+   "pitch": "Entwicklung personalisierter Krebstherapien.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 23927"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-22",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
     }
    ],
    "funding": []
@@ -15673,19 +16077,22 @@
   {
    "id": "ioxlab.de",
    "name": "IOX GmbH",
-   "legalName": null,
+   "legalName": "IOX GmbH",
    "sector": "Industrie & Hardware",
-   "city": "Düsseldorf",
+   "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.225,
-   "lng": 6.776,
-   "locationPrecision": "city",
+   "lat": 50.934,
+   "lng": 7.011,
+   "locationPrecision": "address",
    "website": "https://ioxlab.de/de/",
    "pitch": "IOX LAB accelerates innovation for future IoT services using rapid prototypes.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Düsseldorf",
+    "number": "HRB 76398"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -16191,9 +16598,9 @@
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.881,
+   "lng": 7.013,
+   "locationPrecision": "address",
    "website": "https://karriere-kapitaen.com/",
    "pitch": "Karriere-Kapitän ist Deutschland's erster KI-Karriereberater basierend auf Deutschland's größter Datenbank an Post-Schul-Optionen; er reduziert die Überforderung, die Schüler*innen aktuell bei der Studien- und Berufsorientierung empfinden, indem er personalisierte und nutzerfreundliche Studien- und Berufsberatung kostengünstig und für alle zugänglich macht.",
    "foundedYear": null,
@@ -17288,15 +17695,18 @@
    "sector": "Bildung & HR",
    "city": "Berlin",
    "state": "",
-   "lat": 52.517,
-   "lng": 13.395,
-   "locationPrecision": "city",
+   "lat": 52.508,
+   "lng": 13.373,
+   "locationPrecision": "address",
    "website": "https://lawpilots.com/de/?utm_source=google&utm_medium=cpc&utm_campaign=SEARCH%20%20DACH&utm_content=Search%20%20lawpilots&cp=17943703116&ag=145688232451&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh0XVs4CeZ8J61U9SOWWfLdDrKvgaHsuZOx7JUHOQ34_lwLNPiTyy5saAhEvEALw_wcB",
    "pitch": "lawpilots offers innovative online training in the increasingly relevant legal areas of data protection, compliance, occupational safety and IT security. Employees and managers are made fit for the legal challenges of digitization - true to the motto: law. Simply. Understand. We create the digital training courses with our own tools and draw on a wide network of experts and lawyers. Content is closely matched to customer requirements. As a result, they benefit from the latest case law and practical issues. Our online training courses are offered in multiple languages. lawpilots arouses emotions! Instead of resorting to classic multiple-choice tests, we link content with an exciting mix of examples, gamification, expert interviews and infographics. To check learning, animated scenarios are solved with the help of what has been learned. Thanks to the modern format, the training courses can be implemented flexibly in everyday work. The transfer of knowledge makes a positive and long-lasting impression on the participants.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Charlottenburg",
+    "number": "HRB 186859 B"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -17790,19 +18200,22 @@
   {
    "id": "livello.com",
    "name": "Livello",
-   "legalName": null,
+   "legalName": "Livello GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.225,
-   "lng": 6.776,
-   "locationPrecision": "city",
+   "lat": 51.204,
+   "lng": 6.773,
+   "locationPrecision": "address",
    "website": "https://livello.com/",
    "pitch": "Livello bietet einen innovativen Catering Service in Form eines Hi-Tech-Kühlschranks, der wie ein Automat funktioniert. Mehrmals die Woche liefern wir frische und gesunde \"Ready-to-Eat” Gerichte, Salate, Wraps, Sandwiches, Sushi, Snacks, Suppen und Getränke.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": null,
+    "number": "HRB 87412"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -18193,19 +18606,22 @@
   {
    "id": "yas.life",
    "name": "MAGNUM EST Digital He",
-   "legalName": null,
+   "legalName": "MAGNUM EST Digital Health GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Berlin",
    "state": "",
-   "lat": 52.517,
-   "lng": 13.395,
-   "locationPrecision": "city",
+   "lat": 52.524,
+   "lng": 13.407,
+   "locationPrecision": "address",
    "website": "https://yas.life",
    "pitch": "TRACKE EINFACH DEINE FITNESS, SAMMLE PUNKTE UND BELOHNE DICH MIT TOLLEN PRÄMIEN.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Bs",
+    "number": "HRB 174635 B"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -18842,6 +19258,35 @@
    "funding": []
   },
   {
+   "id": "mediaire.ai",
+   "name": "mediaire",
+   "legalName": "mediaire GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Berlin",
+   "state": "",
+   "lat": 52.502,
+   "lng": 13.41,
+   "locationPrecision": "address",
+   "website": "https://mediaire.ai/en/",
+   "pitch": "mediaire ist ein Life Science Startup in Berlin",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 195423B"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/mediaire-2/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "mediclix.de",
    "name": "Mediclix",
    "legalName": "Mediclix Group GmbH",
@@ -19162,19 +19607,22 @@
   {
    "id": "menlosystems.com",
    "name": "Menlo Systems GmbH",
-   "legalName": null,
+   "legalName": "Menlo Systems GmbH",
    "sector": "Sonstige",
-   "city": "Planegg Martinsried",
-   "state": "",
-   "lat": 52.518,
-   "lng": 13.389,
+   "city": "Planegg",
+   "state": "Bayern",
+   "lat": 48.103,
+   "lng": 11.446,
    "locationPrecision": "address",
    "website": "https://www.menlosystems.com/",
    "pitch": "Chip-scale Optical Atomic Clock",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht München",
+    "number": "HRB 138145"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-12-04",
    "sources": [
@@ -19464,19 +19912,22 @@
   {
    "id": "millennials.team",
    "name": "Millennials Digitaldesign",
-   "legalName": null,
+   "legalName": "NEXO GmbH",
    "sector": "Konsum & Food",
-   "city": "Köln",
+   "city": "Bielefeld",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 52.022,
+   "lng": 8.53,
+   "locationPrecision": "address",
    "website": "https://nexo.team/",
    "pitch": "Startup Agentur, die sich mit der gesamten digitalen Kommunikation und Umsetzung digitaler Konzepte beschäftigt. ",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 92336"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -20480,19 +20931,22 @@
   {
    "id": "maennermehrwert.de",
    "name": "MännerMehrwert",
-   "legalName": null,
+   "legalName": "Männermehrwert GmbH",
    "sector": "Konsum & Food",
    "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.225,
-   "lng": 6.776,
-   "locationPrecision": "city",
+   "lat": 51.21,
+   "lng": 6.828,
+   "locationPrecision": "address",
    "website": "https://maennermehrwert.de",
    "pitch": "With our supplements we help men to their best self - in a completely natural way and without chemistry.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Düsseldorf",
+    "number": "HRB 79505"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -21031,9 +21485,9 @@
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.908,
+   "lng": 6.914,
+   "locationPrecision": "address",
    "website": "https://www.nerou.de/landing/",
    "pitch": "Die Software Nerou unterstützt Betreiber von biologischen Abwasserbehand-lungsanlagen bei täglichen Entscheidungen in der Anlagensteuerung. In biologi-schen Abwasseranlagen müssen komplexe Entscheidungen getroffen werden, um die Anlage auf sich täglich ändernde Einflüsse einzustellen. Dabei entstehen häu-fig Über- oder Unterdosierungen von Betriebsmitteln (Essigsäure, Natronlauge oder technischer Sauerstoff). \r\n\r\nMit der Software Nerou wird die Erfassung von Daten aus der Steuerungstechnik, sowie Daten aus manuellen Messungen von Mitarbeitern möglich. Diese Daten werden von Machine Learning Algorithmen analysiert und ausgewertet. Die ge-wonnen Erkenntnisse werden in Form von Handlungsempfehlungen an den Kun-den weitergeleitet. Diese Handlungsempfehlungen führen zu stabileren Anlagen-konditionen und senken den Betriebsmitteleinsatz. Dies reduziert nicht nur Kosten für die Betreiber, sondern schont so auch Ressourcen und Umwelt.\r\n\r\n ",
    "foundedYear": null,
@@ -21075,6 +21529,32 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000858-nevisq"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "new-consulting.eu",
+   "name": "New Consulting",
+   "legalName": null,
+   "sector": "Klima & Energie",
+   "city": "Bergisch Gladbach",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.991,
+   "lng": 7.099,
+   "locationPrecision": "address",
+   "website": "https://new-consulting.eu",
+   "pitch": "New Consulting Christian Metten unterstützt Unternehmen und Organisationen nachhaltig enkeltauglich zu wirtschaften. \r\n\r\nAusgangslage der Beratung ist ein Status Quo Check der bisherigen Digitalisierungs- und Nachhaltigkeitsmaßnahmen. Eine erweiterte SWOT Analyse mit Zukunfts-Fokus 2030 der Megatrends Digitalisierung und Nachhaltigkeit wird mit internen und externen Stakeholdern erarbeitet. In diesem Zusammenhang werden Unternehmenszweck und Geschäftsstrategien überprüft und angepasst. Nachhaltigkeitsmaßnahmen im Sinne der Einhaltung der (kommenden) ESG (Environment-Social-Governance) Kriterien werden geplant und digitale Tools positioniert. Je größer die Unternehmung, um so wichtiger werden Datenmanagement und smarte Prozesse sein. Ohne zusätzliche IT Ressourcen der Unternehmen wird new Consulting Lösungen für erfolgreiche Maßnahmenumsetzungen und Prozessoptimie-rungen platzieren.  \r\n\r\n \r\n\r\nNutzen: Die Unternehmen erarbeiten eine zukunftsfähige Unternehmensstrategie mit Nachhaltigkeits- und Digitalisierungsaspekten und können mit Hilfe von digitalen Tools eine Umsetzung sicherstellen.\r\n\r\n \r\n\r\nZukunft: Jedes Unternehmen wird aufgrund von gesetzlichen Anforderungen Nach-haltigkeitsmaßnahmen (ESG) vorweisen müssen. Digitalisierung ist zwar seit einigen Jahren als Schwerpunkt gesetzt, aber die Veränderung und Verschlankung von Prozessen ist häufig noch nicht geschehen. Daher ist das Marktpotenzial außerordentlich hoch.\r\n\r\n ",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3001577-new-consulting"
     }
    ],
    "funding": []
@@ -21395,6 +21875,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3000470-note-buddys"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "notion-systems.com",
+   "name": "Notion Systems",
+   "legalName": "Notion Systems GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Schwetzingen",
+   "state": "Baden-Württemberg",
+   "lat": 49.39,
+   "lng": 8.578,
+   "locationPrecision": "address",
+   "website": "https://www.notion-systems.com/startseite.html",
+   "pitch": "Notion Systems ist ein Chemie & Industrial-Tech Startup in Schwetzingen",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Mannheim",
+    "number": "HRB 755323"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/notion-systems/"
     }
    ],
    "funding": []
@@ -21854,19 +22363,22 @@
   {
    "id": "oculavis.de",
    "name": "oculavis GmbH",
-   "legalName": null,
+   "legalName": "Maintastic GmbH",
    "sector": "Industrie & Hardware",
    "city": "Aachen",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.776,
-   "lng": 6.084,
-   "locationPrecision": "city",
+   "lat": 50.769,
+   "lng": 6.057,
+   "locationPrecision": "address",
    "website": "https://maintastic.com/",
    "pitch": "Warum in die Ferne schweifen, wenn das Gute liegt so nah? Diese Frage stellen sich Millionen Beschäftigte in der produzierenden Industrie: Servicetechniker reisen zur Störung, Qualitätsmanager zum Maschinenaudit und Know-How-Träger zum neuen Unternehmensstandort in Fernost. Unsere Remote Prozess Plattform oculavis SHARE reduziert Reisekosten von Experten und Ausfallkosten von Maschinen um bis zu 50%. Unsere Software-as-a-Service vernetzt Experten mit Technikern per Smart Glasses und ermöglicht die kollaborative Planung, Durchführung und Abwicklung von Remote Prozessen.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Aachen",
+    "number": "HRB 20412"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -22058,11 +22570,11 @@
    "name": "Online Schmerztherapie",
    "legalName": null,
    "sector": "Gesundheit & Bio",
-   "city": "Köln",
+   "city": "Leverkusen",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 51.035,
+   "lng": 7.049,
+   "locationPrecision": "address",
    "website": "https://schmerztherapie-dennis-eitner.de",
    "pitch": "Gemeinsam mit Dennis Eitner, Schmerztherapeut mit über 20 Jahren Berufserfahrung, habe ich in den letzten Monaten eine innovative und in der Form einmalige Online Schmerztherapie (kurz: ‚Dein Schmerzfinder‘) entwickelt. Unseren Kunden erstellen wir einen kostenlosen und individuellen Befund, in dem sie konkrete, auf ihren Schmerzzustand ausgerichtete, Übungen zur Selbstbehandlung + Dehnung erhalten. Durch einen detaillierten Fragebogen mit konkreten Bewegungsaufträgen holen wir unsere Kunden genaustens ab. Mit ihrem Befund leiten wir sie auf unser Online Portal mit über 200 Videos weiter. Für einen Zugriff schliessen die Kunden ein Abonnement ab. Gerade in der aktullen Corona-Situation eine immer mehr gefragte Alternative zur klassischen Physiotherapie. Unsere Kunden können sich in unserem Online Portal selbst behandeln. Unser Marktvorteil ist vor allem die Individualität in der Online Behandlung, wie auch unsere wahrgenommene Expertise.\r\n\r\n ",
    "foundedYear": null,
@@ -22333,15 +22845,18 @@
    "sector": "Mobilität & Logistik",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.963,
-   "lng": 7.625,
-   "locationPrecision": "city",
+   "lat": 51.97,
+   "lng": 7.594,
+   "locationPrecision": "address",
    "website": "https://orderspot.de",
    "pitch": "orderspot is a marketplace on which contract manufacturers offer their services digitally, enabling industrial companies to significantly improve the procurement of drawing parts in the categories of delivery time, quality and price.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 19452"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -23785,15 +24300,18 @@
    "sector": "Gesundheit & Bio",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.931,
+   "lng": 6.934,
+   "locationPrecision": "address",
    "website": "https://plusx.social",
    "pitch": "plusX ist die digitale Spendenplattform in Form von Eintrittskarten. Wir helfen finanziell benachteiligten Menschen am gesellschaftlichen Leben teilzunehmen.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 101514"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -23836,13 +24354,13 @@
   {
    "id": "pododesk.de",
    "name": "pododesk",
-   "legalName": null,
+   "legalName": "HELLMUT RUCK GmbH",
    "sector": "Konsum & Food",
-   "city": "Ludwigshafen am Rhein",
-   "state": "Rheinland-Pfalz",
-   "lat": 49.47,
-   "lng": 8.438,
-   "locationPrecision": "city",
+   "city": "Neuenbürg",
+   "state": "Baden-Württemberg",
+   "lat": 48.854,
+   "lng": 8.58,
+   "locationPrecision": "address",
    "website": "https://pododesk.de/",
    "pitch": "pododesk ist eine Online-Praxisverwaltung für Fußpflege- und Podologiepraxen. Die Anwendung kann Orts- und Geräteunabhängig genutzt werden und wurde auf Basis modernster Webtechnologien und mit einer state of the Art ergonomischen UI entwickelt. Ein derart modernes und zeitgemäßes Softwareangebot ist für die Zielgruppe bislang einzigartig!",
    "foundedYear": null,
@@ -23922,17 +24440,20 @@
    "name": "Poligy",
    "legalName": null,
    "sector": "Klima & Energie",
-   "city": "Köln",
+   "city": "Düsseldorf",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 51.288,
+   "lng": 6.799,
+   "locationPrecision": "address",
    "website": "https://www.poligy.com",
    "pitch": "Waste Heat Game-Changer Watch our video Request an offer Among our awards are following: Waste Heat Game-Changer Watch our video Request an offer Among our awards are following: Waste Heat Game-Changer Request an offer Among our awards are the following: About us Poligy is a fast-growing clean-tech company with innovation in its DNA from Germany. … Home Read More »",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": null,
+    "number": "HRB 85146"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -24793,6 +25314,35 @@
    "funding": []
   },
   {
+   "id": "pulsar-photonics.de",
+   "name": "Pulsar Photonics",
+   "legalName": "Pulsar Photonics GmbH",
+   "sector": "Industrie & Hardware",
+   "city": "Aachen",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.802,
+   "lng": 6.151,
+   "locationPrecision": "address",
+   "website": "https://www.pulsar-photonics.de",
+   "pitch": "Pulsar Photonics ist ein Industrial-Tech Startup in Herzogenrath",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Aachen",
+    "number": "HRB 18531"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/pulsar-photonics/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "puripet.de",
    "name": "PuriPet",
    "legalName": "PuriPet UG (haftungsbeschränkt)",
@@ -25603,19 +26153,22 @@
   {
    "id": "raidboxes.de",
    "name": "Raidboxes",
-   "legalName": null,
+   "legalName": "Raidboxes GmbH",
    "sector": "Software & SaaS",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.963,
-   "lng": 7.625,
-   "locationPrecision": "city",
+   "lat": 51.954,
+   "lng": 7.631,
+   "locationPrecision": "address",
    "website": "https://raidboxes.io/",
    "pitch": "RAIDBOXES is simple, fast and secure managed WordPress hosting from Germany. Our customers are free and wild and creative, appreciate good design and high usability. Founded in 2016, RAIDBOXES GmbH ensures that agencies, web designers and internet professionals save a lot of time and effort with WordPress hosting. So you not only have a fast, lean and secure website, but also more time for your core business.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 16184"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -25790,9 +26343,9 @@
    "sector": "Immobilien & Bau",
    "city": "Frankfurt am Main",
    "state": "Hessen",
-   "lat": 50.111,
-   "lng": 8.682,
-   "locationPrecision": "city",
+   "lat": 50.112,
+   "lng": 8.673,
+   "locationPrecision": "address",
    "website": "https://realto.pro",
    "pitch": "KI für Immobilienmakler: beantwortet Anfragen, qualifiziert Interessent:innen und bucht Besichtigungen.",
    "foundedYear": null,
@@ -26236,6 +26789,35 @@
     {
      "name": "STARTPLATZ",
      "url": "https://www.startplatz.de/startup/3002405-requaire"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "rescora.de",
+   "name": "Rescora",
+   "legalName": "Rescora UG (haftungsbeschränkt)",
+   "sector": "Sonstige",
+   "city": "Detmold",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.941,
+   "lng": 8.802,
+   "locationPrecision": "address",
+   "website": "https://rescora.de",
+   "pitch": "Das One-to-Five-System für B2B-Vertrieb: CRM in 7 Tagen, volle Pipeline und bessere Gespräche. Ein Sales-System statt mehr Personal.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Lemgo",
+    "number": "HRB 12030"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "Startup-Radar",
+     "url": "https://startupradar.substack.com/p/startup-radar-334"
     }
    ],
    "funding": []
@@ -26834,19 +27416,22 @@
   {
    "id": "roover.de",
    "name": "Roover GmbH",
-   "legalName": null,
+   "legalName": "Roover GmbH",
    "sector": "Klima & Energie",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://roover.de",
    "pitch": "ROOVER unterstützt Unternehmen dabei, Künstliche Intelligenz praxisnah, wirksam und verantwortungsvoll in ihren Arbeitsalltag zu integrieren. Als spezialisierte Beratung für KI-Strategie, KI-Schulungen und digitale Transformation begleitet ROOVER Organisationen von der ersten Orientierung bis zur konkreten Umsetzung von KI-Anwendungsfällen.\n\nUnser Leistungsspektrum umfasst die Entwicklung individueller KI-Strategien, die Identifikation und Priorisierung relevanter Use Cases, praxisorientierte KI-Workshops sowie Schulungen für Führungskräfte, Fachbereiche und Teams. Dabei legen wir besonderen Wert auf verständliche Vermittlung, direkte Anwendbarkeit und messbare Mehrwerte im Tagesgeschäft.\n\nEin Schwerpunkt liegt auf dem Einsatz generativer KI-Tools zur Steigerung von Produktivität, Innovationskraft und Arbeitsqualität. ROOVER unterstützt unter anderem bei Prompt Engineering, KI-gestützter Prozessoptimierung, Ideation, Research, Datenanalyse, Automatisierung und der Entwicklung neuer Geschäfts- und Produktideen.\n\nDarüber hinaus beraten wir Unternehmen zu KI-Governance, Datenschutz, Compliance, dem EU AI Act sowie zur organisatorischen Verankerung von KI-Kompetenzen. Ziel ist es, Mitarbeitende zu befähigen, KI sicher, effizient und kreativ einzusetzen.\n\nROOVER verbindet strategische Beratung mit praktischer Umsetzungserfahrung und einem klaren Fokus auf Befähigung. So entstehen KI-Lösungen, die nicht nur technologisch überzeugen, sondern auch von Menschen verstanden, akzeptiert und nachhaltig genutzt werden.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 108230"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -28051,6 +28636,35 @@
    "funding": []
   },
   {
+   "id": "simreka.com",
+   "name": "Simreka",
+   "legalName": "Devtaar GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Düsseldorf",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.216,
+   "lng": 6.752,
+   "locationPrecision": "address",
+   "website": "https://simreka.com/",
+   "pitch": "Simreka ist ein Digital Tech Startup in Düsseldorf",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 85615"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/simreka/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "simscale.de",
    "name": "SimScale",
    "legalName": "SimScale GmbH",
@@ -28438,6 +29052,35 @@
    ]
   },
   {
+   "id": "smartloc.link",
+   "name": "SmartLoC",
+   "legalName": "SmartLoC Smart Letter of Credit GmbH",
+   "sector": "Fintech & Insurtech",
+   "city": "Bad Oldesloe",
+   "state": "Schleswig-Holstein",
+   "lat": 53.811,
+   "lng": 10.366,
+   "locationPrecision": "address",
+   "website": "https://www.smartloc.link/",
+   "pitch": "SmartLoC ist ein Digital Tech Startup in Bad Oldesloe",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": null,
+    "number": "HRB 21406 HL"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-05",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/smartloc/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "n-smartnanotubestechnologies",
    "name": "Smartnanotubes Technologies GmbH",
    "legalName": null,
@@ -28470,6 +29113,35 @@
      "url": "https://cordis.europa.eu/project/id/101046369"
     }
    ]
+  },
+  {
+   "id": "smashleads.de",
+   "name": "smashleads™",
+   "legalName": null,
+   "sector": "Bildung & HR",
+   "city": "Hürth",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.889,
+   "lng": 6.893,
+   "locationPrecision": "address",
+   "website": "https://www.smashleads.com/de/home",
+   "pitch": "",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 99374"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000831-smashleads"
+    }
+   ],
+   "funding": []
   },
   {
    "id": "snabble.io",
@@ -29995,19 +30667,22 @@
   {
    "id": "studydrive.net",
    "name": "StudyDrive",
-   "legalName": null,
+   "legalName": "Studydrive GmbH",
    "sector": "Bildung & HR",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.934,
+   "lng": 6.932,
+   "locationPrecision": "address",
    "website": "https://www.studydrive.net/de",
    "pitch": "The platform for learning materials and webinars",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 80700"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -30655,19 +31330,22 @@
   {
    "id": "tapdo.io",
    "name": "tapdo",
-   "legalName": null,
+   "legalName": "tapdo technologies GmbH",
    "sector": "Konsum & Food",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.963,
-   "lng": 7.625,
-   "locationPrecision": "city",
+   "lat": 51.974,
+   "lng": 7.596,
+   "locationPrecision": "address",
    "website": "https://tapdo.io",
    "pitch": "Tapdo is a hardware button that can be assigned numerous functions. This button is connected to the tapdo smartphone app via Bluetooth, which serves as a hub for numerous applications.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 16130"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -31220,13 +31898,13 @@
   {
    "id": "tiretask.de",
    "name": "TireTask GmbH",
-   "legalName": null,
+   "legalName": "TIRETASK GmbH",
    "sector": "Mobilität & Logistik",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://tiretask.de",
    "pitch": "TIRETASK GmbH bietet eine digitale Lösung zur automatisierten Erfassung, Übertragung und Auswertung von Reifendaten für Flottenbetreiber und Reifenhändler, um Reifenmanagementprozesse zu optimieren und Kosten zu senken.",
    "foundedYear": null,
@@ -31909,6 +32587,35 @@
    "funding": []
   },
   {
+   "id": "truion.de",
+   "name": "Truion",
+   "legalName": "Truion GmbH",
+   "sector": "Gesundheit & Bio",
+   "city": "Münster",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.96,
+   "lng": 7.604,
+   "locationPrecision": "address",
+   "website": "https://truion.de",
+   "pitch": "Uni-Münster-Ausgründung mit dem Diagnostiktest CatFlux, der CatSper-bedingte männliche Unfruchtbarkeit früh erkennt und so Kinderwunschbehandlungen gezielter macht.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Münster",
+    "number": "HRB 20636"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-22",
+   "sources": [
+    {
+     "name": "VCM-Recherche 12/2026",
+     "url": ""
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "trunksta.de",
    "name": "Trunksta GmbH",
    "legalName": "Younga GmbH",
@@ -32467,13 +33174,13 @@
   {
    "id": "urban-tree-tec.de",
    "name": "urban tree tec",
-   "legalName": null,
+   "legalName": "Urban Tree Tec GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.933,
+   "lng": 6.848,
+   "locationPrecision": "address",
    "website": "https://urban-tree-tec.de",
    "pitch": "Urban Tree Tec entwickelt und vertreibt innovative Geräte für Baumpflege und Gartenbau im urbanen Raum. \r\n\r\n \r\n\r\nUnsere Geräte legen zusätzlich Wert auf Ergonomie, Sicherheit, Effizienz und Umweltfreundlichkeit. So reduzieren unsere Geräte die körperliche Belastung von Baumpflegern und Gartenbauern und erhöhen ihre Profitabilität. \r\n\r\n \r\n\r\nWir platzieren uns so als qualitativ hochwertiger Ausrüster in einem stabil wachsenden Markt.\r\n\r\n ",
    "foundedYear": null,
@@ -32613,19 +33320,22 @@
   {
    "id": "variolytics.de",
    "name": "Variolytics",
-   "legalName": null,
+   "legalName": "Variolytics GmbH",
    "sector": "Klima & Energie",
    "city": "Stuttgart",
-   "state": "",
-   "lat": 48.738,
-   "lng": 9.109,
+   "state": "Baden-Württemberg",
+   "lat": 48.726,
+   "lng": 9.117,
    "locationPrecision": "address",
    "website": "https://variolytics.com/",
    "pitch": "Variolytics ist ein Industrial Tech Startup in Stuttgart",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Stuttgart",
+    "number": "HRB 773239"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-12-04",
    "sources": [
@@ -33383,6 +34093,35 @@
    "funding": []
   },
   {
+   "id": "volterion.com",
+   "name": "Volterion (Exit)",
+   "legalName": "Volterion GmbH & Co. KG",
+   "sector": "Klima & Energie",
+   "city": "Dortmund",
+   "state": "Nordrhein-Westfalen",
+   "lat": 51.488,
+   "lng": 7.485,
+   "locationPrecision": "address",
+   "website": "https://www.volterion.com/",
+   "pitch": "Volterion ist Teil unseres Hardware Portfolios. Das Start-Up spezialisiert sich im Berecih Tech/Infrastructure auf Energy Generation/Storage >> zum ProfilVolterion ist ein Industrial-Tech Startup in Dortmund und war Teil der #HTGFFamily",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Dortmund",
+    "number": "HRA 19107"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-12-04",
+   "sources": [
+    {
+     "name": "High-Tech Gründerfonds",
+     "url": "https://www.htgf.de/portfolio/htgffamily/volterion-2/"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "voltfang.de",
    "name": "Voltfang",
    "legalName": "Voltfang GmbH",
@@ -33469,19 +34208,22 @@
   {
    "id": "votebase.com",
    "name": "VoteBase GmbH",
-   "legalName": null,
+   "legalName": "VoteBase GmbH",
    "sector": "Software & SaaS",
    "city": "Bergisch Gladbach",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.993,
-   "lng": 7.128,
-   "locationPrecision": "city",
+   "lat": 50.958,
+   "lng": 7.188,
+   "locationPrecision": "address",
    "website": "https://votebase.com",
    "pitch": "VoteBase digitizes political elections by providing the only constitutional authorized solution for high-security elections.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 108828"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -33664,6 +34406,35 @@
    "funding": []
   },
   {
+   "id": "wdw-consulting.com",
+   "name": "WDW Consulting Köln GmbH",
+   "legalName": "WDW Consulting GmbH",
+   "sector": "Software & SaaS",
+   "city": "Aachen",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.786,
+   "lng": 6.132,
+   "locationPrecision": "address",
+   "website": "https://wdw-consulting.com/",
+   "pitch": "Unsere Codes bewegen die Welt.\r\n\r\nIn den Bereichen Digitale Transformation, Prozessautomatisierung und Leading Edge Software-Implementierung optimieren wir so seit über 20 Jahren erfolgreich Wertschöpfungsprozesse.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Aachen",
+    "number": "HRB 6189"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2026-11-28",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3001661-wdw-consulting-koeln-gmbh"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "weare-rooms.com",
    "name": "WeAre",
    "legalName": "WeAre GmbH",
@@ -33699,15 +34470,18 @@
    "sector": "Software & SaaS",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.948,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://webdecologne.de",
    "pitch": "Web de Cologne e.V. ist ein Netzwerk von über 100 Unternehmen der Digitalwirtschaft im Rheinland, das den Austausch und die Zusammenarbeit in der Branche fördert. ",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "VR 17336"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -33721,19 +34495,22 @@
   {
    "id": "wegatech.de",
    "name": "Wegatech Greenergy GmbH",
-   "legalName": null,
+   "legalName": "Firma wegatech greenergy GmbH",
    "sector": "Klima & Energie",
-   "city": "Köln",
-   "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "city": "Salzhausen",
+   "state": "Niedersachsen",
+   "lat": 53.228,
+   "lng": 10.143,
+   "locationPrecision": "address",
    "website": "https://www.wegatech.de",
    "pitch": "Wegatech Greenergy GmbH plant und installiert nachhaltige Energietechnik wie Photovoltaikanlagen, Stromspeicher, E-Ladesäulen und Wärmepumpen für Privathaushalte und Unternehmen. ",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Lüneburg",
+    "number": "HRB 209233"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -33805,19 +34582,22 @@
   {
    "id": "wellenpuls.de",
    "name": "Wellenpuls GmbH",
-   "legalName": null,
+   "legalName": "Wellenpuls GmbH",
    "sector": "Gesundheit & Bio",
    "city": "Solingen",
    "state": "Nordrhein-Westfalen",
    "lat": 51.172,
    "lng": 7.085,
-   "locationPrecision": "city",
+   "locationPrecision": "plz",
    "website": "https://wellenpuls.de/",
    "pitch": "Wellenpuls hat ein zum Patent angemeldetes und in einer wissenschaftlichen Studie getestetes neuromuskuläres Elektrostimulationsgerät entwickelt, mit dem wir Menschen mit unspezifischen Rückenschmerzen & Unternehmen mit hohen Arbeitsausfallkosten aufgrund von Rückenschmerzen helfen, Schmerzen und Kosten zu reduzieren.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
+   "register": {
+    "court": "Amtsgericht Wuppertal",
+    "number": "HRB 34827"
+   },
+   "verified": true,
    "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
@@ -34228,20 +35008,23 @@
   {
    "id": "woogency.de",
    "name": "WooCommerce Agentur",
-   "legalName": null,
+   "legalName": "woogency GmbH",
    "sector": "Konsum & Food",
    "city": "Köln",
    "state": "Nordrhein-Westfalen",
-   "lat": 50.938,
-   "lng": 6.96,
-   "locationPrecision": "city",
+   "lat": 50.949,
+   "lng": 6.945,
+   "locationPrecision": "address",
    "website": "https://woogency.de",
    "pitch": "The WooCommerce agency creates online shop concepts with target group-oriented design.",
    "foundedYear": null,
    "incorporatedAt": null,
-   "register": null,
-   "verified": false,
-   "status": "aktiv",
+   "register": {
+    "court": "Amtsgericht Köln",
+    "number": "HRB 129685"
+   },
+   "verified": true,
+   "status": "Umwandlung",
    "firstSeen": "2026-11-28",
    "sources": [
     {
