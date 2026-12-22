@@ -1,0 +1,16 @@
+[Unit]
+Description=Startup-Karte: Claude agents (scouts and checkup), after the GitHub run
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=startupkarte
+Group=startupkarte
+# API keys and settings, readable only by root and this service (see env.example)
+EnvironmentFile=/etc/startup-karte.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/bin/bash /opt/startup-karte/repo/deploy/azure/run.sh
+# Usually 5-15 minutes, up to about an hour per morning while the scouts build up Germany.
+TimeoutStartSec=3h
+Nice=10

@@ -1,0 +1,2 @@
+# Only needed for the Claude scouts (pipeline/scout.py); the rest of the pipeline uses the standard library.
+anthropic>=2.22,<3

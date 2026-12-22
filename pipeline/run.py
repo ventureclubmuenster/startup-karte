@@ -6,13 +6,17 @@
 
 Steps: discover → enrich → status → build
   discover  portfolio pages (VCM, STARTPLATZ, seeds.csv), new register entries (OpenRegister),
-            names from the Startup-Radar newsletter (looked up in the register)
+            names from the Startup-Radar newsletter (looked up in the register),
+            finds of the Claude scouts (pipeline/scout/found.json, written by the Azure server)
   enrich    website alive, Impressum (legal name, register, address), geocoding, sector
   status    register announcements (Löschung / Umwandlung)
   build     data/startups.json
 
-Standard library only. OpenRegister needs OPENREGISTER_API_KEY (see openregister.py); without it
-the run still works with the portfolio sources.
+The Claude agents (scouts, checkup) do not run here but in pipeline/agents.py on the Azure server. This
+run only reads what they wrote: scout finds and confident corrections (overrides_auto.csv).
+
+Standard library only. OpenRegister needs OPENREGISTER_API_KEY (see openregister.py); without it the
+run still works with the other sources. No Claude API key is needed here.
 """
 import argparse
 import concurrent.futures as cf
@@ -24,7 +28,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+import checkup  # noqa: E402
 import openregister  # noqa: E402
+import scout  # noqa: E402
 from enrich import check_website, classify, domain, geocode, resolve_by_domain  # noqa: E402
 from http_util import get_json  # noqa: E402
 from sources import SOURCES, news_signals, startupradar_names, submissions  # noqa: E402
@@ -58,12 +64,14 @@ def save_json(path, data):
 
 
 def load_overrides():
-    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | city | name)."""
+    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | city | name).
+    overrides_auto.csv (written by the daily checkup) is read first, so manual lines always win."""
     out = {}
-    if os.path.exists(OVERRIDES):
-        with open(OVERRIDES, encoding="utf-8") as f:
-            for row in csv.DictReader(r for r in f if not r.startswith("#")):
-                out.setdefault(row["domain"].strip().lower(), {})[row["field"].strip()] = row["value"].strip()
+    for path in (checkup.AUTO, OVERRIDES):
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                for row in csv.DictReader(r for r in f if not r.startswith("#")):
+                    out.setdefault(row["domain"].strip().lower(), {})[row["field"].strip()] = row["value"].strip()
     return out
 
 
@@ -147,6 +155,15 @@ def discover(state, limit=0):
     found += list(registry.values())
     log(f"  register (OpenRegister, cumulative): {len(registry)} companies")
     state["_deals"] = deals
+
+    # Finds of the Claude scouts (written by the Azure server, see agents.py)
+    try:
+        scouted = scout.candidates(scout.load(scout.FOUND, []))
+    except Exception as e:
+        log(f"  ! scouts failed: {e}")
+        scouted = []
+    log(f"  Claude scouts (cumulative): {len(scouted)} candidates")
+    found += scouted
 
     # merge: same website domain, else same register entry, else same name
     merged = {}
@@ -255,13 +272,21 @@ def build(cands, events, overrides, state, region=None):
         # on the map: website alive (portfolio sources) or confirmed register entry (OpenRegister)
         if o.get("exclude") or not geo or not (web.get("alive") or reg or c.get("geoHint")):
             continue
+        # Finds that only the Claude scouts report need a German postcode in the Impressum; otherwise a member decides.
+        if all(s["name"] == "Claude-Scout" for s in c["sources"]) and not reg:
+            lo, hi = c.get("scoutPlz") or ("", "")      # any German postcode
+            plz = web.get("plz") or ""
+            c["review"] = not (lo and lo <= plz <= hi)
         # unsure register finds wait for a member's "ja" in review.csv
         decision = (review.get(c["id"], {}).get("decision") or "").strip().lower()
         if c.get("review"):
             if c["id"] not in review:
-                review[c["id"]] = {"decision": "", "id": c["id"], "name": c["name"], "city": reg.get("city", ""),
+                review[c["id"]] = {"decision": "", "id": c["id"], "name": c["name"],
+                                   "city": reg.get("city", "") or web.get("city") or c.get("city", ""),
                                    "score": reg.get("score", ""), "incorporatedAt": reg.get("incorporatedAt", ""),
-                                   "purpose": reg.get("purpose", "")}
+                                   "purpose": reg.get("purpose", "") or
+                                   (f"Claude-Scout: {c.get('pitch') or ''} ({c['sources'][0].get('url', '')})"
+                                    if c["sources"][0]["name"] == "Claude-Scout" else "")}
             if decision != "ja":
                 continue
         if decision == "nein":
@@ -308,14 +333,15 @@ def build(cands, events, overrides, state, region=None):
     save_review(review)
     open_cases = sum(1 for r in review.values() if not r.get("decision"))
     if open_cases:
-        log(f"    {open_cases} unsure register finds wait in pipeline/review.csv (decision: ja / nein)")
+        log(f"    {open_cases} unsure finds (register, Claude scouts) wait in pipeline/review.csv (decision: ja / nein)")
     return out
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="only the first N portfolio candidates (testing)")
-    ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--workers", type=int, default=int(os.environ.get("PIPELINE_WORKERS", "6")),
+                    help="websites checked in parallel (each host still gets at most 1 request per second)")
     ap.add_argument("--region", choices=sorted(REGIONS), help="only keep one federal state")
     args = ap.parse_args()
     region = REGIONS.get(args.region)
@@ -337,6 +363,7 @@ def main():
 
     log("4/4 build")
     startups = build(cands, events, load_overrides(), state, region)
+
     data = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "mock": False,
