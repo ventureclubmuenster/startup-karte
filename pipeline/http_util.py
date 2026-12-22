@@ -54,16 +54,33 @@ def _wait(host, min_interval):
         time.sleep(min_interval - (now - last))
 
 
+def transient(status):
+    """Errors that say nothing about the page: network trouble, rate limits, server hiccups."""
+    return status == 0 or status == 429 or status >= 500
+
+
+def _read_cache(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
 def get(url, *, min_interval=1.0, max_age_days=7, respect_robots=True, accept="text/html,*/*"):
     """Fetch url and return (final_url, status, text). Cached on disk for max_age_days.
 
-    Returns status 0 for network errors and -1 when robots.txt disallows the URL."""
+    Returns status 0 for network errors and -1 when robots.txt disallows the URL.
+    A passing error (timeout, 429, 5xx) is never cached: the next run tries again, and until then the last
+    good copy is used, even if it is older than max_age_days. Otherwise one bad night would remove
+    startups from the map for weeks."""
     key = hashlib.sha1(url.encode()).hexdigest()
     path = os.path.join(CACHE_DIR, key[:2], key + ".json")
-    if os.path.exists(path) and time.time() - os.path.getmtime(path) < max_age_days * 86400:
-        with open(path, encoding="utf-8") as f:
-            c = json.load(f)
-        return c["final_url"], c["status"], c["text"]
+    cached = _read_cache(path) if os.path.exists(path) else None
+    if cached and transient(cached["status"]):
+        cached = None                                   # error stored by an older version: ask again
+    if cached and time.time() - os.path.getmtime(path) < max_age_days * 86400:
+        return cached["final_url"], cached["status"], cached["text"]
 
     if respect_robots and not allowed(url):
         return url, -1, ""
@@ -85,6 +102,10 @@ def get(url, *, min_interval=1.0, max_age_days=7, respect_robots=True, accept="t
     except Exception:
         final_url, status, text = url, 0, ""
 
+    if transient(status):
+        if cached:
+            return cached["final_url"], cached["status"], cached["text"]   # last good copy
+        return final_url, status, text                                      # nothing to fall back on, not stored
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump({"url": url, "final_url": final_url, "status": status, "text": text}, f)

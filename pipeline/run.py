@@ -337,6 +337,39 @@ def build(cands, events, overrides, state, region=None):
     return out
 
 
+KEEP_DAYS = int(os.environ.get("KEEP_DAYS", "7"))
+
+
+def keep_known(startups, previous, overrides, state):
+    """A startup that was on the map stays for KEEP_DAYS days when it cannot be confirmed (website or
+    Impressum briefly unreachable, a source page missing a day). A register number that was once known
+    is kept as well. Removals by overrides.csv apply at once."""
+    seen = state.setdefault("_seen", {})
+    now = {s["id"]: s for s in startups}
+    names = {norm_name(s["name"]) for s in startups}        # same startup under a new website: no double entry
+    for s in startups:
+        seen[s["id"]] = TODAY
+        old = previous.get(s["id"])
+        if old and old.get("register") and not s.get("register"):
+            s["register"], s["verified"] = old["register"], True
+            s["legalName"] = s.get("legalName") or old.get("legalName")
+    kept = 0
+    for sid, old in previous.items():
+        if sid in now or norm_name(old.get("name")) in names:
+            continue
+        o = overrides.get(sid, {}) or overrides.get(norm_name(old.get("name")), {})
+        last = seen.setdefault(sid, TODAY)          # first time missing: counts from today
+        if o.get("exclude") or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days > KEEP_DAYS:
+            seen.pop(sid, None)
+            continue
+        startups.append(old)
+        kept += 1
+    if kept:
+        log(f"    {kept} startups kept although not confirmed today (gone after {KEEP_DAYS} days without confirmation)")
+    startups.sort(key=lambda s: s["name"].lower())
+    return startups
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="only the first N portfolio candidates (testing)")
@@ -362,7 +395,10 @@ def main():
     log(f"    {len(events)} Löschungen/Umwandlungen in the last months")
 
     log("4/4 build")
-    startups = build(cands, events, load_overrides(), state, region)
+    overrides = load_overrides()
+    startups = build(cands, events, overrides, state, region)
+    previous = {s["id"]: s for s in load_json(OUT_JSON, {}).get("startups", [])} if not (args.limit or region) else {}
+    startups = keep_known(startups, previous, overrides, state)
 
     data = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
