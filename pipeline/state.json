@@ -867,6 +867,12 @@
    "via": "Startup-Radar",
    "website": ""
   },
+  "gratify": {
+   "name": "Gratify",
+   "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": ""
+  },
   "grounda": {
    "name": "Ground A",
    "url": "https://www.deutsche-startups.de/2026/10/06/5-neue-startups-ground-a-sci2sci-anora-foldcast-voicebooker/",
@@ -1328,6 +1334,12 @@
    "url": "https://startupradar.substack.com/p/startup-radar-349",
    "via": "Startup-Radar",
    "website": ""
+  },
+  "ollsoft": {
+   "name": "Ollsoft",
+   "url": "https://www.deutsche-startups.de/2026/12/22/5-neue-startups-ollsoft-sobbatical-worklayer-reguly-arflo/",
+   "via": "deutsche-startups.de #Brandneu",
+   "website": "https://ollsoft.ai/de"
   },
   "onescreen": {
    "name": "onescreen",
@@ -2764,6 +2776,7 @@
  "oculavis.de": "2026-11-28",
  "odacova.de": "2026-11-28",
  "ofrieda.de": "2026-11-28",
+ "ollsoft.ai": "2026-12-22",
  "omeicos.com": "2026-12-04",
  "ondeso.com": "2026-12-04",
  "onepark.co": "2026-11-28",
