@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:08:42+00:00",
+ "generatedAt": "2026-12-24T11:09:23+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -4375,6 +4375,32 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/box-id-systems-2/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "boyoca.de",
+   "name": "BOYOCA",
+   "legalName": null,
+   "sector": "Konsum & Food",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.938,
+   "lng": 6.96,
+   "locationPrecision": "city",
+   "website": "https://newsportal.koeln/casino/ohne-oasis/",
+   "pitch": "Wir schaffen die zentrale Buchungsplattform für Camper und Campingplätze\r\n\r\n ",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-24",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3001028-boyoca"
     }
    ],
    "funding": []
