@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:09:23+00:00",
+ "generatedAt": "2026-12-25T11:19:38+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -29654,6 +29654,32 @@
    "funding": []
   },
   {
+   "id": "solistra.de",
+   "name": "Solistra GmbH",
+   "legalName": null,
+   "sector": "Fintech & Insurtech",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.938,
+   "lng": 6.96,
+   "locationPrecision": "city",
+   "website": "https://www.solistra.de",
+   "pitch": "Solistra bietet maßgeschneiderte, nachhaltige Energielösungen wie Photovoltaik-Systeme, Wärmepumpen und Ladesäulen, um sowohl Privat- als auch Geschäftskunden bei der Reduktion ihrer Energiekosten und der Optimierung ihrer Energieeffizienz zu unterstützen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-25",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3002131-solistra-gmbh"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "getsolyd.com",
    "name": "solyd",
    "legalName": "solyd GmbH",
@@ -31030,9 +31056,9 @@
    "sector": "Sonstige",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
-   "lat": 51.971,
-   "lng": 7.639,
-   "locationPrecision": "address",
+   "lat": 51.963,
+   "lng": 7.625,
+   "locationPrecision": "city",
    "website": "https://synlegis.de",
    "pitch": "Monitoring von Gesetzesänderungen für Unternehmen.",
    "foundedYear": null,
