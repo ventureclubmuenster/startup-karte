@@ -1,5 +1,5 @@
 # Manual corrections, applied on every run. domain = website without www.
-# field: exclude (value 1) | sector | city | name
+# field: exclude (1 = not on the map, 0 = always keep) | sector | city | name | foundedYear
 domain,field,value
 mayventures.vc,exclude,1
 eeden.world,city,Münster

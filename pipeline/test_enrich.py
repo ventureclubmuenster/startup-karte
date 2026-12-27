@@ -63,5 +63,12 @@ class BestLegalName(unittest.TestCase):
         self.assertEqual(best_legal_name("Ivory Verwaltung GmbH\nIvory GmbH & Co. KG", "https://ivory.de"), "Ivory GmbH & Co. KG")
 
 
+class HalfName(unittest.TestCase):
+    def test_tail_of_a_name_is_no_name(self):
+        from enrich import clean_legal
+        self.assertIsNone(clean_legal("Technologies GmbH"))
+        self.assertEqual(clean_legal("Beep Technologies GmbH"), "Beep Technologies GmbH")
+
+
 if __name__ == "__main__":
     unittest.main()

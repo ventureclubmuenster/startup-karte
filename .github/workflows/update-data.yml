@@ -1,13 +1,11 @@
-# Refreshes data/startups.json every morning and commits it when something changed.
-# This is the map itself, without AI. The Claude agents run afterwards on the Azure server (deploy/azure/):
-# they only write their own files (pipeline/scout/, overrides_auto.csv, checkup.csv, agents_state.json),
-# which this run reads the next morning. The two never write the same file.
+# Refreshes data/startups.json every morning and commits it when something changed. No AI, no paid service.
+# Claude scouts and the Gemini checkup are started by hand on a member's computer (see pipeline/README.md);
+# this run reads what they wrote: scouted.csv, overrides_auto.csv, checkup.csv.
 name: Startup-Daten aktualisieren
 
 on:
   schedule:
-    - cron: "0 4 * * *"    # 04:00 UTC = 5:00 in winter, 6:00 in summer (German time), before the server at 7:00.
-                            # GitHub sometimes starts scheduled runs hours late; that is fine, see above.
+    - cron: "0 4 * * *"    # 04:00 UTC; GitHub usually starts scheduled runs some hours late
   workflow_dispatch:        # manual run from the Actions tab
 
 permissions:
@@ -16,7 +14,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330   # the first run after a big scouting round fetches thousands of new websites
     steps:
       - uses: actions/checkout@v4
 
@@ -50,6 +48,8 @@ jobs:
           git config user.name "startup-karte-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/startups.json data/startups.js pipeline/state.json pipeline/registry.json pipeline/review.csv
+          # only there once somebody has run the checkup
+          for f in overrides_auto.csv checkup.csv checkup_state.json; do [ ! -f pipeline/$f ] || git add pipeline/$f; done
           git diff --cached --quiet || git commit -m "Startup-Daten aktualisiert"
-          # the server may have pushed its agent results meanwhile (other files): rebase onto them
+          # somebody may have pushed meanwhile: rebase onto it
           git push || { git pull --rebase && git push; }

@@ -262,6 +262,7 @@
   map.on('zoomend', syncLevel);
 
   // ---- Filtering ----
+  const collator = new Intl.Collator('de');
   function filtered() {
     const q = state.query.trim().toLowerCase();
     return state.all
@@ -269,7 +270,7 @@
         (!state.sector || s.sector === state.sector) &&
         (state.view === 'all' || (state.view === 'verified' ? s.verified : state.view === 'funded' ? (s.funding || []).length : isNew(s))) &&
         (!q || s.name.toLowerCase().includes(q) || s.city.toLowerCase().includes(q) || (s.pitch || '').toLowerCase().includes(q)))
-      .sort((a, b) => isNew(b) - isNew(a) || a.name.localeCompare(b.name, 'de'));
+      .sort((a, b) => isNew(b) - isNew(a) || collator.compare(a.name, b.name));
   }
 
   // Rolls a number up from its current value (DESIGN.md stat-counter: 1600 ms, out-expo; shorter for filter changes).
@@ -299,19 +300,36 @@
     const ul = $('sm-items');
     if (!list.length) {
       ul.innerHTML = '<li class="sm-empty">Keine Treffer.</li>';
+      shown = [];
       return;
     }
-    ul.innerHTML = list.map((s, i) => `
+    ul.innerHTML = '';
+    shown = list;
+    showMore();
+    ul.scrollTop = 0;
+  }
+
+  // The list grows while scrolling: thousands of rows at once would make every filter click slow.
+  const PAGE = 120;
+  let shown = [];
+  function showMore(upTo = 0) {
+    const ul = $('sm-items'), from = ul.childElementCount;
+    if (from >= shown.length) return;
+    ul.insertAdjacentHTML('beforeend', shown.slice(from, Math.max(from + PAGE, upTo)).map((s, k) => [s, from + k]).map(([s, i]) => `
       <li data-id="${s.id}" class="${s.id === state.activeId ? 'active' : ''}${i < 10 ? ' in' : ''}"${i < 10 ? ` style="animation-delay:${i * 60}ms"` : ''}>
         <span class="mono" aria-hidden="true">${esc(monogram(s.name))}</span>
         <span class="txt"><span class="name">${esc(s.name)}</span><span class="city">${esc(s.city)} · <span class="sec">${sectorIcon(s.sector, 13)}${esc(s.sector)}</span></span></span>
         ${isNew(s) ? '<span class="new-dot" title="Neu auf der Karte"></span>' : ''}
-      </li>`).join('');
-    ul.scrollTop = 0;
+      </li>`).join(''));
   }
+  $('sm-items').addEventListener('scroll', e => {
+    if (e.target.scrollTop + e.target.clientHeight > e.target.scrollHeight - 600) showMore();
+  }, { passive: true });
 
   function setActive(id, fly) {
     state.activeId = id;
+    const at = shown.findIndex(s => s.id === id);
+    if (at >= $('sm-items').childElementCount) showMore(at + 20);
     document.querySelectorAll('#sm-items li').forEach(li => li.classList.toggle('active', li.dataset.id === id));
     if (fly) {
       const m = markers.get(id);

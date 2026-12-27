@@ -1,118 +1,161 @@
-"""Daily two-stage checkup without the API. Run: python -m unittest discover -s pipeline"""
-import csv
+"""Gemini checkup without network and without a key. Run: python -m unittest discover -s pipeline"""
+import io
+import json
 import os
 import tempfile
 import unittest
-from types import SimpleNamespace as NS
+import urllib.error
+from unittest import mock
 
 import checkup
-from test_scout import FakeClient, usage
+
+PAGE = "Acme baut Sensoren. Acme wurde 2012 in Köln gegründet."
 
 
-def checks_response(checks):
-    return NS(stop_reason="tool_use", usage=usage(), stop_details=None, container=None,
-              content=[NS(type="tool_use", name="report_checks", id="t", input={"checks": checks})])
+def entry(sid="acme.de", source="STARTPLATZ", **kw):
+    return {"id": sid, "name": sid, "legalName": None, "sector": "Sonstige", "pitch": "", "website": "https://" + sid,
+            "foundedYear": None, "sources": [{"name": source, "url": ""}], **kw}
 
 
-def entry(id_, **kw):
-    return {"id": id_, "name": id_.split(".")[0], "website": f"https://{id_}", "city": "Münster",
-            "sector": "Software & SaaS", "pitch": "x", "legalName": None, "firstSeen": "2026-01-01", **kw}
+def answer(sid="acme.de", **kw):
+    return {"id": sid, "verdict": "startup", "confidence": "hoch", "sector": "Sonstige", "foundedYear": None,
+            "foundedQuote": None, "reason": "Grund", **kw}
 
 
-def check(id_, verdict="ok", confidence="hoch", **kw):
-    return {"id": id_, "verdict": verdict, "sector": None, "city": None, "name": None,
-            "confidence": confidence, "reason": "laut Impressum", "sourceUrl": f"https://{id_}/impressum", **kw}
+def reply(checks, status="completed"):
+    return io.BytesIO(json.dumps({"status": status, "steps": [
+        {"type": "thought"},
+        {"type": "model_output", "content": [{"type": "text", "text": json.dumps({"checks": checks})}]}]}).encode())
 
 
-class Checkup(unittest.TestCase):
+def refused(status, code):
+    return urllib.error.HTTPError("u", status, "", {}, io.BytesIO(json.dumps({"error": {"code": code, "message": "m"}}).encode()))
+
+
+class Files(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
-        self.old = checkup.AUTO, checkup.PROPOSALS, checkup.SECOND, checkup.page
-        checkup.page = lambda s: {"website": "Seitentext", "impressum": ""}
-        checkup.AUTO = os.path.join(self.dir.name, "overrides_auto.csv")
-        checkup.PROPOSALS = os.path.join(self.dir.name, "checkup.csv")
+        self.addCleanup(self.dir.cleanup)
+        for name in ("AUTO", "PROPOSALS", "STATE"):
+            p = mock.patch.object(checkup, name, os.path.join(self.dir.name, name))
+            p.start()
+            self.addCleanup(p.stop)
 
-    def tearDown(self):
-        checkup.AUTO, checkup.PROPOSALS, checkup.SECOND, checkup.page = self.old
-        self.dir.cleanup()
+    def run_with(self, startups, checks, key="k"):
+        self.logs = []
+        with mock.patch.object(checkup, "pages", lambda s: PAGE), \
+                mock.patch.object(checkup, "ask", side_effect=checks) as ask:
+            checkup.run(startups, key, log=self.logs.append, sleep=lambda s: None)
+        return ask
 
-    def rows(self, path):
-        with open(path, encoding="utf-8") as f:
-            return list(csv.DictReader(r for r in f if not r.startswith("#")))
 
-    def test_cheap_check_first_second_opinion_decides(self):
-        startups = [entry(f"{x}.de") for x in "abcde"]
-        client = FakeClient([
-            checks_response([                                                        # stage 1: Haiku
-                check("a.de", "korrektur", sector="KI & Daten"),                    # sector, confident -> automatic
-                check("b.de", "korrektur", city="Telgte"),                          # city -> second opinion
-                check("c.de", "inaktiv"),                                           # closing -> second opinion
-                check("d.de", "korrektur", sector="Raumfahrt"),                     # not a sector -> dropped
-                check("e.de", "inaktiv"),
-                check("x.de", "korrektur", sector="KI & Daten"),                    # not asked for -> dropped
-            ]),
-            checks_response([                                                        # stage 2: Opus
-                check("b.de", "korrektur", city="Telgte"),                          # confirmed -> automatic
-                check("c.de", "inaktiv"),                                           # confirmed -> a member decides
-                check("e.de", "ok"),                                                # first check was wrong -> nothing
-            ])])
-        state = {}
-        self.assertTrue(checkup.run(startups, state, log=lambda *a: None, client=client))
-        self.assertEqual([x["model"] for x in client.calls], [checkup.MODEL, checkup.SECOND_MODEL])
-        self.assertEqual([t["name"] for t in client.calls[0]["tools"]], ["report_checks"])       # no web search in stage 1
-        self.assertIn("web_search", [t["name"] for t in client.calls[1]["tools"]])
-        self.assertIn("Seitentext", client.calls[0]["messages"][0]["content"])
-        self.assertEqual({(r["domain"], r["field"], r["value"]) for r in self.rows(checkup.AUTO)},
-                         {("a.de", "sector", "KI & Daten"), ("b.de", "city", "Telgte")})
-        self.assertEqual([(r["id"], r["field"]) for r in self.rows(checkup.PROPOSALS)], [("c.de", "exclude")])
-        self.assertEqual(len(state["_checkup"]["checked"]), 5)
-        self.assertEqual(state["_checkup"]["queue"], {})
+class Judge(Files):
+    def test_sure_no_startup_leaves_only_filtered_sources(self):
+        no = answer(verdict="kein_startup")
+        self.assertEqual([r["field"] for r in checkup.judge(no, entry(), PAGE, set())[0]], ["exclude"])
+        for source in ("High-Tech Gründerfonds", "VCM Startup Contacts"):
+            auto, props = checkup.judge(no, entry(source=source), PAGE, set())
+            self.assertEqual((auto, len(props)), ([], 1))
+        both = entry()
+        both["sources"].append({"name": "Startup-Radar", "url": ""})
+        self.assertEqual(checkup.judge(no, both, PAGE, set())[0], [])
 
-    def test_queue_waits_for_the_next_day(self):
-        checkup.SECOND = 1
-        state = {}
-        checkup.run([entry("a.de"), entry("b.de")], state, log=lambda *a: None, client=FakeClient([
-            checks_response([check("a.de", "inaktiv"), check("b.de", "inaktiv")]), checks_response([check("a.de", "ok")])]))
-        self.assertEqual(list(state["_checkup"]["queue"]), ["b.de"])
+    def test_unsure_or_inactive_is_only_proposed(self):
+        for a in (answer(verdict="kein_startup", confidence="mittel"), answer(verdict="inaktiv")):
+            auto, props = checkup.judge(a, entry(), PAGE, set())
+            self.assertEqual((auto, props[0]["proposed"]), ([], "1"))
+        self.assertEqual(checkup.judge(answer(verdict="kein_startup", confidence="niedrig"), entry(), PAGE, set()), ([], []))
+
+    def test_year_needs_a_real_quote(self):
+        good = answer(foundedYear=2012, foundedQuote="Acme wurde 2012 in  Köln gegründet")
+        self.assertEqual(checkup.judge(good, entry(), PAGE, set())[0][0]["value"], "2012")
+        for bad in (answer(foundedYear=2012, foundedQuote="gegründet im Jahr 2012"),      # not on the page
+                    answer(foundedYear=2013, foundedQuote="Acme wurde 2012 in Köln gegründet"),
+                    answer(foundedYear=2012, foundedQuote=None),
+                    answer(foundedYear="2012", foundedQuote="Acme wurde 2012 in Köln gegründet")):
+            self.assertEqual(checkup.judge(bad, entry(), PAGE, set())[0], [])
+        self.assertEqual(checkup.judge(good, entry(foundedYear=2018), PAGE, set())[0], [])    # known year stays
+
+    def test_rejected_is_not_proposed_again(self):
+        self.assertEqual(checkup.judge(answer(verdict="inaktiv"), entry(), PAGE, {"acme.de|exclude|1"}), ([], []))
+
+
+class Run(Files):
+    def test_foreign_ids_and_garbage_are_ignored(self):
+        self.run_with([entry()], [[answer("other.de", verdict="kein_startup"), "x", {"id": None}]])
+        self.assertEqual(checkup._read(checkup.AUTO), [])
+        self.assertEqual(checkup.load_state()["checked"], {})
+
+    def test_quota_stops_and_next_run_continues(self):
+        many = [entry(f"s{i:02}.de") for i in range(15)]
+        self.run_with(many, [[answer(s["id"]) for s in many[:10]], checkup.Stop("quota")])
+        self.assertEqual(len(checkup.load_state()["checked"]), 10)
+        ask = self.run_with(many, [[answer(s["id"]) for s in many[10:]]])
+        self.assertEqual([e["id"] for e in ask.call_args[0][0]], [s["id"] for s in many[10:]])
+
+    def test_filtered_sources_come_first(self):
+        order = checkup.due([entry("a.de", "Startup-Radar"), entry("b.de"), entry("c.de", website=None)], {})
+        self.assertEqual([s["id"] for s in order], ["b.de", "a.de"])
 
     def test_decisions(self):
-        with open(checkup.PROPOSALS, "w", encoding="utf-8", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=checkup.PROPOSAL_HEADER)
-            w.writeheader()
-            w.writerow({"decision": "ja", "id": "b.de", "field": "city", "proposed": "Telgte"})
-            w.writerow({"decision": "nein", "id": "c.de", "field": "exclude", "proposed": "1"})
-            w.writerow({"decision": "", "id": "e.de", "field": "name", "proposed": "E"})
-        state = {}
-        self.assertEqual(checkup.apply_decisions(state, log=lambda *a: None), 1)
-        self.assertEqual([(r["domain"], r["value"]) for r in self.rows(checkup.AUTO)], [("b.de", "Telgte")])
-        self.assertEqual([r["id"] for r in self.rows(checkup.PROPOSALS)], ["e.de"])
-        # a rejected proposal is not made again
-        client = FakeClient([checks_response([check("c.de", "inaktiv")])] * 2)
-        checkup.run([entry("c.de")], state, log=lambda *a: None, client=client)
-        self.assertEqual([r["id"] for r in self.rows(checkup.PROPOSALS)], ["e.de"])
+        self.run_with([entry("a.de"), entry("b.de")], [[answer("a.de", verdict="inaktiv"), answer("b.de", verdict="inaktiv")]])
+        rows = checkup._read(checkup.PROPOSALS)
+        rows[0]["decision"], rows[1]["decision"] = "ja", "Nein"
+        checkup._write(checkup.PROPOSALS, checkup.PROPOSAL_HEADER, rows, checkup.PROPOSAL_COMMENT)
+        self.assertEqual(checkup.apply_decisions(checkup.load_state()), 1)
+        self.assertEqual([r["domain"] for r in checkup._read(checkup.AUTO)], ["a.de"])
+        self.assertEqual(checkup.load_state()["rejected"], ["b.de|exclude|1"])
+        self.assertEqual(checkup._read(checkup.PROPOSALS), [])
 
-    def test_order_new_then_unchecked_then_oldest(self):
-        startups = [entry("old.de"), entry("seen.de"), entry("never.de"), entry("new.de", firstSeen=checkup.TODAY),
-                    entry("nosite.de", website=None)]
-        checked = {"seen.de": "2026-01-02", "old.de": "2025-12-01"}
-        self.assertEqual([s["id"] for s in checkup.pick(startups, checked, 10)], ["new.de", "never.de", "old.de", "seen.de"])
+    def test_without_key_nothing_is_sent(self):
+        self.assertFalse(self.run_with([entry()], [], key="").called)
 
-    def test_grows_with_the_map(self):
-        self.assertEqual([checkup.per_run(n) for n in (100, 1200, 22000)], [40, 40, 734])
-        startups = [entry(f"s{i}.de") for i in range(1500)]
-        client = FakeClient([checks_response([])] * 5)
-        checkup.run(startups, {}, log=lambda *a: None, client=client)
-        self.assertEqual(len(client.calls), 5)                           # 1500 / 30 days = 50 a day = 5 agents
 
-    def test_skipped_without_credentials_keeps_decisions(self):
-        old = os.environ.pop("ANTHROPIC_API_KEY", None)
-        os.environ["ANTHROPIC_API_KEY"] = ""
-        try:
-            self.assertFalse(checkup.run([entry("a.de")], {}, log=lambda *a: None))
-        finally:
-            os.environ.pop("ANTHROPIC_API_KEY", None)
-            if old is not None:
-                os.environ["ANTHROPIC_API_KEY"] = old
+class Ask(unittest.TestCase):
+    def ask(self, *answers):
+        self.waits = []
+        with mock.patch("urllib.request.urlopen", side_effect=answers) as self.open:
+            return checkup.ask([{"id": "acme.de"}], "secret", self.waits.append)
+
+    def test_request_and_answer(self):
+        self.assertEqual(self.ask(reply([answer()]))[0]["id"], "acme.de")
+        req = self.open.call_args[0][0]
+        body = json.loads(req.data)
+        self.assertNotIn("secret", req.full_url + req.data.decode())
+        self.assertIs(body["store"], False)
+        self.assertNotIn("tools", body)             # no Google Search: its terms forbid this use
+
+    def test_busy_is_retried_quota_is_not(self):
+        self.assertTrue(self.ask(refused(429, "rate_limit_exceeded"), refused(503, ""), reply([answer()])))
+        self.assertEqual(len(self.waits), 2)
+        for error in (refused(429, "quota_exceeded"), refused(401, "authentication"), refused(400, "invalid_request")):
+            with self.assertRaises(checkup.Stop):
+                self.ask(error)
+            self.assertEqual(self.waits, [])
+
+    def test_incomplete_answer_is_not_used(self):
+        self.assertIsNone(self.ask(reply([answer()], status="incomplete")))
+
+
+class Text(unittest.TestCase):
+    def test_contact_data_is_removed(self):
+        out = checkup.redact("Mail info@acme.de oder info (at) acme.de, Tel. +49 251 1234567 oder 0251/123 45 67. Seit 2012, 48149 Münster")
+        self.assertNotRegex(out, r"acme\.de|1234567|45 67")
+        self.assertIn("Seit 2012, 48149 Münster", out)
+
+    def test_pdf_behind_the_about_link_is_skipped(self):
+        site = {"https://acme.de": '<html><a href="/ueber-uns.pdf">Über uns</a> Acme baut Sensoren</html>',
+                "https://acme.de/ueber-uns.pdf": "%PDF \ufffd\ufffd\x00<p "}
+        with mock.patch.object(checkup, "get", lambda url, **kw: (url, 200, site[url])):
+            self.assertEqual(checkup.pages(entry()), "Über uns Acme baut Sensoren")
+
+    def test_key_file(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(checkup, "HERE", d), mock.patch.dict(os.environ):
+            os.environ.pop("GEMINI_API_KEY", None)
+            self.assertEqual(checkup.api_key(), "")
+            with open(os.path.join(d, ".env"), "w", encoding="utf-8-sig") as f:
+                f.write('GEMINI_API_KEY="abc"\n')
+            self.assertEqual(checkup.api_key(), "abc")
 
 
 if __name__ == "__main__":

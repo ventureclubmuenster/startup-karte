@@ -185,7 +185,7 @@ def cordis_eic():
             "name": o["name"].title().replace(" Gmbh", " GmbH").replace(" Ag", " AG").replace(" Ug", " UG"),
             "website": o["organizationURL"] or None, "city": o["city"].title(),
             "geoHint": {"lat": float(lat), "lng": float(lng), "precision": "address", "city": o["city"].title(),
-                        "state": ""} if lat and lng else None,
+                        "plz": (re.findall(r"\b\d{5}\b", o.get("postCode") or "") or [""])[0], "state": ""} if lat and lng else None,
             "pitch": p["title"], "funding": [],
             "source": {"name": "EU-Förderung (EIC, CORDIS)", "url": f"https://cordis.europa.eu/project/id/{p['id']}"},
         })

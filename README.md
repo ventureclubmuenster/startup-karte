@@ -28,7 +28,7 @@ Or serve it: `python -m http.server 5173 --bind 127.0.0.1`, then open http://loc
 - `data/startups.js` – same data as a script, so the page works from disk
 - `pipeline/` – collects and verifies the data, see [pipeline/README.md](pipeline/README.md)
 - `.github/workflows/update-data.yml` – builds the map every morning on GitHub (no AI)
-- `deploy/azure/` – Claude agents on the VCM's Azure server at 07:00: find new startups and check existing ones, see [deploy/azure/README.md](deploy/azure/README.md)
+- `.claude/skills/scoute/` – say "scoute weiter" in Claude Code: agents carry on with the open cities and save every find
 
 ## Going live
 

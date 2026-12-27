@@ -7,16 +7,16 @@
 Steps: discover → enrich → status → build
   discover  portfolio pages (VCM, STARTPLATZ, seeds.csv), new register entries (OpenRegister),
             names from the Startup-Radar newsletter (looked up in the register),
-            finds of the Claude scouts (pipeline/scout/found.json, written by the Azure server)
+            finds of the local Claude scouts (scouted.csv, see scouted.py)
   enrich    website alive, Impressum (legal name, register, address), geocoding, sector
   status    register announcements (Löschung / Umwandlung)
   build     data/startups.json
 
-The Claude agents (scouts, checkup) do not run here but in pipeline/agents.py on the Azure server. This
-run only reads what they wrote: scout finds and confident corrections (overrides_auto.csv).
+No AI runs here. Claude scouts and the Gemini checkup are started by hand (scouted.py, checkup.py); this run
+only reads what they wrote: scouted.csv and the sure corrections in overrides_auto.csv.
 
 Standard library only. OpenRegister needs OPENREGISTER_API_KEY (see openregister.py); without it the
-run still works with the other sources. No Claude API key is needed here.
+run still works with the other sources.
 """
 import argparse
 import concurrent.futures as cf
@@ -30,8 +30,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import checkup  # noqa: E402
 import openregister  # noqa: E402
-import scout  # noqa: E402
-from enrich import check_website, classify, domain, geocode, resolve_by_domain  # noqa: E402
+import scouted  # noqa: E402
+from enrich import check_website, classify, domain, founding_year, geocode, name_place, resolve_by_domain  # noqa: E402
 from http_util import get_json  # noqa: E402
 from sources import SOURCES, news_signals, startupradar_names, submissions  # noqa: E402
 
@@ -44,6 +44,7 @@ OUT_JSON = os.path.join(ROOT, "data", "startups.json")
 OUT_JS = os.path.join(ROOT, "data", "startups.js")
 TODAY = dt.date.today().isoformat()
 REGIONS = {"nrw": "Nordrhein-Westfalen"}
+MIN_YEAR = 2016        # older companies are left out; an unknown year is no reason to leave one out
 
 
 def log(*a):
@@ -64,8 +65,8 @@ def save_json(path, data):
 
 
 def load_overrides():
-    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | city | name).
-    overrides_auto.csv (written by the daily checkup) is read first, so manual lines always win."""
+    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | city | name | foundedYear).
+    overrides_auto.csv (written by checkup.py) is read first, so manual lines always win."""
     out = {}
     for path in (checkup.AUTO, OVERRIDES):
         if os.path.exists(path):
@@ -156,14 +157,14 @@ def discover(state, limit=0):
     log(f"  register (OpenRegister, cumulative): {len(registry)} companies")
     state["_deals"] = deals
 
-    # Finds of the Claude scouts (written by the Azure server, see agents.py)
+    # Finds of the local Claude scouts
     try:
-        scouted = scout.candidates(scout.load(scout.FOUND, []))
+        finds = scouted.candidates()
     except Exception as e:
-        log(f"  ! scouts failed: {e}")
-        scouted = []
-    log(f"  Claude scouts (cumulative): {len(scouted)} candidates")
-    found += scouted
+        log(f"  ! scouted.csv failed: {e}")
+        finds = []
+    log(f"  Claude scouts (cumulative): {len(finds)} candidates")
+    found += finds
 
     # merge: same website domain, else same register entry, else same name
     merged = {}
@@ -207,7 +208,9 @@ def enrich(c):
     elif reg.get("plz") or reg.get("city"):
         c["geo"] = geocode(reg.get("street"), reg.get("plz"), reg.get("city"))
     if not c.get("geo") and c.get("geoHint"):
-        c["geo"] = c["geoHint"]                     # e.g. CORDIS ships coordinates
+        c["geo"] = c["geoHint"]                     # e.g. CORDIS ships coordinates, but writes "Munchen" and no state
+        if not c["geo"].get("state"):
+            c["geo"] = name_place(c["geo"])
     if not c.get("geo") and c.get("city"):
         c["geo"] = geocode(city=c["city"])
     c["sector"] = c.get("sectorHint") or classify(c["name"], c.get("industry"), c.get("pitch"), web.get("description"), reg.get("purpose"),
@@ -256,10 +259,60 @@ def save_review(rows):
             w.writerow({k: r.get(k, "") for k in w.fieldnames})
 
 
+def excluded(o):
+    return (o.get("exclude") or "0") != "0"         # "exclude,0" in overrides.csv brings an entry back
+
+
+def year_of(o, *known):
+    """Founding year: correction first, then the first known one."""
+    for y in (o.get("foundedYear"), *known):
+        if re.fullmatch(r"(18|19|20)\d\d", str(y or "")):
+            return int(y)
+    return None
+
+
+# "Software-Startup aus Hamburg", "Vom IFB-Programm gefördertes Startup": says nothing about the product
+EMPTY_PITCH = re.compile(r"(start-?ups?|spin-?offs?|ausgründung|jungunternehmen|gründerteam|gefördertes unternehmen)\b", re.I)
+
+
+def pitch_of(pitch, description):
+    """The pitch, but the website's own description if the pitch says nothing about the product."""
+    if pitch and description and len(pitch) < 90 and EMPTY_PITCH.search(pitch):
+        return description
+    return pitch or description
+
+
+def left_out(name, year, o):
+    """Reason why a startup is deliberately not on the map, or None. exclude,0 overrules the rules."""
+    if excluded(o):
+        return "excluded"
+    if o.get("exclude") == "0":
+        return None
+    if re.search(r"\(\s*exit\s*\)", name or "", re.I):
+        return "sold (Exit)"                        # High-Tech Gründerfonds marks sold companies like this
+    if year and year < MIN_YEAR:
+        return f"founded before {MIN_YEAR}"
+    return None
+
+
+def same_place(claimed, *actual):
+    """"Frankfurt" = "Frankfurt am Main"; an unknown city never matches."""
+    a = (claimed or "").strip().lower()
+    return bool(a) and any(b and (b.lower().startswith(a) or a.startswith(b.lower())) for b in actual)
+
+
+def same_name(legal, name, site):
+    """Is the company in the Impressum the startup itself? "ONELAKE" / onelake.ai = "oneLake GmbH"."""
+    plain = lambda t: re.sub(r"[^a-z0-9äöüß]", "", (t or "").lower())  # noqa: E731
+    firm = plain(re.sub(r"\b(gmbh|ug|ag|kg|se|gbr|ohg|e\.? ?k\.?|co\.?|haftungsbeschränkt|mbh|gesellschaft)\b", " ", legal or "", flags=re.I))
+    known = [plain(name), plain((site or "").split(".")[0])]
+    return len(firm) > 2 and any(len(k) > 2 and (firm.startswith(k) or k.startswith(firm)) for k in known)
+
+
 def build(cands, events, overrides, state, region=None):
     out = []
     review = load_review()
-    deals = {}
+    deals, reasons = {}, {}
     for d in state.get("_deals", []):
         deals.setdefault(norm_name(d["name"]), []).append(
             {"kind": "Finanzierungsrunde", "amountEUR": d["amountEUR"], "date": d["date"], "title": d["title"], "url": d["url"]})
@@ -270,13 +323,18 @@ def build(cands, events, overrides, state, region=None):
         if o.get("city") and o["city"].lower() != ((geo or {}).get("city") or "").lower():
             geo = geocode(city=o["city"]) or geo
         # on the map: website alive (portfolio sources) or confirmed register entry (OpenRegister)
-        if o.get("exclude") or not geo or not (web.get("alive") or reg or c.get("geoHint")):
+        if not geo or not (web.get("alive") or reg or c.get("geoHint")):
             continue
-        # Finds that only the Claude scouts report need a German postcode in the Impressum; otherwise a member decides.
-        if all(s["name"] == "Claude-Scout" for s in c["sources"]) and not reg:
-            lo, hi = c.get("scoutPlz") or ("", "")      # any German postcode
-            plz = web.get("plz") or ""
-            c["review"] = not (lo and lo <= plz <= hi)
+        year = year_of(o, c.get("foundedYear"), (reg.get("incorporatedAt") or "")[:4], founding_year(c.get("pitch")))
+        why = left_out(c["name"], year, o)
+        if why:
+            reasons[why] = reasons.get(why, 0) + 1
+            continue
+        # Finds that only the Claude scouts report: the Impressum needs a German address and must name the reported city
+        # or the startup itself (then its address counts, the scout only assumed the city). Otherwise a member decides.
+        if all(s["name"] == scouted.SOURCE for s in c["sources"]) and not reg:
+            c["review"] = not (web.get("plz") and (
+                same_place(c.get("city"), web.get("city"), geo.get("city")) or same_name(web.get("legalName"), c["name"], c["id"])))
         # unsure register finds wait for a member's "ja" in review.csv
         decision = (review.get(c["id"], {}).get("decision") or "").strip().lower()
         if c.get("review"):
@@ -286,7 +344,7 @@ def build(cands, events, overrides, state, region=None):
                                    "score": reg.get("score", ""), "incorporatedAt": reg.get("incorporatedAt", ""),
                                    "purpose": reg.get("purpose", "") or
                                    (f"Claude-Scout: {c.get('pitch') or ''} ({c['sources'][0].get('url', '')})"
-                                    if c["sources"][0]["name"] == "Claude-Scout" else "")}
+                                    if c["sources"][0]["name"] == scouted.SOURCE else "")}
             if decision != "ja":
                 continue
         if decision == "nein":
@@ -316,8 +374,8 @@ def build(cands, events, overrides, state, region=None):
             "lat": round(geo["lat"], 3), "lng": round(geo["lng"], 3),
             "locationPrecision": geo["precision"],
             "website": web.get("website") if web.get("alive") else None,
-            "pitch": c.get("pitch") or web.get("description") or (purpose[:220] + "…" if len(purpose) > 220 else purpose),
-            "foundedYear": c.get("foundedYear"),
+            "pitch": pitch_of(c.get("pitch"), web.get("description")) or (purpose[:220] + "…" if len(purpose) > 220 else purpose),
+            "foundedYear": year,
             "incorporatedAt": reg.get("incorporatedAt"),
             "register": register,
             "verified": bool(register),   # a commercial register entry is known
@@ -331,6 +389,8 @@ def build(cands, events, overrides, state, region=None):
         })
     out.sort(key=lambda s: s["name"].lower())
     save_review(review)
+    if reasons:
+        log("    left out on purpose: " + ", ".join(f"{n} {why}" for why, n in sorted(reasons.items())))
     open_cases = sum(1 for r in review.values() if not r.get("decision"))
     if open_cases:
         log(f"    {open_cases} unsure finds (register, Claude scouts) wait in pipeline/review.csv (decision: ja / nein)")
@@ -340,10 +400,36 @@ def build(cands, events, overrides, state, region=None):
 KEEP_DAYS = int(os.environ.get("KEEP_DAYS", "7"))
 
 
+def merge_same_company(startups):
+    """Two websites of one company (same legal name) are one entry: the one named like the company stays.
+    If none is named like it, the Impressum belongs to a host (incubator, insurer): nothing is merged."""
+    groups = {}
+    for s in startups:
+        if s.get("legalName"):
+            groups.setdefault(s["legalName"].lower(), []).append(s)
+    gone = set()
+    for legal, group in groups.items():
+        own = [s for s in group if same_name(legal, s["name"], s["id"])]
+        if len(group) < 2 or not own:
+            continue
+        main = max(own, key=lambda s: (len(s["sources"]), -len(s["name"])))
+        for s in group:
+            if s is main:
+                continue
+            main["sources"] += [x for x in s["sources"] if x not in main["sources"]]
+            main["funding"] += [f for f in s["funding"] if f not in main["funding"]]
+            main["foundedYear"] = main["foundedYear"] or s["foundedYear"]
+            main["firstSeen"] = min(main["firstSeen"], s["firstSeen"])
+            gone.add(s["id"])
+    if gone:
+        log(f"    {len(gone)} second websites merged into their company")
+    return [s for s in startups if s["id"] not in gone]
+
+
 def keep_known(startups, previous, overrides, state):
     """A startup that was on the map stays for KEEP_DAYS days when it cannot be confirmed (website or
     Impressum briefly unreachable, a source page missing a day). A register number that was once known
-    is kept as well. Removals by overrides.csv apply at once."""
+    is kept as well. Deliberate removals (left_out) apply at once."""
     seen = state.setdefault("_seen", {})
     now = {s["id"]: s for s in startups}
     names = {norm_name(s["name"]) for s in startups}        # same startup under a new website: no double entry
@@ -359,7 +445,8 @@ def keep_known(startups, previous, overrides, state):
             continue
         o = overrides.get(sid, {}) or overrides.get(norm_name(old.get("name")), {})
         last = seen.setdefault(sid, TODAY)          # first time missing: counts from today
-        if o.get("exclude") or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days > KEEP_DAYS:
+        year = year_of(o, old.get("foundedYear"), (old.get("incorporatedAt") or "")[:4], founding_year(old.get("pitch")))
+        if left_out(old.get("name"), year, o) or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days > KEEP_DAYS:
             seen.pop(sid, None)
             continue
         startups.append(old)
@@ -395,10 +482,11 @@ def main():
     log(f"    {len(events)} Löschungen/Umwandlungen in the last months")
 
     log("4/4 build")
+    checkup.apply_decisions(checkup.load_state())       # "ja"/"nein" written into checkup.csv
     overrides = load_overrides()
     startups = build(cands, events, overrides, state, region)
     previous = {s["id"]: s for s in load_json(OUT_JSON, {}).get("startups", [])} if not (args.limit or region) else {}
-    startups = keep_known(startups, previous, overrides, state)
+    startups = merge_same_company(keep_known(startups, previous, overrides, state))
 
     data = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

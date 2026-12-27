@@ -1,4 +1,5 @@
 """Verification and enrichment: website alive, Impressum (legal name, register, address), geocoding, sector."""
+import datetime
 import html
 import re
 import urllib.parse
@@ -19,6 +20,27 @@ def page_text(markup):
 def meta_description(markup):
     m = re.search(r'<meta[^>]+(?:name|property)="(?:og:)?description"[^>]+content="([^"]*)"', markup, re.I)
     return html.unescape(m.group(1)).strip() if m else ""
+
+
+# ---------- founding year ----------
+
+_Y = r"(?P<y>(?:19|20)\d\d)"
+FOUNDED = [re.compile(p, re.I) for p in (
+    r"\b(?:gegründet|gründung|gründungsjahr|founded|established|incorporated)(?:\s+(?:im|in|jahre?|the|year|of|wurde|anfang|mitte|ende|"
+    r"januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|"
+    r"january|february|march|may|june|july|october|december)|\s*:)*\s+" + _Y + r"\b",
+    r"\b(?:im jahre?|in|anfang|mitte|ende|seit|wurden?)\s+" + _Y + r"\s+(?:in\s+[A-ZÄÖÜ][\wäöüß.\-]+\s+)?(?:gegründet|founded)",
+    r"\b(?:ein|eine|das|die|der)\s+(?:im jahre?\s+)?" + _Y + r"\s+(?:in\s+[A-ZÄÖÜ][\wäöüß.\-]+\s+)?gegründet",
+)]
+
+
+def founding_year(*texts):
+    """The year a company says it was founded in, or None. Only when the texts name exactly one such year:
+    pages about investors, partners or several companies name more than one."""
+    this_year = datetime.date.today().year
+    years = {int(m["y"]) for t in texts if t for rx in FOUNDED for m in rx.finditer(t)}
+    years = {y for y in years if 1850 <= y <= this_year}
+    return years.pop() if len(years) == 1 else None
 
 
 # ---------- Impressum ----------
@@ -99,6 +121,11 @@ def _is_lead(lead):
     return words[-1].strip(".,") in LEAD_WORDS or len(plain) >= 2   # two ordinary lowercase words: a sentence
 
 
+# Only the tail of a name was caught: "Beep! Technologies GmbH" -> "Technologies GmbH"
+RE_HALF_NAME = re.compile(r"(?:technologies|technology|software|solutions|systems|group|labs|ai|digital|services|holding)\s+"
+                          r"(?:gmbh|ug|ag|se|kg)\b", re.I)
+
+
 def clean_legal(name, before="", text=""):
     """Company name without the text in front of it, or None if no name is left.
     before: the characters right before the match; text: the whole page. Both only help to decide."""
@@ -130,7 +157,7 @@ def clean_legal(name, before="", text=""):
         alone = re.search(r"(?<!\d\d\d\d )(?<!\w)" + re.escape(rest), re.sub(r"\s+", " ", text))
         if years.group(1) or own_copyright or RE_COPYRIGHT.search(before) or alone:
             cut(rest)
-    return None if RE_NO_NAME.search(name) else name
+    return None if RE_NO_NAME.search(name) or RE_HALF_NAME.match(name) else name
 
 
 def _compact(s):
@@ -235,17 +262,38 @@ def geocode(street=None, plz=None, city=None):
                        max_age_days=365, respect_robots=False)
         if res:
             a = res[0].get("address", {})
+            place = a.get("city") or a.get("town") or a.get("village") or a.get("municipality") or city
             return {
-                "lat": float(res[0]["lat"]), "lng": float(res[0]["lon"]), "precision": precision,
-                "city": a.get("city") or a.get("town") or a.get("village") or a.get("municipality") or city,
-                "state": a.get("state", ""),
+                "lat": float(res[0]["lat"]), "lng": float(res[0]["lon"]), "precision": precision, "city": place,
+                "state": a.get("state") or (place if place in ("Berlin", "Hamburg") else ""),    # city states
             }
     return None
+
+
+def _near(a, b):
+    return abs(a["lat"] - b["lat"]) < 0.3 and abs(a["lng"] - b["lng"]) < 0.5       # ~35 km
+
+
+def name_place(hint):
+    """City, state and pin for a source that ships coordinates (CORDIS). Its city names lack umlauts and some of its
+    coordinates are simply wrong, so the postcode decides: 15236 "Frankfurt" is Frankfurt (Oder). City name and
+    coordinates only count when they are near the postcode."""
+    place = geocode(plz=hint.get("plz"), city=hint.get("city"))
+    by_plz = geocode(plz=hint["plz"]) if hint.get("plz") else None
+    if by_plz and not (place and _near(place, by_plz)):
+        place = by_plz
+    if not place:
+        return hint
+    if _near(place, hint):
+        place = {**place, "lat": hint["lat"], "lng": hint["lng"], "precision": hint["precision"]}
+    return {**place, "city": place["city"] or hint.get("city")}
 
 
 # ---------- sector ----------
 # Map sectors (must match the icons in app.js). A specific source category wins (STARTPLATZ "branche");
 # otherwise the first matching keyword rule. Word boundaries matter: "bank" must not hit "Datenbank".
+SECTORS = ["KI & Daten", "Software & SaaS", "Fintech & Insurtech", "Gesundheit & Bio", "Klima & Energie",
+           "Mobilität & Logistik", "Industrie & Hardware", "Konsum & Food", "Bildung & HR", "Immobilien & Bau", "Sonstige"]
 BRANCHE = {
     "Fintech, Legal & Versicherung": "Fintech & Insurtech",
     "Health & Life Science": "Gesundheit & Bio",
