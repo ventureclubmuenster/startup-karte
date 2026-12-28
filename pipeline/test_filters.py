@@ -166,6 +166,19 @@ class Merge(unittest.TestCase):
         self.assertEqual(len(out), 2)
 
 
+class ScoutLines(unittest.TestCase):
+    def row(self, website, pitch="Software für Labore."):
+        return {"name": "Acme", "website": website, "source": "", "city": "Berlin", "pitch": pitch}
+
+    def test_only_real_websites(self):
+        self.assertTrue(scouted.usable(self.row("https://acme.de")))
+        self.assertFalse(scouted.usable(self.row("https://apps.apple.com/us/app/acme/id1")))
+        self.assertFalse(scouted.usable(self.row("https://www.deutsche-startups.de/tag/acme/")))
+
+    def test_trial_lines_do_not_count(self):
+        self.assertFalse(scouted.usable(self.row("https://acme.de", "dummy")))
+
+
 class Pitch(unittest.TestCase):
     def test_empty_pitch_gives_way_to_the_website(self):
         self.assertEqual(run.pitch_of("Software-Startup aus Hamburg.", "Wir planen Touren."), "Wir planen Touren.")

@@ -7,7 +7,7 @@
     python pipeline/scouted.py done <task>        # task finished
     python pipeline/scouted.py collect            # everything found so far -> scouted.csv (also done by "done")
 
-The queue covers all German cities with more than 100,000 people. Every find is on disk right away
+The queue covers all German cities with more than 100,000 people and the regions around and between them. Every find is on disk right away
 (pipeline/.scout/), so a scout that stops at the usage limit loses nothing: its task is free again after
 CLAIM_HOURS and the next scout continues it. scouted.csv is the list the map run reads. That run checks every find:
 website alive, and the Impressum must name the reported city. Everything else waits in review.csv.
@@ -15,6 +15,7 @@ website alive, and the Impressum must name the reported city. Everything else wa
 import csv
 import datetime as dt
 import html
+import json
 import os
 import re
 import sys
@@ -27,6 +28,7 @@ from http_util import get  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FOUND = os.path.join(HERE, "scouted.csv")
+MAP = os.path.join(HERE, "..", "data", "startups.json")
 INBOX = os.path.join(HERE, ".scout")
 HEADER = ["name", "website", "city", "foundedYear", "sector", "pitch", "source", "foundBy", "region", "date"]
 SOURCE = "Claude-Scout"
@@ -35,6 +37,9 @@ CLAIM_HOURS = 3
 BLOCKED = re.compile(r"(^|\.)(linkedin|xing|startbase|dealroom|crunchbase|pitchbook|tracxn|cbinsights|seedtable|vcbacked|"
                      r"getclera|f6s|startupblink|beststartup|growjo|zoominfo|northdata|google|facebook|instagram|twitter|x|"
                      r"tiktok|youtube)\.[a-z.]{2,6}$", re.I)
+STORE = re.compile(r"(^|\.)(apps\.apple|itunes\.apple|play\.google|linktr|deutsche-startups|munich-startup|"
+                   r"siliconcanals|ibbventures|ihk)\.[a-z]{2,3}$", re.I)     # a store, news or investor page is no own website
+JUNK = {"x", "dummy", "test", "skip", "placeholder"}        # pitch of lines that a scout only saved to try something
 
 # ---------- queue ----------
 # Startup centres: open web split by sector. Then cities with a lively scene: three ways. The rest: one scout each.
@@ -66,6 +71,7 @@ MORE = {"funds": "portfolio pages of venture funds, angel networks, company buil
                     "startup awards and demo days in <city>",
         "rounds": "reports on funding rounds of startups from <city>, year by year from 2019 to 2026, and lists such as "
                   "'startups to watch'"}
+SECTORS_DEEP = [x for pair in WEB_PARTS.values() for x in pair]
 COUNTRY = "Deutschland"     # nationwide lists: the scout names the city of every startup
 NATION = {"funds-a-k": "portfolio pages of German venture funds whose name starts with A to K",
           "funds-l-z": "portfolio pages of German venture funds whose name starts with L to Z",
@@ -77,6 +83,54 @@ NATION = {"funds-a-k": "portfolio pages of German venture funds whose name start
           "ai-software": "association, cluster and fair lists for AI, software, cybersecurity, legal tech",
           "finance-property": "association, cluster and fair lists for fintech, insurtech, proptech, construction",
           "food-education": "association, cluster and fair lists for food, consumer products, education, HR, sport, games"}
+
+# Third round: the biggest cities once more, one sector at a time, and everything outside the cities above.
+DEEP = {"Berlin": 1, "München": 1, "Hamburg": 2}        # sectors per task
+DEEP_WEB = ("the open web for this one sector: round-ups ('<sector> startups <city>'), sector associations and their member "
+            "lists, trade-fair exhibitor areas, specialised investors and accelerators, funding news 2019 to 2026, sub-topics "
+            "of the sector searched one by one")
+REGIONS = {
+    "Neckar-Alb": "Tübingen, Rottenburg, Balingen, Albstadt, Metzingen",
+    "Bodensee-Oberschwaben": "Konstanz, Friedrichshafen, Ravensburg, Weingarten, Singen, Biberach",
+    "Umland Stuttgart": "Esslingen, Ludwigsburg, Böblingen, Sindelfingen, Göppingen, Waiblingen, Filderstadt, Leonberg",
+    "Ostwürttemberg-Hohenlohe": "Aalen, Heidenheim, Schwäbisch Gmünd, Schwäbisch Hall, Künzelsau",
+    "Südbaden-Schwarzwald": "Offenburg, Lahr, Lörrach, Villingen-Schwenningen, Furtwangen, Tuttlingen, Emmendingen",
+    "Umland Karlsruhe-Mannheim": "Bruchsal, Ettlingen, Rastatt, Baden-Baden, Walldorf, Weinheim, Sinsheim, Wiesloch",
+    "Umland München Nord": "Garching, Unterföhring, Ismaning, Freising, Dachau, Erding, Oberschleißheim",
+    "Umland München Süd": "Planegg-Martinsried, Ottobrunn, Taufkirchen, Grünwald, Gilching, Starnberg, Gauting, Oberpfaffenhofen",
+    "Oberbayern": "Rosenheim, Traunstein, Landsberg am Lech, Weilheim, Bad Tölz, Pfaffenhofen",
+    "Niederbayern": "Landshut, Passau, Deggendorf, Straubing",
+    "Oberpfalz": "Amberg, Weiden, Cham, Neumarkt, Schwandorf",
+    "Oberfranken": "Bayreuth, Bamberg, Coburg, Hof, Kulmbach",
+    "Unter- und Mittelfranken": "Aschaffenburg, Schweinfurt, Ansbach, Herzogenaurach, Schwabach",
+    "Bayerisch Schwaben": "Kempten, Memmingen, Neu-Ulm, Kaufbeuren, Donauwörth, Friedberg",
+    "Mittelhessen": "Gießen, Marburg, Wetzlar, Friedberg, Limburg",
+    "Umland Frankfurt": "Eschborn, Bad Homburg, Rüsselsheim, Langen, Dreieich, Oberursel, Neu-Isenburg, Bensheim",
+    "Nord- und Osthessen": "Fulda, Bad Hersfeld, Witzenhausen, Eschwege, Baunatal",
+    "Pfalz-Rheinhessen": "Landau, Speyer, Worms, Bingen, Neustadt an der Weinstraße, Pirmasens, Zweibrücken",
+    "Mittelrhein-Westerwald": "Neuwied, Montabaur, Andernach, Remagen, Höhr-Grenzhausen, Bad Kreuznach, Birkenfeld",
+    "Saarland ohne Saarbrücken": "Homburg, St. Ingbert, Neunkirchen, Saarlouis, Merzig, St. Wendel",
+    "Münsterland": "Steinfurt, Rheine, Bocholt, Coesfeld, Greven, Ahaus, Warendorf, Gronau, Borken, Ahlen",
+    "Ostwestfalen-Lippe": "Herford, Minden, Detmold, Lemgo, Höxter, Bünde, Rheda-Wiedenbrück, Bad Oeynhausen",
+    "Südwestfalen": "Iserlohn, Lüdenscheid, Arnsberg, Meschede, Olpe, Soest, Lippstadt",
+    "Niederrhein": "Kleve, Wesel, Viersen, Kempen, Kamp-Lintfort, Geldern, Emmerich",
+    "Umland Düsseldorf": "Ratingen, Meerbusch, Hilden, Monheim, Langenfeld, Erkrath, Mettmann, Velbert, Haan",
+    "Umland Köln-Bonn": "Hürth, Brühl, Frechen, Troisdorf, Siegburg, Sankt Augustin, Rheinbach, Gummersbach",
+    "Umland Aachen": "Jülich, Düren, Eschweiler, Herzogenrath, Alsdorf, Würselen, Baesweiler",
+    "Kleinere Ruhrgebietsstädte": "Witten, Marl, Gladbeck, Dinslaken, Unna, Lünen, Castrop-Rauxel, Hattingen, Schwerte",
+    "Lüneburg und Umland": "Lüneburg, Stade, Buxtehude, Celle, Winsen, Buchholz, Uelzen",
+    "Weser-Ems": "Emden, Leer, Wilhelmshaven, Papenburg, Lingen, Vechta, Cloppenburg, Nordhorn, Delmenhorst",
+    "Südniedersachsen-Harz": "Hameln, Goslar, Clausthal-Zellerfeld, Peine, Gifhorn, Wolfenbüttel, Garbsen, Einbeck",
+    "Schleswig-Holstein Nord": "Flensburg, Heide, Husum, Schleswig, Rendsburg, Neumünster, Eckernförde",
+    "Umland Hamburg Nord": "Norderstedt, Elmshorn, Itzehoe, Wedel, Ahrensburg, Geesthacht, Pinneberg, Quickborn",
+    "Mecklenburg-Vorpommern ohne Rostock": "Greifswald, Stralsund, Wismar, Schwerin, Neubrandenburg, Güstrow",
+    "Umland Berlin": "Teltow, Wildau, Hennigsdorf, Luckenwalde, Schönefeld, Oranienburg, Falkensee, Kleinmachnow",
+    "Brandenburg": "Frankfurt (Oder), Eberswalde, Brandenburg an der Havel, Senftenberg, Neuruppin",
+    "Sachsen ohne Großstädte": "Freiberg, Mittweida, Zwickau, Görlitz, Zittau, Bautzen, Radebeul, Plauen",
+    "Sachsen-Anhalt ohne Großstädte": "Dessau, Merseburg, Wernigerode, Stendal, Bitterfeld-Wolfen, Köthen, Bernburg",
+    "Thüringen ohne Großstädte": "Ilmenau, Weimar, Gera, Nordhausen, Schmalkalden, Eisenach, Gotha, Suhl"}
+REGION_SOURCES = (f"first {HUBS} of the region's universities, colleges and districts; then the open web, town by town; then local "
+                  "newspapers and regional startup awards")
 
 
 def slug(text):
@@ -108,6 +162,14 @@ def tasks():
             put(c, way, sources, 35)
     for way, sources in NATION.items():
         put(COUNTRY, way, sources, 40)
+    for c, size in DEEP.items():
+        for i in range(0, len(SECTORS_DEEP), size):
+            part = SECTORS_DEEP[i:i + size]
+            put(c, "sector-" + "-".join(slug(x) for x in part), f"{DEEP_WEB}. Only: {' and '.join(part)}", 40)
+    for region in REGIONS:
+        put(region, "region", REGION_SOURCES, 35)
+    for c in SCENES:
+        put(c, "more", f"{MORE['funds']}; {MORE['programs']}; {MORE['rounds']}", 35)
     return out
 
 
@@ -157,10 +219,13 @@ def instructions(key):
     old = sorted({r["name"] for r in read_task(key)})
     nation = city == COUNTRY
     where = "anywhere in Germany. The city is required for each one, read from the page" if nation else f"in {city}, Germany"
-    used = used_lists(city, 60 if nation else 25) if way in MORE or nation else []
+    if city in REGIONS:
+        where = f"in the region {city}: {REGIONS[city]} and the towns around them. The city is required for each one, read from the page"
+    used = used_lists(city, 60 if nation else 25) if way in MORE or way == "more" or way.startswith("sector-") or nation else []
     return (f"TASK {key}\nFind startups based {where}.\nYour sources: {sources.replace('<city>', city)}.\n"
             f"Budget: about {searches} searches. Stop earlier when new searches hardly bring new names.\n"
             "Take the website address from a page or search result, never from memory; no address found = leave the startup out.\n"
+            "Startups that are already known help nobody: after each save you see how many were new. Few new ones: change the source.\n"
             "Tenant lists of technology parks also name old firms, institutes and service companies: only take what is clearly a startup.\n"
             + (f"Already evaluated, skip these pages: {' '.join(used)}\n" if used else "")
             + (f"An earlier scout stopped halfway. Already saved, do not look these up again: {', '.join(old)}\n" if old else "")
@@ -176,7 +241,7 @@ def clean(item, way, region):
     name, web = text("name", 80), text("website", 200)
     if web and not re.match(r"https?://", web):
         web = "https://" + web
-    if not name or not re.match(r"https?://[^/\s]+\.[a-z]{2,}", web, re.I) or BLOCKED.search(domain(web)):
+    if not name or not re.match(r"https?://[^/\s]+\.[a-z]{2,}", web, re.I) or BLOCKED.search(domain(web)) or STORE.search(domain(web)):
         return None
     year, source = text("foundedYear", 4), text("source", 300)
     if source.startswith("http") and BLOCKED.search(domain(source)):
@@ -200,11 +265,25 @@ def parse(line, key):
     return clean(dict(zip(FIELDS, parts)), way[:3] if way.startswith("web") else way, city)
 
 
+def known_domains(key):
+    """Websites that are on the map or in scouted.csv: tells a scout how much of its list is really new.
+    Finds of its own task do not count, "collect" may already have picked them up."""
+    own = tasks()[key][:2]
+    out = {domain(r["website"]) for r in load() if (r["region"], r["foundBy"]) != own}
+    try:
+        with open(MAP, encoding="utf-8") as f:
+            out |= {domain(s["website"]) for s in json.load(f)["startups"] if s.get("website")}
+    except (OSError, ValueError):
+        pass
+    return out
+
+
 def usable(row):
     """Leaves out finds from blocked sites and repairs umlauts that a wrong console encoding destroyed."""
-    if not row.get("website") or BLOCKED.search(domain(row["website"])) or "\ufffd" in row["name"]:
+    if not row.get("website") or BLOCKED.search(domain(row["website"])) or STORE.search(domain(row["website"])) \
+            or "\ufffd" in row["name"]:
         return False
-    if row["source"] and BLOCKED.search(domain(row["source"])):
+    if row["source"] and BLOCKED.search(domain(row["source"])) or row["pitch"].strip(" .").lower() in JUNK:
         return False
     if "\ufffd" in row["city"]:
         pattern = re.escape(row["city"]).replace("\ufffd", ".")
@@ -362,7 +441,7 @@ def status(log=print):
     count = lambda s: sum(v == s for v in states.values())
     log(f"{count('done')} of {len(states)} tasks done, {count('running')} running, {count('open')} open; "
         f"{len(rows)} startups in scouted.csv")
-    for c in CENTRES + SCENES + CITIES:
+    for c in CENTRES + SCENES + CITIES + list(REGIONS):
         keys = [k for k, t in tasks().items() if t[0] == c]
         if any(states[k] != "open" for k in keys):
             found, total = coverage(rows, c)
@@ -383,7 +462,8 @@ def main(args):
         print(page(rest[0], int(rest[1]) if len(rest) > 1 else 0))
     elif cmd == "save" and rest:
         n, bad = save_finds(rest[0], decode(sys.stdin.buffer.read()).splitlines())
-        print(f"{n} new saved, {len(read_task(rest[0]))} in this task")
+        mine = {domain(r["website"]) for r in read_task(rest[0])}
+        print(f"{n} saved, {len(mine)} in this task, {len(mine - known_domains(rest[0]))} of them not known before")
         for line in bad:
             print("NOT SAVED (need: name | website | city | year | sector | pitch | source; no blocked site as source):", line[:120])
     elif cmd == "done" and rest and rest[0] in tasks():
