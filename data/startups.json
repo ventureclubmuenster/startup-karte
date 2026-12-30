@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:16:43+00:00",
+ "generatedAt": "2026-12-30T11:36:42+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -21660,6 +21660,32 @@
     {
      "name": "Claude-Scout",
      "url": "https://accelerator.unternehmertum.de/portfolio/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "certitudes.org",
+   "name": "Certitude",
+   "legalName": null,
+   "sector": "Konsum & Food",
+   "city": "Bonn",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.735,
+   "lng": 7.102,
+   "locationPrecision": "city",
+   "website": "https://www.certitudes.org/",
+   "pitch": "Certitude ist ein Hilfsmittel um Rätsel-Lösungen beim Geocaching zu überprüfen.",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-30",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000123-certitude"
     }
    ],
    "funding": []
@@ -63008,9 +63034,9 @@
    "sector": "Industrie & Hardware",
    "city": "Berlin",
    "state": "Berlin",
-   "lat": 52.517,
-   "lng": 13.395,
-   "locationPrecision": "plz",
+   "lat": 52.537,
+   "lng": 13.408,
+   "locationPrecision": "address",
    "website": "https://juna.ai/",
    "pitch": "KI-Agenten zur Steuerung energieintensiver Produktionsprozesse.",
    "foundedYear": null,
@@ -64408,9 +64434,9 @@
    "sector": "Industrie & Hardware",
    "city": "Berlin",
    "state": "Berlin",
-   "lat": 52.517,
-   "lng": 13.395,
-   "locationPrecision": "plz",
+   "lat": 52.509,
+   "lng": 13.391,
+   "locationPrecision": "address",
    "website": "https://www.keyward.io",
    "pitch": "No-Code-Plattform zur Auswertung von CAD- und Simulationsdaten.",
    "foundedYear": null,
@@ -66458,9 +66484,9 @@
    "sector": "Industrie & Hardware",
    "city": "Berlin",
    "state": "Berlin",
-   "lat": 52.557,
-   "lng": 13.448,
-   "locationPrecision": "plz",
+   "lat": 52.555,
+   "lng": 13.438,
+   "locationPrecision": "address",
    "website": "https://www.kreatize.com/",
    "pitch": "B2B-Plattform zur Beschaffung individueller Frästeile.",
    "foundedYear": null,
@@ -67274,9 +67300,9 @@
    "sector": "Software & SaaS",
    "city": "Berlin",
    "state": "Berlin",
-   "lat": 52.517,
-   "lng": 13.395,
-   "locationPrecision": "city",
+   "lat": 52.503,
+   "lng": 13.397,
+   "locationPrecision": "address",
    "website": "https://labelflow.ai/",
    "pitch": "KI-Arbeitsplatz für das Management von Musiklabels.",
    "foundedYear": null,
@@ -89084,6 +89110,32 @@
     {
      "name": "Claude-Scout",
      "url": "https://tvf.vc/portfolio/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "online-schiedsrichter-schule.de",
+   "name": "Online Schiedsrichter Schule",
+   "legalName": null,
+   "sector": "Bildung & HR",
+   "city": "Hannover",
+   "state": "Niedersachsen",
+   "lat": 52.373,
+   "lng": 9.711,
+   "locationPrecision": "address",
+   "website": "https://online-schiedsrichter-schule.de/",
+   "pitch": "App zur Ausbildung von Fußballschiedsrichtern.",
+   "foundedYear": 2018,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2026-12-30",
+   "sources": [
+    {
+     "name": "Claude-Scout",
+     "url": "https://starting-business.de/startups/online-schiedsrichter-schule-gbr"
     }
    ],
    "funding": []
