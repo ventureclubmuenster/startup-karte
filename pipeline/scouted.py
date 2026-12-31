@@ -39,7 +39,7 @@ BLOCKED = re.compile(r"(^|\.)(linkedin|xing|startbase|dealroom|crunchbase|pitchb
                      r"tiktok|youtube)\.[a-z.]{2,6}$", re.I)
 STORE = re.compile(r"(^|\.)(apps\.apple|itunes\.apple|play\.google|linktr|deutsche-startups|munich-startup|"
                    r"siliconcanals|ibbventures|ihk)\.[a-z]{2,3}$", re.I)     # a store, news or investor page is no own website
-JUNK = {"x", "dummy", "test", "skip", "placeholder"}        # pitch of lines that a scout only saved to try something
+JUNK = {"x", "dummy", "temp", "test", "skip", "placeholder"}        # pitch of lines that a scout only saved to try something
 
 # ---------- queue ----------
 # Startup centres: open web split by sector. Then cities with a lively scene: three ways. The rest: one scout each.
@@ -132,6 +132,36 @@ REGIONS = {
 REGION_SOURCES = (f"first {HUBS} of the region's universities, colleges and districts; then the open web, town by town; then local "
                   "newspapers and regional startup awards")
 
+# Fourth round, only North Rhine-Westphalia: statewide lists by name, then each city with the places the earlier rounds missed.
+STATE = "Nordrhein-Westfalen"
+STATE_LISTS = {
+    "directories": "public startup directories and maps (search for them first: city, chamber, ministry, cluster, university "
+                   "ecosystem maps in NRW), such as the ones of the six DWNRW hubs, exzellenz-start-up.nrw, startercenter.nrw",
+    "funds": "portfolios of NRW investors: NRW.BANK, NRW.SeedCap, Gründerfonds Ruhr, TechVision Fonds, Capnamic, Neoteq, coparion, "
+             "Seed Capital Dortmund, Sirius Seedfonds, business angel networks, corporate investors of the Rhine and Ruhr",
+    "programs": "Gründerstipendium.NRW, Start-up Transfer.NRW, EXIST teams of NRW universities, SCALE-UP.NRW, HIGH-TECH.NRW, "
+                "HIGH.TECH accelerators, Startplatz, InsurLab, Food Hub NRW, Greentech.Ruhr, Garage DU, KUER",
+    "awards": "GRÜNDERPREIS NRW, OUT OF THE BOX.NRW, Rheinland-Pitch, RuhrSummit, start2grow, Senkrechtstarter, AC2, NUK, "
+              "Effizienz-Preis, regional chamber awards: finalists and winners 2017 to 2026",
+    "rounds": "reports on funding rounds of startups from NRW, year by year 2019 to 2026, and 'startups to watch' lists per city",
+    "bio-health": "BIO.NRW, LifeTecs, BioRiver, BioCampus Cologne, Life Science Center Düsseldorf, medtech clusters, digital health",
+    "energy-industry": "NRW.Energy4Climate, IN4climate, it's OWL, ProduktionNRW, robotics, new materials, chemistry, hydrogen, mobility",
+    "ai-software": "KI.NRW, eurobits, cybersecurity cluster Bochum and Bonn, networker NRW, gaming and creative tech lists"}
+STATE_CITIES = {  # city: its own places to look at
+    "Münster": "REACH EUREGIO, Digital Hub münsterLAND, Technologiepark, FH and University of Münster, Startup Contacts exhibitors",
+    "Aachen": "RWTH Innovation, digitalHUB Aachen, collective incubator, FH Aachen, RWTH spin-off lists, Melaten campus",
+    "Bochum": "WORLDFACTORY, CUBE 5, Ruhr University spin-offs, Hochschule Bochum, O-Werk, BioMedizinZentrum",
+    "Dortmund": "TU Dortmund CET, TechnologieZentrumDortmund, Fraunhofer IML and logistics startups, start2grow, FH Dortmund",
+    "Essen": "Triple Z, University of Duisburg-Essen GUIDE, ruhr:HUB, health startups around the university hospital, Folkwang",
+    "Duisburg": "tec-center, startport, University of Duisburg-Essen, Duisburg business development",
+    "Bielefeld": "Founders Foundation, Hinterland of Things, Bielefeld University, HSBI, Campus Bielefeld",
+    "Paderborn": "garage33, TecUP, Paderborn University, zukunft meilenwerk, SICP",
+    "Wuppertal": "Circular Valley cohorts, University of Wuppertal, Technologiezentrum W-tec, Freiraum",
+    "Siegen": "University of Siegen Gründerbüro, Summit, Startpunkt57, Entrepreneurship Center",
+    "Bonn": "Digital Hub Bonn, University of Bonn enaCom, Fraunhofer spin-offs, Hochschule Bonn-Rhein-Sieg, Life Science campus",
+    "Mönchengladbach": "nextMG, Hochschule Niederrhein, textile technology, wfmg founders; also Krefeld, Viersen and Neuss",
+    "Gelsenkirchen": "Westfälische Hochschule, Wissenschaftspark, Ruhr towns Bottrop, Oberhausen, Mülheim, Herne, Recklinghausen, Hagen, Hamm"}
+
 
 def slug(text):
     t = text.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
@@ -170,6 +200,15 @@ def tasks():
         put(region, "region", REGION_SOURCES, 35)
     for c in SCENES:
         put(c, "more", f"{MORE['funds']}; {MORE['programs']}; {MORE['rounds']}", 35)
+    for way, sources in STATE_LISTS.items():
+        put(STATE, way, sources, 40)
+    for c, places in STATE_CITIES.items():
+        put(c, "nrw-places", f"{places}: their startup, tenant, alumni and cohort pages, one by one", 30)
+    for c in ("Münster", "Köln", "Düsseldorf"):
+        for part, sectors in WEB_PARTS.items():
+            put(c, f"nrw-{part}", f"{DEEP_WEB}. Only: {' and '.join(sectors)}", 30)
+    for c in list(STATE_CITIES)[1:]:
+        put(c, "nrw-web", f"{WEB}; then local newspapers and funding news 2019 to 2026", 30)
     return out
 
 
@@ -221,7 +260,12 @@ def instructions(key):
     where = "anywhere in Germany. The city is required for each one, read from the page" if nation else f"in {city}, Germany"
     if city in REGIONS:
         where = f"in the region {city}: {REGIONS[city]} and the towns around them. The city is required for each one, read from the page"
-    used = used_lists(city, 60 if nation else 25) if way in MORE or way == "more" or way.startswith("sector-") or nation else []
+    if city == STATE:
+        where = "anywhere in North Rhine-Westphalia, small towns included. The city is required for each one, read from the page"
+    if nation or city == STATE:
+        used = used_lists(COUNTRY, 60)
+    else:
+        used = used_lists(city) if way in MORE or way == "more" or way.startswith(("sector-", "nrw-")) else []
     return (f"TASK {key}\nFind startups based {where}.\nYour sources: {sources.replace('<city>', city)}.\n"
             f"Budget: about {searches} searches. Stop earlier when new searches hardly bring new names.\n"
             "Take the website address from a page or search result, never from memory; no address found = leave the startup out.\n"
@@ -441,7 +485,7 @@ def status(log=print):
     count = lambda s: sum(v == s for v in states.values())
     log(f"{count('done')} of {len(states)} tasks done, {count('running')} running, {count('open')} open; "
         f"{len(rows)} startups in scouted.csv")
-    for c in CENTRES + SCENES + CITIES + list(REGIONS):
+    for c in CENTRES + SCENES + CITIES + ['Münster'] + list(REGIONS) + [STATE]:
         keys = [k for k, t in tasks().items() if t[0] == c]
         if any(states[k] != "open" for k in keys):
             found, total = coverage(rows, c)
