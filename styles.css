@@ -248,21 +248,10 @@ button, input, select { font: inherit; color: inherit; }
 .pp-head .pp-sub { margin: 4px 0 0; }
 .pp-ic { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: var(--r-md); background: var(--brand); color: var(--on-brand); }
 
-/* ==== City bubbles (overview) and city names (detail) ==== */
-.sm-city { display: flex; align-items: center; gap: 8px; cursor: pointer; white-space: nowrap; width: max-content; }
+/* ==== City bubbles (overview) ==== */
+.sm-city { cursor: pointer; }
 .sm-city .sm-cluster { flex: none; font-size: 14px; }
-.sm-city-name, .sm-cityname {
-  font-family: var(--font-display); font-weight: 600; letter-spacing: -.01em; color: var(--fg);
-  text-shadow: 0 0 2px var(--bg), 0 0 4px var(--bg), 0 0 8px var(--bg), 0 0 12px var(--bg);
-}
-.sm-city-name { font-size: 16px; }
-.sm-city-name small { margin-left: 4px; font-family: var(--font); font-size: 12px; font-weight: 600; color: var(--fg-muted); }
 .sm-city:hover .sm-cluster { transform: scale(1.08); }
-.sm-city.is-home .sm-city-name::after {
-  content: "VCM"; margin-left: 6px; padding: 1px 6px; border-radius: var(--r-xs); vertical-align: 2px;
-  background: var(--fg); color: var(--bg); font: 600 11px/1.4 var(--font); letter-spacing: .02em; text-shadow: none;
-}
-.sm-cityname { display: inline-block; transform: translate(-50%, -50%); font-size: 20px; cursor: pointer; white-space: nowrap; }
 
 /* ==== Map controls: style switch, reset, fullscreen ==== */
 .sm-mapctl { position: absolute; z-index: 650; /* above markers (600), below popups (700) */ top: 12px; right: 12px; left: 12px; display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; pointer-events: none; }
@@ -314,10 +303,6 @@ button, input, select { font: inherit; color: inherit; }
   .sm-range button { flex: 1; padding: 0 10px; }
 }
 
-/* city bubble without room for its name: name appears on hover */
-.sm-city.no-label .sm-city-name { opacity: 0; transition: opacity var(--fast) var(--standard); }
-.sm-city.no-label:hover .sm-city-name { opacity: 1; }
-
 /* popup: pitch, links, sources; status tag */
 .pp-pitch { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: var(--fg-body); }
 .pp-facts { margin-bottom: 12px; }
@@ -327,6 +312,9 @@ button, input, select { font: inherit; color: inherit; }
 .pp-links a:hover { text-decoration: underline; }
 .pp-src { color: var(--fg-muted); }
 .pp-src a { font-weight: 500; display: inline; }
+/* too far away for symbols: a small dot, the clickable area stays 32px */
+#sm-map.is-far .sm-pin { width: 14px; height: 14px; margin: 9px; }
+#sm-map.is-far .sm-pin svg { display: none; }
 .sm-pin.is-closing { opacity: .45; border-style: dashed; }
 
 /* funding in popup */

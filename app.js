@@ -8,6 +8,7 @@
   // 'https://github.com/<org>/startup-karte/issues/new?template=startup-eintragen.yml'. Empty = no button.
   const SUBMIT_URL = window.SM_SUBMIT_URL || '';
   const DETAIL_ZOOM = 9;                // below: one bubble per city; from here on: single startups
+  const SYMBOL_ZOOM = 13;               // single startups: a small dot before, their sector symbol from here on
 
   // Sector → Lucide icon (https://lucide.dev/icons). Unknown sectors fall back to "building-2".
   const SECTORS = {
@@ -28,8 +29,10 @@
   // Mockup only: use a licensed provider in production.
   const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
   const ESRI_ATTR = 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
+  // labelsFrom: place names only from about the size of a federal state on,
+  // further out they stick out from behind the bubbles.
   const MAP_STYLES = {
-    hell:     { base: 'Canvas/World_Light_Gray_Base', labels: 'Canvas/World_Light_Gray_Reference', tint: true },
+    hell:     { base: 'Canvas/World_Light_Gray_Base', labels: 'Canvas/World_Light_Gray_Reference', labelsFrom: 7.5, tint: true },
     strasse:  { base: 'World_Street_Map', tint: false },
     topo:     { base: 'World_Topo_Map', tint: false },
     satellit: { base: 'World_Imagery', labels: 'Reference/World_Boundaries_and_Places', tint: false },
@@ -121,7 +124,7 @@
     if (labelLayer) map.removeLayer(labelLayer);
     baseLayer = L.tileLayer(`${ESRI}${st.base}/MapServer/tile/{z}/{y}/{x}`, { maxZoom: 16, attribution: ESRI_ATTR }).addTo(map);
     labelLayer = st.labels
-      ? L.tileLayer(`${ESRI}${st.labels}/MapServer/tile/{z}/{y}/{x}`, { maxZoom: 16, pane: 'basemap-labels' }).addTo(map)
+      ? L.tileLayer(`${ESRI}${st.labels}/MapServer/tile/{z}/{y}/{x}`, { minZoom: st.labelsFrom || 0, maxZoom: 16, pane: 'basemap-labels' }).addTo(map)
       : null;
     $('sm-map').dataset.style = key;
     $('sm-map').classList.toggle('is-tinted', st.tint);
@@ -130,10 +133,11 @@
   }
   $('sm-style').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setStyle(b.dataset.style); });
 
-  // Detail level: single startups, clustered only where pins would overlap.
+  // Detail level: wide bubbles while far away, so a city does not fall apart into bubbles and single pins;
+  // the closer, the smaller the radius, and from zoom 15 on every startup stands alone.
   const cluster = L.markerClusterGroup({
     showCoverageOnHover: false,
-    maxClusterRadius: 28,
+    maxClusterRadius: z => (z < SYMBOL_ZOOM ? 90 : z < 14 ? 65 : 45),
     spiderfyOnMaxZoom: true,
     disableClusteringAtZoom: 15,
     iconCreateFunction: c => {
@@ -142,9 +146,8 @@
       return L.divIcon({ html: `<div class="sm-cluster">${n}</div>`, className: '', iconSize: [size, size] });
     },
   });
-  // Overview level: one bubble per city with its name, plus city names on the detail level.
+  // Overview level: one bubble per city.
   const cityLayer = L.layerGroup();
-  const cityNameLayer = L.layerGroup();
   const markers = new Map();
 
   function popupHtml(s) {
@@ -166,17 +169,19 @@
         ${src ? `<span class="pp-src">Quelle: ${src}</span>` : ''}</div>`;
   }
 
+  function startupMarker(s) {
+    const icon = L.divIcon({
+      className: '',
+      html: `<div class="sm-pin${isNew(s) ? ' is-new' : ''}${s.status !== 'aktiv' ? ' is-closing' : ''}" title="${esc(s.sector)}">${sectorIcon(s.sector, 16)}</div>`,
+      iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -16],
+    });
+    const m = L.marker([s.lat, s.lng], { icon, title: s.name }).bindPopup(popupHtml(s), { autoPanPadding: [40, 40], maxWidth: 320 });
+    m.on('popupopen', () => setActive(s.id, false));
+    return m;
+  }
+
   function buildMarkers() {
-    for (const s of state.all) {
-      const icon = L.divIcon({
-        className: '',
-        html: `<div class="sm-pin${isNew(s) ? ' is-new' : ''}${s.status !== 'aktiv' ? ' is-closing' : ''}" title="${esc(s.sector)}">${sectorIcon(s.sector, 16)}</div>`,
-        iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -16],
-      });
-      const m = L.marker([s.lat, s.lng], { icon, title: s.name }).bindPopup(popupHtml(s), { autoPanPadding: [40, 40], maxWidth: 320 });
-      m.on('popupopen', () => setActive(s.id, false));
-      markers.set(s.id, m);
-    }
+    for (const s of state.all) markers.set(s.id, startupMarker(s));
   }
 
   // Fly so that all startups of a city fill the view.
@@ -191,61 +196,36 @@
     return [list.reduce((a, s) => a + s.lat, 0) / list.length, list.reduce((a, s) => a + s.lng, 0) / list.length];
   }
 
-  // Groups the visible startups by city. Cities whose bubble + name would collide on screen are
-  // merged into the bigger one ("Köln +2"), so names stay readable at every zoom.
+  // Overview: one bubble per city, bubbles that would touch are merged into the bigger one,
+  // a startup on its own is shown as itself. The map's own place names are enough.
   function renderCities(list) {
-    cityLayer.clearLayers(); cityNameLayer.clearLayers();
+    cityLayer.clearLayers();
+    const z = map.getZoom();
+    if (z >= DETAIL_ZOOM) return;
     const byCity = new Map();
     list.forEach(s => (byCity.get(s.city) || byCity.set(s.city, []).get(s.city)).push(s));
-    const z = map.getZoom();
-
-    if (z >= DETAIL_ZOOM) {
-      for (const [city, items] of byCity) {
-        const top = Math.max(...items.map(s => s.lat));
-        const p = map.project([top, cityCenter(items)[1]], z); p.y -= 34;
-        const m = L.marker(map.unproject(p, z), {
-          keyboard: false, zIndexOffset: 1000,
-          icon: L.divIcon({ className: '', iconSize: [0, 0], html: `<span class="sm-cityname">${esc(city)}</span>` }),
-        }).on('click', () => flyToStartups(items));
-        cityNameLayer.addLayer(m);
-      }
-      return;
-    }
-
-    // Biggest cities lead the groups. The home city always keeps its own bubble and label,
-    // but never absorbs a bigger neighbour.
     const cities = [...byCity.entries()].sort((a, b) => b[1].length - a[1].length);
+
+    // Biggest cities lead the groups. The home city always keeps its own bubble,
+    // but never absorbs a bigger neighbour.
     const groups = [];
-    const overlaps = (a, b) => !(a.x2 < b.x1 || a.x1 > b.x2 || a.y2 < b.y1 || a.y1 > b.y2);
     for (const [city, items] of cities) {
       const center = cityCenter(items);
       const pt = map.project(center, z);
       const r = bubbleSize(items.length) / 2;
-      // 1) bubbles that touch are merged into the bigger city ("Köln +2")
-      const near = city === HOME_CITY ? null : groups.find(g => Math.hypot(g.pt.x - pt.x, g.pt.y - pt.y) < g.r + r + 6);
+      const near = city === HOME_CITY ? null : groups.find(g => Math.hypot(g.pt.x - pt.x, g.pt.y - pt.y) < g.r + r + 16);
       if (near) { near.cities.push(city); near.items.push(...items); continue; }
-      // 2) otherwise the city keeps its own bubble; its name shows only if it has room
-      const w = 10 + city.length * 8.6 + (city === HOME_CITY ? 46 : 0) + 22;
-      const bubble = { x1: pt.x - r, y1: pt.y - r, x2: pt.x + r, y2: pt.y + r };
-      const label = { x1: pt.x + r + 4, y1: pt.y - 11, x2: pt.x + r + w, y2: pt.y + 11 };
-      groups.push({ city, center, pt, r, bubble, label, cities: [city], items: [...items] });
+      groups.push({ city, center, pt, r, cities: [city], items: [...items] });
     }
-    const home = groups.find(g => g.city === HOME_CITY);
-    groups.forEach((g, i) => {
-      // a label only gives way to bigger cities (earlier in the list) and to the home city
-      g.showLabel = g === home || !groups.some((o, j) => j !== i && (j < i || o === home) &&
-        (overlaps(g.label, o.bubble) || (o.showLabel !== false && overlaps(g.label, o.label))));
-    });
     for (const g of groups) {
+      if (g.items.length === 1) { cityLayer.addLayer(startupMarker(g.items[0])); continue; } // no bubble with a "1"
       const n = g.items.length, d = bubbleSize(n);
-      const more = g.cities.length > 1 ? `<small>+${g.cities.length - 1}</small>` : '';
-      const home = (g.city === HOME_CITY ? ' is-home' : '') + (g.showLabel ? '' : ' no-label');
-      const label = g.cities.join(', ');
+      const more = g.cities.length > 1 ? ` und ${g.cities.length - 1} weitere Orte` : '';
       const m = L.marker(g.center, {
-        title: `${label}: ${n} Startups`, zIndexOffset: n,
+        title: `${g.city}${more}: ${n} Startups`, zIndexOffset: n,
         icon: L.divIcon({
           className: '', iconSize: [d, d], iconAnchor: [d / 2, d / 2],
-          html: `<div class="sm-city${home}"><span class="sm-cluster" style="width:${d}px;height:${d}px">${n}</span><span class="sm-city-name">${esc(g.city)}${more}</span></div>`,
+          html: `<div class="sm-city"><span class="sm-cluster" style="width:${d}px;height:${d}px">${n}</span></div>`,
         }),
       }).on('click', () => flyToStartups(byCity.get(g.city))); // zoom into the named city itself
       cityLayer.addLayer(m);
@@ -255,8 +235,9 @@
 
   function syncLevel() {
     const detail = map.getZoom() >= DETAIL_ZOOM;
-    if (detail) { if (map.hasLayer(cityLayer)) map.removeLayer(cityLayer); if (!map.hasLayer(cluster)) map.addLayer(cluster); map.addLayer(cityNameLayer); }
-    else { if (map.hasLayer(cluster)) map.removeLayer(cluster); map.removeLayer(cityNameLayer); map.addLayer(cityLayer); }
+    map.getContainer().classList.toggle('is-far', map.getZoom() < SYMBOL_ZOOM);
+    if (detail) { if (map.hasLayer(cityLayer)) map.removeLayer(cityLayer); if (!map.hasLayer(cluster)) map.addLayer(cluster); }
+    else { if (map.hasLayer(cluster)) map.removeLayer(cluster); map.addLayer(cityLayer); }
     renderCities(filtered());
   }
   map.on('zoomend', syncLevel);
@@ -380,7 +361,8 @@
   const DE_VIEW = L.latLngBounds([47.27, 5.87], [55.06, 15.04]);
   $('sm-reset').addEventListener('click', () => map.flyToBounds(DE_VIEW, { duration: reducedMotion ? 0 : 1 }));
 
-  // Fullscreen: map + list. Falls back to a fixed overlay where the Fullscreen API is unavailable.
+  // Fullscreen: map + list fill the window at once (is-fs), real fullscreen comes on top where the browser allows it.
+  // Never wait for requestFullscreen(): embedded browsers may leave it unanswered, neither resolved nor rejected.
   const body = $('sm-body');
   const isFs = () => document.fullscreenElement === body || body.classList.contains('is-fs');
   function syncFs() {
@@ -390,18 +372,17 @@
     document.documentElement.classList.toggle('sm-noscroll', body.classList.contains('is-fs'));
     setTimeout(() => map.invalidateSize(), 80);
   }
-  $('sm-fs').addEventListener('click', async () => {
-    try {
-      if (document.fullscreenElement) await document.exitFullscreen();
-      else if (body.classList.contains('is-fs')) body.classList.remove('is-fs');
-      else if (body.requestFullscreen) await body.requestFullscreen();
-      else body.classList.add('is-fs');
-    } catch (e) {
-      body.classList.toggle('is-fs');
-    }
+  $('sm-fs').addEventListener('click', () => {
+    const on = !isFs();
+    body.classList.toggle('is-fs', on);
+    if (on) body.requestFullscreen?.()?.catch(() => {});
+    else if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     syncFs();
   });
-  document.addEventListener('fullscreenchange', syncFs);
+  document.addEventListener('fullscreenchange', () => {
+    if (!document.fullscreenElement) body.classList.remove('is-fs'); // left with Esc
+    syncFs();
+  });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && body.classList.contains('is-fs')) { body.classList.remove('is-fs'); syncFs(); } });
 
   // Footer: test-data tag for mock feeds, otherwise data date and sources.
