@@ -10,19 +10,32 @@
   const DETAIL_ZOOM = 9;                // below: one bubble per city; from here on: single startups
   const SYMBOL_ZOOM = 13;               // single startups: a small dot before, their sector symbol from here on
 
-  // Sector → Lucide icon (https://lucide.dev/icons). Unknown sectors fall back to "building-2".
+  // Sector → Lucide icon (https://lucide.dev/icons). Categories come from pipeline/sectors.py; without one ("Noch offen") a plain briefcase.
   const SECTORS = {
     'KI & Daten': 'BrainCircuit',
     'Software & SaaS': 'Code',
+    'IT-Sicherheit': 'ShieldCheck',
+    'Marketing & Medien': 'Megaphone',
+    'Handel & E-Commerce': 'ShoppingCart',
+    'Recht & Verwaltung': 'Scale',
     'Fintech & Insurtech': 'Landmark',
-    'Bildung & HR': 'GraduationCap',
-    'Immobilien & Bau': 'Building2',
-    'Sonstige': 'Shapes',
-    'Gesundheit & Bio': 'HeartPulse',
+    'Medizintechnik': 'Stethoscope',
+    'Biotech & Pharma': 'Dna',
+    'Gesundheit & Pflege': 'HeartPulse',
     'Klima & Energie': 'Leaf',
+    'Landwirtschaft': 'Wheat',
     'Mobilität & Logistik': 'Truck',
+    'Luft- & Raumfahrt': 'Rocket',
+    'Robotik': 'Bot',
+    'Chips & Photonik': 'Cpu',
     'Industrie & Hardware': 'Factory',
-    'Konsum & Food': 'ShoppingBasket',
+    'Food & Getränke': 'Utensils',
+    'Mode & Lifestyle': 'Shirt',
+    'Gaming & Freizeit': 'Gamepad2',
+    'Bildung': 'GraduationCap',
+    'HR & Recruiting': 'Users',
+    'Immobilien & Bau': 'Building2',
+    'Gesellschaft & Soziales': 'HeartHandshake',
   };
 
   // Base maps to compare. Esri services load without a key or Referer, so they also work from disk.
@@ -48,7 +61,6 @@
     : Math.round(n / 1e3).toLocaleString('de-DE') + ' Tsd. €';
   const host = url => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '');
   // Logo tile fallback until real logos arrive: first letter plus the next capital ("PiraForge" → "PF").
-  const monogram = name => (name.match(/^\S+/)[0].match(/[A-ZÄÖÜ]/g) || [name[0]]).slice(0, 2).join('');
   const esc = str => String(str).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const store = {
@@ -64,7 +76,7 @@
     el.setAttribute('width', size); el.setAttribute('height', size); el.setAttribute('aria-hidden', 'true');
     return el.outerHTML;
   }
-  const sectorIcon = (sector, size) => icon(SECTORS[sector] || 'Building2', size);
+  const sectorIcon = (sector, size) => icon(SECTORS[sector] || 'Briefcase', size);
 
   // ---- Theme ----
   const isDark = () => {
@@ -175,11 +187,17 @@
       html: `<div class="sm-pin${isNew(s) ? ' is-new' : ''}${s.status !== 'aktiv' ? ' is-closing' : ''}" title="${esc(s.sector)}">${sectorIcon(s.sector, 16)}</div>`,
       iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -16],
     });
-    const m = L.marker([s.lat, s.lng], { icon, title: s.name }).bindPopup(popupHtml(s), { autoPanPadding: [40, 40], maxWidth: 320 });
+    const m = L.marker([s.lat, s.lng], { icon, title: s.name }).bindPopup(popupHtml(s), popupOptions);
     m.on('popupopen', () => setActive(s.id, false));
     return m;
   }
 
+  // On phones the info window has to fit next to the map's edges and below the buttons.
+  const narrow = $('sm-map').clientWidth < 480;
+  const popupOptions = {
+    maxWidth: narrow ? Math.min(320, $('sm-map').clientWidth - 72) : 320, minWidth: narrow ? 200 : 240,
+    autoPanPaddingTopLeft: narrow ? [12, 64] : [40, 64], autoPanPaddingBottomRight: narrow ? [12, 12] : [40, 40],
+  };
   function buildMarkers() {
     for (const s of state.all) markers.set(s.id, startupMarker(s));
   }
@@ -298,56 +316,71 @@
     if (from >= shown.length) return;
     ul.insertAdjacentHTML('beforeend', shown.slice(from, Math.max(from + PAGE, upTo)).map((s, k) => [s, from + k]).map(([s, i]) => `
       <li data-id="${s.id}" class="${s.id === state.activeId ? 'active' : ''}${i < 10 ? ' in' : ''}"${i < 10 ? ` style="animation-delay:${i * 60}ms"` : ''}>
-        <span class="mono" aria-hidden="true">${esc(monogram(s.name))}</span>
-        <span class="txt"><span class="name">${esc(s.name)}</span><span class="city">${esc(s.city)} · <span class="sec">${sectorIcon(s.sector, 13)}${esc(s.sector)}</span></span></span>
-        ${isNew(s) ? '<span class="new-dot" title="Neu auf der Karte"></span>' : ''}
+        <span class="ic" role="img" title="${esc(s.sector)}" aria-label="${esc(s.sector)}">${sectorIcon(s.sector, 22)}</span>
+        <span class="txt"><span class="name">${esc(s.name)}</span>${s.pitch ? `<span class="pitch">${esc(s.pitch)}</span>` : ''}<span class="city">${esc(s.city)}</span></span>
       </li>`).join(''));
   }
   $('sm-items').addEventListener('scroll', e => {
     if (e.target.scrollTop + e.target.clientHeight > e.target.scrollHeight - 600) showMore();
   }, { passive: true });
 
+  let arrive = () => {};
   function setActive(id, fly) {
     state.activeId = id;
     const at = shown.findIndex(s => s.id === id);
     if (at >= $('sm-items').childElementCount) showMore(at + 20);
     document.querySelectorAll('#sm-items li').forEach(li => li.classList.toggle('active', li.dataset.id === id));
     if (fly) {
-      const m = markers.get(id);
+      // All the way in to the startup, in one flight; it ends below the middle so the info window fits above it.
+      const m = markers.get(id), zoom = map.getMaxZoom();
+      const center = map.unproject(map.project(m.getLatLng(), zoom).subtract([0, map.getSize().y * 0.25]), zoom);
       map.closePopup();
-      const open = () => cluster.zoomToShowLayer(m, () => m.openPopup());
-      if (map.getZoom() < DETAIL_ZOOM + 2) {
-        map.once('moveend', open);
-        map.flyTo(m.getLatLng(), 13, { duration: reducedMotion ? 0 : 1.1 });
-      } else open();
+      map.off('moveend', arrive);
+      arrive = () => cluster.zoomToShowLayer(m, () => { if (state.activeId === id) m.openPopup(); });
+      map.once('moveend', arrive);
+      map.flyTo(center, zoom, { animate: !reducedMotion, duration: 1.4 });
     } else {
       document.querySelector(`#sm-items li[data-id="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
   }
 
   // ---- Controls ----
-  function buildSectorChips() {
+  // Filter menu like in the VCM app: a chip with the filter symbol that names the chosen value, options below.
+  // <details> opens by itself; here it also closes after a choice, on Esc and on a press next to it.
+  function filterMenu(id, name, options, onPick) {
+    const el = $(id), chip = el.querySelector('summary');
+    const mark = value => {
+      const chosen = options.find(o => o.value === value);
+      el.classList.toggle('is-set', !!value);
+      chip.querySelector('.lbl').textContent = value ? chosen.label : name;
+      chip.setAttribute('aria-label', `${name}: ${chosen.label}, Filter ändern`);
+      el.querySelectorAll('ul button').forEach(b => b.setAttribute('aria-pressed', b.dataset.value === value));
+    };
+    el.querySelector('ul').innerHTML = options.map(o =>
+      `<li><button type="button" data-value="${esc(o.value)}"${o.title ? ` title="${esc(o.title)}"` : ''}>${o.icon || ''}<span class="lbl">${esc(o.label)}</span>${o.n ? `<span class="n">${o.n}</span>` : ''}${icon('Check', 16)}</button></li>`).join('');
+    mark('');
+    el.querySelector('ul').addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      el.open = false; chip.focus();
+      mark(btn.dataset.value); onPick(btn.dataset.value); render();
+    });
+    el.addEventListener('keydown', e => { if (e.key === 'Escape' && el.open) { e.stopPropagation(); el.open = false; chip.focus(); } });
+    document.addEventListener('pointerdown', e => { if (el.open && !el.contains(e.target)) el.open = false; });
+  }
+  function buildFilters() {
     const counts = {};
     state.all.forEach(s => (counts[s.sector] = (counts[s.sector] || 0) + 1));
-    const sectors = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'de'));
-    $('sm-sectors').innerHTML = sectors.map(s =>
-      `<button type="button" data-sector="${esc(s)}" aria-pressed="false">${sectorIcon(s, 16)}<span>${esc(s)}</span><span class="n">${counts[s]}</span></button>`).join('');
+    const sectors = Object.keys(counts).sort((a, b) => !SECTORS[a] - !SECTORS[b] || a.localeCompare(b, 'de')); // "Noch offen" last
+    filterMenu('sm-sectors', 'Branche', [{ value: '', label: 'Alle Branchen' },
+      ...sectors.map(s => ({ value: s, label: s, n: counts[s], icon: sectorIcon(s, 16) }))], v => { state.sector = v; });
+    filterMenu('sm-range', 'Auswahl', [
+      { value: '', label: 'Alle Startups' },
+      { value: 'verified', label: 'Im Register', title: 'Impressum nennt einen Handelsregistereintrag' },
+      { value: 'funded', label: 'Finanziert', title: 'Finanzierungsrunde oder EU-Förderung bekannt' },
+      { value: 'new', label: 'Neu', title: 'In den letzten 30 Tagen neu gefunden' },
+    ], v => { state.view = v || 'all'; });
   }
-
-  $('sm-sectors').addEventListener('click', e => {
-    const btn = e.target.closest('button');
-    if (!btn) return;
-    state.sector = state.sector === btn.dataset.sector ? '' : btn.dataset.sector;
-    document.querySelectorAll('#sm-sectors button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sector === state.sector));
-    render();
-  });
-  $('sm-range').addEventListener('click', e => {
-    const btn = e.target.closest('button');
-    if (!btn) return;
-    state.view = btn.dataset.view;
-    document.querySelectorAll('#sm-range button').forEach(b => b.classList.toggle('on', b === btn));
-    render();
-  });
   let searchTimer;
   $('sm-search').addEventListener('input', e => {
     clearTimeout(searchTimer);
@@ -399,6 +432,7 @@
   window.lucide?.createIcons();
   setStyle(store.get('sm-mapstyle') || 'hell');
   map.fitBounds(DE_VIEW);
+  new ResizeObserver(() => map.invalidateSize({ animate: false })).observe($('sm-map'));
   // data/startups.js sets window.SM_DATA so the page works from file:// (fetch is blocked there).
   // With a real backend, drop that script and the fetch below takes over.
   (window.SM_DATA ? Promise.resolve(window.SM_DATA) : fetch(DATA_URL, { cache: 'no-store' }).then(r => r.json()))
@@ -406,8 +440,10 @@
       state.all = data.startups;
       state.baseline = data.startups.reduce((m, s) => (!m || s.firstSeen < m ? s.firstSeen : m), '');
       renderFoot(data);
+      map.invalidateSize({ animate: false }); // the foot takes its space only now
+      map.fitBounds(DE_VIEW, { animate: false });
       buildMarkers();
-      buildSectorChips();
+      buildFilters();
       render();
       syncLevel();
     })

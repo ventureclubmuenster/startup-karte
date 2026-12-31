@@ -1,6 +1,135 @@
 # Manual corrections, applied on every run. domain = website without www.
-# field: exclude (1 = not on the map, 0 = always keep) | sector | city | name | foundedYear
+# field: exclude (1 = not on the map, 0 = always keep) | sector | pitch | city | name | foundedYear
 domain,field,value
 mayventures.vc,exclude,1
 eeden.world,city,Münster
 syntinels.com,city,Münster
+afts.biz,sector,Mobilität & Logistik
+afts.biz,pitch,Digitales System für die Abfertigung militärischer Transporte.
+autrik.com,sector,Luft- & Raumfahrt
+autrik.com,pitch,Betriebssoftware für Planung und Steuerung von Drohneneinsätzen.
+besu.solutions,sector,Bildung
+besu.solutions,pitch,Entwickelt Lehr- und Lernsysteme wie Planspiele.
+bioroxx.de,sector,Industrie & Hardware
+n-bioweg,sector,Industrie & Hardware
+n-blackdropbiodrucker,sector,Medizintechnik
+brandschutz-zentrale.de,sector,Handel & E-Commerce
+callanerd.help,sector,Marketing & Medien
+clama-schule.de,sector,Bildung
+clama-schule.de,pitch,"Software, mit der Schulen Klassenführung und Schülerentwicklung dokumentieren."
+cohersense.de,sector,Chips & Photonik
+cohersense.de,pitch,Kompakte Messgeräte für Wellenlänge und Leistung von Lasern.
+conscan.tech,sector,Immobilien & Bau
+conscan.tech,pitch,3D-Scans und digitale Schadensaufnahme für den Erhalt von Bauwerken.
+coralaxy.de,sector,Landwirtschaft
+cyrrevo.com,sector,Gaming & Freizeit
+doyam.de,sector,Klima & Energie
+doyam.de,pitch,Wertet Diagnosedaten von Batterien aus.
+driftnoise.com,sector,Luft- & Raumfahrt
+driftnoise.com,pitch,Satellitenbilder für Eisnavigation und Polarforschung.
+dyphox.com,sector,Industrie & Hardware
+dyphox.com,pitch,Antimikrobielle Beschichtungen auf Basis von Photokatalysatoren.
+eulewerk.de,sector,Marketing & Medien
+euraconsult.de,sector,Chips & Photonik
+evia-aero.com,sector,Luft- & Raumfahrt
+evia-aero.com,pitch,Klimaneutrale Regionalflüge ohne CO2-Ausstoß.
+fgveurope.de,sector,Gesellschaft & Soziales
+n-ficontecservice,sector,Chips & Photonik
+finls.de,sector,Fintech & Insurtech
+finls.de,pitch,KI-gestützte Finanzanalyse und Schnittstellen für Finanzdaten.
+gamesdynamics.com,sector,Gaming & Freizeit
+get2germany.com,sector,HR & Recruiting
+greif-lab.de,sector,Industrie & Hardware
+greif-lab.de,pitch,Plant Labore und vertreibt Laborgeräte und Labormöbel.
+gss-audio.com,sector,Industrie & Hardware
+gss-audio.com,pitch,Kompakte Lautsprechertechnik mit kräftigem Bass.
+hausify.de,sector,Immobilien & Bau
+hs-analysis.com,sector,Medizintechnik
+hs-analysis.com,pitch,Software für digitale Mikroskopie und Bildanalyse.
+infinitygate.de,sector,Software & SaaS
+infinitygate.de,pitch,Virtual- und Mixed-Reality-Anwendungen für Unternehmen.
+journee.live,sector,KI & Daten
+journee.live,pitch,KI-Gesprächspartner in Echtzeit für Kundschaft und Belegschaft.
+koller-lode.de,sector,HR & Recruiting
+koller-lode.de,pitch,Vermittelt Fachkräfte und Aufträge an Handwerksbetriebe.
+kreatory.com,sector,Marketing & Medien
+kreatory.com,pitch,"Plattform, über die Marken passende Creator finden und buchen."
+labfly.de,sector,Luft- & Raumfahrt
+labfly.de,pitch,Drohnen-Lieferdienst für Apotheken und Krankenhäuser.
+leanbyte.de,sector,Industrie & Hardware
+leanbyte.de,pitch,Software für Arbeitsanweisungen und Qualifizierung in der Produktion.
+lilianlabs.com,sector,Industrie & Hardware
+lilianlabs.com,pitch,Messsystem für die Analyse von Wasser in Pools und Anlagen.
+limknow.de,sector,Klima & Energie
+limknow.de,pitch,Vermisst Gewässer und erkundet Sedimente mit Echolot.
+liquidbeam.de,sector,Mode & Lifestyle
+liquidbeam.de,pitch,Entwickelt Alltagsgeräte wie eine wärmende Deckenlampe.
+lumeox.health,sector,Medizintechnik
+lumeox.health,pitch,Mobiles Blutanalysegerät für die Notfallmedizin.
+n-mbnresearchcenterggmbh,sector,Chips & Photonik
+mynr.io,sector,Software & SaaS
+naion.tech,sector,Industrie & Hardware
+nebenraum.io,sector,Marketing & Medien
+nebenraum.io,pitch,Agentur für Innovation und Kommunikation in Göttingen.
+n-neotechamt,sector,Luft- & Raumfahrt
+omria.de,sector,Medizintechnik
+omria.de,pitch,"Vermittelt Fachleute, die MRT-Geräte aus der Ferne bedienen."
+park-depot.de,sector,Mobilität & Logistik
+polit-x.de,sector,Recht & Verwaltung
+polit-x.de,pitch,Politik-Monitoring für Verbände und Public Affairs.
+n-qubedot,sector,Chips & Photonik
+quint.de,sector,Food & Getränke
+quint.de,pitch,Metzgerei und Lebensmittelbetrieb aus Trier.
+qusinus.com,sector,Chips & Photonik
+qusinus.com,pitch,Besonders rauscharme Signalgeneratoren für Hochfrequenztechnik.
+qymatix.de,sector,Handel & E-Commerce
+qymatix.de,pitch,KI-Software für den Vertrieb im Großhandel.
+reecomod.com,sector,Mobilität & Logistik
+reecomod.com,pitch,Rüstet Oldtimer auf umweltfreundlichere Antriebe um.
+rescora.de,sector,Marketing & Medien
+rhymeq.com,sector,Chips & Photonik
+rhymeq.com,pitch,"Werkzeug, mit dem Entwickler Quantencomputer in Python programmieren."
+radimdienst.de,sector,Mobilität & Logistik
+radimdienst.de,pitch,Dienstrad-Leasing für Beschäftigte und Selbstständige.
+rm-impact.ai,sector,KI & Daten
+roobs.de,sector,Mode & Lifestyle
+roofline.ai,sector,KI & Daten
+roofline.ai,pitch,"Software, um KI-Modelle direkt auf Geräten auszuführen."
+rooniq.com,sector,Industrie & Hardware
+rooniq.com,pitch,3D-Vermessung und Prüfung mit KI und einer beliebigen Kamera.
+n-schellertechnology,sector,Luft- & Raumfahrt
+scientview.com,sector,Software & SaaS
+scientview.com,pitch,Bringt Videos und 3D-Modelle in wissenschaftliche PDF-Dokumente.
+semanticworks.de,sector,Klima & Energie
+n-sipearl,sector,Chips & Photonik
+solistiq.com,sector,Handel & E-Commerce
+tangility.com,sector,Immobilien & Bau
+tangility.com,pitch,"Software, mit der sich Bauentwürfe vorab erleben und gemeinsam planen lassen."
+smart-wood-solution.com,sector,Industrie & Hardware
+smart-wood-solution.com,pitch,Macht aus Abfallstoffen synthetisches Holz.
+tilly-technology.com,sector,Handel & E-Commerce
+tp21.com,sector,KI & Daten
+ugisense.com,sector,Biotech & Pharma
+ugisense.com,pitch,Entwickelt Wirkstoffe auf Basis der Antisense-Technik.
+v-sun.eu,sector,Mode & Lifestyle
+v-sun.eu,pitch,Sonnenschutzmittel einer eigenen Marke.
+vaayu.tech,sector,Klima & Energie
+vaayu.tech,pitch,"Software, mit der Händler ihren CO2-Fußabdruck steuern."
+de-auro.com,sector,Industrie & Hardware
+de-auro.com,pitch,Beschichtet Oberflächen mit reinen Edelmetallen.
+workride.de,sector,Mobilität & Logistik
+n-xeleratechnologies,sector,Software & SaaS
+smartender.de,sector,Recht & Verwaltung
+n-dtspatentundrechtsanwaltepartmbb,sector,Medizintechnik
+redpepper.de,sector,Marketing & Medien
+1000satellites.de,sector,Immobilien & Bau
+ackerperlen.de,sector,Bildung
+aurora-nutrio.com,sector,Food & Getränke
+beejoyous.de,sector,Mode & Lifestyle
+bluefarm.co,sector,Food & Getränke
+gatc-biotech.com,sector,Biotech & Pharma
+n-nvisionquantumtechnologies,sector,Medizintechnik
+rockettutor.de,sector,Bildung
+traveltraeger.de,sector,Mobilität & Logistik
+agriblubio.de,sector,Landwirtschaft
+drohnen-agrar-service.de,sector,Landwirtschaft

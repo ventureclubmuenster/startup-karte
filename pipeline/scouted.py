@@ -23,7 +23,8 @@ import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from enrich import SECTORS, domain, page_text  # noqa: E402
+from enrich import SECTORS as ROUGH, domain, page_text  # noqa: E402
+from sectors import CATEGORIES  # noqa: E402
 from http_util import get  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -292,7 +293,7 @@ def clean(item, way, region):
         return None
     return {"name": name, "website": web, "city": text("city", 60),
             "foundedYear": year if re.fullmatch(r"(19|20)\d\d", year) else "",
-            "sector": item.get("sector") if item.get("sector") in SECTORS else "", "pitch": text("pitch", 300),
+            "sector": item.get("sector") if item.get("sector") in ROUGH + CATEGORIES else "", "pitch": text("pitch", 300),
             "source": source if source.startswith("http") else "", "foundBy": way, "region": region,
             "date": dt.date.today().isoformat()}
 

@@ -47,7 +47,7 @@ Ort und Registernummer kommen aus dem Impressum (Pflichtangaben), sonst aus dem 
 
 1. **`review.csv`** und **`checkup.csv`**: unsichere Register- und Scout-Funde sowie Vorschläge der Gemini-Kontrolle. In der Spalte `decision` `ja` oder `nein` eintragen und committen. Nur `ja` kommt auf die Karte.
 2. **Selbsteinträge**: neue Issues mit dem Label `eintrag` ansehen. Passt der Eintrag, Label `freigegeben` vergeben.
-3. **`overrides.csv`**: falsche Branche, falscher Ort oder kein Startup, z. B. `beispiel.de,sector,KI & Daten` oder `beispiel.de,exclude,1`.
+3. **`overrides.csv`**: falsche Branche, falscher Ort oder kein Startup, z. B. `beispiel.de,sector,KI & Daten` (Kategorien: `sectors.py`), `beispiel.de,pitch,Ein kurzer Satz.` oder `beispiel.de,exclude,1`.
 
 ## OpenRegister einrichten (kostenlos)
 

@@ -33,6 +33,7 @@ import openregister  # noqa: E402
 import scouted  # noqa: E402
 from enrich import check_website, classify, domain, founding_year, geocode, name_place, resolve_by_domain  # noqa: E402
 from http_util import get_json  # noqa: E402
+from sectors import fix_umlauts, refine  # noqa: E402
 from sources import SOURCES, news_signals, startupradar_names, submissions  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,7 +66,7 @@ def save_json(path, data):
 
 
 def load_overrides():
-    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | city | name | foundedYear).
+    """overrides.csv: domain-or-name,field,value  (field: exclude | sector | pitch | city | name | foundedYear).
     overrides_auto.csv (written by checkup.py) is read first, so manual lines always win."""
     out = {}
     for path in (checkup.AUTO, OVERRIDES):
@@ -363,18 +364,20 @@ def build(cands, events, overrides, state, region=None):
                 status = "Löschung angekündigt" if ev["type"] == "Löschungsankündigung" else "Umwandlung"
         first = state.setdefault(c["id"], TODAY)
         purpose = reg.get("purpose") or ""
+        pitch = o.get("pitch") or fix_umlauts(pitch_of(c.get("pitch"), web.get("description"))
+                                              or (purpose[:220] + "…" if len(purpose) > 220 else purpose))
         out.append({
             "id": c["id"],
             "name": o.get("name") or c["name"],
             "legalName": web.get("legalName") or reg.get("legalName") or (c["name"] if reg else None),
-            "sector": o.get("sector") or c.get("sector") or "Sonstige",
+            "sector": o.get("sector") or refine(c.get("sector") or "Sonstige", o.get("name") or c["name"], pitch),
             "city": o.get("city") or geo.get("city") or c.get("city"),
             "state": geo.get("state"),
             # ~100 m precision on purpose: small founders often use their home address
             "lat": round(geo["lat"], 3), "lng": round(geo["lng"], 3),
             "locationPrecision": geo["precision"],
             "website": web.get("website") if web.get("alive") else None,
-            "pitch": pitch_of(c.get("pitch"), web.get("description")) or (purpose[:220] + "…" if len(purpose) > 220 else purpose),
+            "pitch": pitch,
             "foundedYear": year,
             "incorporatedAt": reg.get("incorporatedAt"),
             "register": register,

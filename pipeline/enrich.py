@@ -290,7 +290,7 @@ def name_place(hint):
 
 
 # ---------- sector ----------
-# Map sectors (must match the icons in app.js). A specific source category wins (STARTPLATZ "branche");
+# Rough sectors; sectors.py turns them into the finer categories on the map. A specific source category wins (STARTPLATZ "branche");
 # otherwise the first matching keyword rule. Word boundaries matter: "bank" must not hit "Datenbank".
 SECTORS = ["KI & Daten", "Software & SaaS", "Fintech & Insurtech", "Gesundheit & Bio", "Klima & Energie",
            "Mobilität & Logistik", "Industrie & Hardware", "Konsum & Food", "Bildung & HR", "Immobilien & Bau", "Sonstige"]
