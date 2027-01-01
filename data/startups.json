@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:00:55+00:00",
+ "generatedAt": "2027-01-01T12:09:10+00:00",
  "mock": false,
  "region": "Deutschland",
  "sources": [
@@ -52784,7 +52784,7 @@
   {
    "id": "gigasystec.de",
    "name": "GigaSysTec",
-   "legalName": null,
+   "legalName": "GigaSysTec GmbH",
    "sector": "Medizintechnik",
    "city": "Münster",
    "state": "Nordrhein-Westfalen",
@@ -56246,6 +56246,32 @@
     {
      "name": "High-Tech Gründerfonds",
      "url": "https://www.htgf.de/portfolio/htgffamily/hapila/"
+    }
+   ],
+   "funding": []
+  },
+  {
+   "id": "happy-pet-club.net",
+   "name": "Happy Pet Club",
+   "legalName": null,
+   "sector": "KI & Daten",
+   "city": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "lat": 50.938,
+   "lng": 6.96,
+   "locationPrecision": "city",
+   "website": "https://happy-pet-club.net/",
+   "pitch": "Happy-Pet.Club ist ein kostenloses Online-Portal für Haustierbesitzer, zur Kommunikation mit anderen Haustierbesitzern sowie mit wichtigen Informationen. Im Netzwerk Club treffen sich Haustierhalter und unterstüzen sich gegenseitig: Lokal, überregional und online im Magazin. In lokalen Gruppen tauschen sich die Mitglieder und werden ber überausgelegte Giftköder und entlaufene Tiere informiert. Wichtige Informationen erhält der Haustierbesitzer über ein Dienstleister-Branchenverzeichnis  für Haustierbesitzer, eine Datenbank der aktuellen Tierarztnotdienste, einem Städteguide mit allen wichtigen städtischen Regelungen für Haustiere. ",
+   "foundedYear": null,
+   "incorporatedAt": null,
+   "register": null,
+   "verified": false,
+   "status": "aktiv",
+   "firstSeen": "2027-01-01",
+   "sources": [
+    {
+     "name": "STARTPLATZ",
+     "url": "https://www.startplatz.de/startup/3000870-happy-pet-club"
     }
    ],
    "funding": []
@@ -79639,7 +79665,7 @@
     "number": "HRA 12292"
    },
    "verified": true,
-   "status": "Umwandlung",
+   "status": "aktiv",
    "firstSeen": "2026-12-28",
    "sources": [
     {
@@ -141913,6 +141939,35 @@
    "funding": []
   },
   {
+   "id": "windcloud.de",
+   "name": "Windcloud",
+   "legalName": "Windcloud 4.0 GmbH",
+   "sector": "Klima & Energie",
+   "city": "Sande",
+   "state": "Schleswig-Holstein",
+   "lat": 54.739,
+   "lng": 8.954,
+   "locationPrecision": "address",
+   "website": "https://windcloud.de",
+   "pitch": "Betreibt Rechenzentren mit Windstrom und nutzt die Abwärme für eine Algenzucht.",
+   "foundedYear": 2018,
+   "incorporatedAt": null,
+   "register": {
+    "court": "Amtsgericht Flensburg",
+    "number": "HRB 12946 FL"
+   },
+   "verified": true,
+   "status": "aktiv",
+   "firstSeen": "2027-01-01",
+   "sources": [
+    {
+     "name": "Claude-Scout",
+     "url": "https://baxtel.com/data-center/windcloud-enge-sande"
+    }
+   ],
+   "funding": []
+  },
+  {
    "id": "windward-offshore.com",
    "name": "Windward Offshore",
    "legalName": "Windward Offshore GmbH & Co. KG",
@@ -142370,7 +142425,7 @@
     "number": "HRB 129685"
    },
    "verified": true,
-   "status": "Umwandlung",
+   "status": "aktiv",
    "firstSeen": "2026-11-28",
    "sources": [
     {
